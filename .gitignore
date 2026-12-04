@@ -36,3 +36,6 @@ data/archive/
 .forensics/
 data/input/*.jsonl
 !data/input/sample.jsonl
+
+# Rust build output (rust/ crate)
+target/

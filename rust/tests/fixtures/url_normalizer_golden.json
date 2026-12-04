@@ -1,0 +1,1684 @@
+{
+ "normalize": [
+  {
+   "input": "HTTPS://Example.COM/a/b/#frag",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a/b"
+  },
+  {
+   "input": "HTTPS://Example.COM/a/b/#frag",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a/b#frag"
+  },
+  {
+   "input": "HTTPS://Example.COM/a/b/#frag",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a/b"
+  },
+  {
+   "input": "HTTPS://Example.COM/a/b/#frag",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a/b#frag"
+  },
+  {
+   "input": "https://example.com/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/"
+  },
+  {
+   "input": "https://example.com/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/"
+  },
+  {
+   "input": "https://example.com/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/"
+  },
+  {
+   "input": "https://example.com/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/"
+  },
+  {
+   "input": "https://example.com",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com//",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com//",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com//",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com//",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com"
+  },
+  {
+   "input": "https://example.com/a//",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a//",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a//",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a//",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a/b?x=1&y=2#top",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a/b?x=1&y=2"
+  },
+  {
+   "input": "https://example.com/a/b?x=1&y=2#top",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a/b?x=1&y=2#top"
+  },
+  {
+   "input": "https://example.com/a/b?x=1&y=2#top",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a/b"
+  },
+  {
+   "input": "https://example.com/a/b?x=1&y=2#top",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a/b#top"
+  },
+  {
+   "input": "https://x.com/a;p?q=1#f",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://x.com/a?q=1"
+  },
+  {
+   "input": "https://x.com/a;p?q=1#f",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://x.com/a?q=1#f"
+  },
+  {
+   "input": "https://x.com/a;p?q=1#f",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://x.com/a"
+  },
+  {
+   "input": "https://x.com/a;p?q=1#f",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://x.com/a#f"
+  },
+  {
+   "input": "https://x.com/a/b;p#f",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://x.com/a/b"
+  },
+  {
+   "input": "https://x.com/a/b;p#f",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://x.com/a/b#f"
+  },
+  {
+   "input": "https://x.com/a/b;p#f",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://x.com/a/b"
+  },
+  {
+   "input": "https://x.com/a/b;p#f",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://x.com/a/b#f"
+  },
+  {
+   "input": "https://x.com/a.b;p=1/c",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://x.com/a.b;p=1/c"
+  },
+  {
+   "input": "https://x.com/a.b;p=1/c",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://x.com/a.b;p=1/c"
+  },
+  {
+   "input": "https://x.com/a.b;p=1/c",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://x.com/a.b;p=1/c"
+  },
+  {
+   "input": "https://x.com/a.b;p=1/c",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://x.com/a.b;p=1/c"
+  },
+  {
+   "input": "http://user:pw@Host.COM:8080/p/#h",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "http://user:pw@host.com:8080/p"
+  },
+  {
+   "input": "http://user:pw@Host.COM:8080/p/#h",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "http://user:pw@host.com:8080/p#h"
+  },
+  {
+   "input": "http://user:pw@Host.COM:8080/p/#h",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "http://user:pw@host.com:8080/p"
+  },
+  {
+   "input": "http://user:pw@Host.COM:8080/p/#h",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "http://user:pw@host.com:8080/p#h"
+  },
+  {
+   "input": "ftp://files.example.org/pub/x.txt#part",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "ftp://files.example.org/pub/x.txt"
+  },
+  {
+   "input": "ftp://files.example.org/pub/x.txt#part",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "ftp://files.example.org/pub/x.txt#part"
+  },
+  {
+   "input": "ftp://files.example.org/pub/x.txt#part",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "ftp://files.example.org/pub/x.txt"
+  },
+  {
+   "input": "ftp://files.example.org/pub/x.txt#part",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "ftp://files.example.org/pub/x.txt#part"
+  },
+  {
+   "input": "mailto:a@b.com#x",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "mailto:a@b.com"
+  },
+  {
+   "input": "mailto:a@b.com#x",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "mailto:a@b.com#x"
+  },
+  {
+   "input": "mailto:a@b.com#x",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "mailto:a@b.com"
+  },
+  {
+   "input": "mailto:a@b.com#x",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "mailto:a@b.com#x"
+  },
+  {
+   "input": "mailto:a@b.com?subject=hi",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "mailto:a@b.com?subject=hi"
+  },
+  {
+   "input": "mailto:a@b.com?subject=hi",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "mailto:a@b.com?subject=hi"
+  },
+  {
+   "input": "mailto:a@b.com?subject=hi",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "mailto:a@b.com"
+  },
+  {
+   "input": "mailto:a@b.com?subject=hi",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "mailto:a@b.com"
+  },
+  {
+   "input": "example.com/x/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https:example.com/x"
+  },
+  {
+   "input": "example.com/x/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https:example.com/x"
+  },
+  {
+   "input": "example.com/x/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https:example.com/x"
+  },
+  {
+   "input": "example.com/x/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https:example.com/x"
+  },
+  {
+   "input": "example.com",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https:example.com"
+  },
+  {
+   "input": "example.com",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https:example.com"
+  },
+  {
+   "input": "example.com",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https:example.com"
+  },
+  {
+   "input": "example.com",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https:example.com"
+  },
+  {
+   "input": "//cdn.example.com/a/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://cdn.example.com/a"
+  },
+  {
+   "input": "//cdn.example.com/a/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://cdn.example.com/a"
+  },
+  {
+   "input": "//cdn.example.com/a/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://cdn.example.com/a"
+  },
+  {
+   "input": "//cdn.example.com/a/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://cdn.example.com/a"
+  },
+  {
+   "input": "https://example.com/path with space/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/path with space"
+  },
+  {
+   "input": "https://example.com/path with space/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/path with space"
+  },
+  {
+   "input": "https://example.com/path with space/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/path with space"
+  },
+  {
+   "input": "https://example.com/path with space/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/path with space"
+  },
+  {
+   "input": "https://example.com/%E2%9C%93/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/%E2%9C%93"
+  },
+  {
+   "input": "https://example.com/%E2%9C%93/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/%E2%9C%93"
+  },
+  {
+   "input": "https://example.com/%E2%9C%93/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/%E2%9C%93"
+  },
+  {
+   "input": "https://example.com/%E2%9C%93/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/%E2%9C%93"
+  },
+  {
+   "input": "https://example.com/a?#",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a?#",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a?#",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a?#",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a#",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a#",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a#",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a#",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/?q=1",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/?q=1"
+  },
+  {
+   "input": "https://example.com/?q=1",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/?q=1"
+  },
+  {
+   "input": "https://example.com/?q=1",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/"
+  },
+  {
+   "input": "https://example.com/?q=1",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/"
+  },
+  {
+   "input": "https://example.com/a/?q=1/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a?q=1/"
+  },
+  {
+   "input": "https://example.com/a/?q=1/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a?q=1/"
+  },
+  {
+   "input": "https://example.com/a/?q=1/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a/?q=1/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "  https://example.com/lead  ",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/lead  "
+  },
+  {
+   "input": "  https://example.com/lead  ",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/lead  "
+  },
+  {
+   "input": "  https://example.com/lead  ",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/lead  "
+  },
+  {
+   "input": "  https://example.com/lead  ",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/lead  "
+  },
+  {
+   "input": "\thttps://ex\nample.com/tab\r/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/tab"
+  },
+  {
+   "input": "\thttps://ex\nample.com/tab\r/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/tab"
+  },
+  {
+   "input": "\thttps://ex\nample.com/tab\r/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/tab"
+  },
+  {
+   "input": "\thttps://ex\nample.com/tab\r/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/tab"
+  },
+  {
+   "input": "custom+scheme://Host/Path/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "custom+scheme://host/Path"
+  },
+  {
+   "input": "custom+scheme://Host/Path/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "custom+scheme://host/Path"
+  },
+  {
+   "input": "custom+scheme://Host/Path/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "custom+scheme://host/Path"
+  },
+  {
+   "input": "custom+scheme://Host/Path/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "custom+scheme://host/Path"
+  },
+  {
+   "input": "HTTP:/only-path/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "http:///only-path"
+  },
+  {
+   "input": "HTTP:/only-path/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "http:///only-path"
+  },
+  {
+   "input": "HTTP:/only-path/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "http:///only-path"
+  },
+  {
+   "input": "HTTP:/only-path/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "http:///only-path"
+  },
+  {
+   "input": "https://example.com/a#f#g",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a#f#g",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a#f#g"
+  },
+  {
+   "input": "https://example.com/a#f#g",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a#f#g",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a#f#g"
+  },
+  {
+   "input": "https://example.com/a?b#c?d",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a?b"
+  },
+  {
+   "input": "https://example.com/a?b#c?d",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a?b#c?d"
+  },
+  {
+   "input": "https://example.com/a?b#c?d",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a"
+  },
+  {
+   "input": "https://example.com/a?b#c?d",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a#c?d"
+  },
+  {
+   "input": "",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "#only-fragment",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "#only-fragment",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://#only-fragment"
+  },
+  {
+   "input": "#only-fragment",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "#only-fragment",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://#only-fragment"
+  },
+  {
+   "input": "?only=query",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://?only=query"
+  },
+  {
+   "input": "?only=query",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://?only=query"
+  },
+  {
+   "input": "?only=query",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "?only=query",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "https:",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "https:",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "https:",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "https:",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "https://",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "https://",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://"
+  },
+  {
+   "input": "https://",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "https://",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://"
+  },
+  {
+   "input": "/rooted/path/",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https:///rooted/path"
+  },
+  {
+   "input": "/rooted/path/",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https:///rooted/path"
+  },
+  {
+   "input": "/rooted/path/",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https:///rooted/path"
+  },
+  {
+   "input": "/rooted/path/",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https:///rooted/path"
+  },
+  {
+   "input": "https://example.com/a;/b;",
+   "remove_fragment": true,
+   "remove_query": false,
+   "expected": "https://example.com/a;/b"
+  },
+  {
+   "input": "https://example.com/a;/b;",
+   "remove_fragment": false,
+   "remove_query": false,
+   "expected": "https://example.com/a;/b"
+  },
+  {
+   "input": "https://example.com/a;/b;",
+   "remove_fragment": true,
+   "remove_query": true,
+   "expected": "https://example.com/a;/b"
+  },
+  {
+   "input": "https://example.com/a;/b;",
+   "remove_fragment": false,
+   "remove_query": true,
+   "expected": "https://example.com/a;/b"
+  }
+ ],
+ "hash": [
+  {
+   "input": "HTTPS://Example.COM/a/b/#frag",
+   "expected": "ed1d4137647b6cd085dda5d4a5b637b5e59f138e23ee1f99565e18872685c866"
+  },
+  {
+   "input": "https://example.com/",
+   "expected": "0f115db062b7c0dd030b16878c99dea5c354b49dc37b38eb8846179c7783e9d7"
+  },
+  {
+   "input": "https://example.com",
+   "expected": "100680ad546ce6a577f42f52df33b4cfdca756859e664b8d7de329b150d09ce9"
+  },
+  {
+   "input": "https://example.com//",
+   "expected": "100680ad546ce6a577f42f52df33b4cfdca756859e664b8d7de329b150d09ce9"
+  },
+  {
+   "input": "https://example.com/a//",
+   "expected": "2dce0a4c50441bfccfa9caf4b58c3cba6e06c420505dd829f0436de1aa44baac"
+  },
+  {
+   "input": "https://example.com/a/b?x=1&y=2#top",
+   "expected": "cf33aad9d6e692e31ed5ffe7efa3398ee40c9b8487e2302299d450428e687304"
+  },
+  {
+   "input": "https://x.com/a;p?q=1#f",
+   "expected": "afffe6baeb0448c7bd4920dff3b1ea685e0c1eaca9add5134a29c3e2c446858d"
+  },
+  {
+   "input": "https://x.com/a/b;p#f",
+   "expected": "12bd60877b5cfe4d19f1787e4fd869764b86238fc07c952b3ee396bfc9628677"
+  },
+  {
+   "input": "https://x.com/a.b;p=1/c",
+   "expected": "fcfa2da0524c9660129f320a7a80caa47c5fa11181122640e16ebf62a9b134ea"
+  },
+  {
+   "input": "http://user:pw@Host.COM:8080/p/#h",
+   "expected": "8083e04d7d1da39c46088a3fdad92fa247e9edb581d712ce0aed0f467d918e3f"
+  },
+  {
+   "input": "ftp://files.example.org/pub/x.txt#part",
+   "expected": "4be2b16a592f49d8aa4947014aef07e53288ddc7c45fb2e5617e92e465ea9ff5"
+  },
+  {
+   "input": "mailto:a@b.com#x",
+   "expected": "a8a08ba41d710f52a3c386f57520a5a340f17df008ae87cedede958bdc4dd0ae"
+  },
+  {
+   "input": "mailto:a@b.com?subject=hi",
+   "expected": "47278dd0f4ba1d385a589ff26b5a5717946aa08491e667e89681b5d6ac1a96d7"
+  },
+  {
+   "input": "example.com/x/",
+   "expected": "eaed817d5cb04539dae9909ec2839574d56a65416e7573eff8f6bd5951fc07a7"
+  },
+  {
+   "input": "example.com",
+   "expected": "270652fcfc540d9bfc655cd909f52304da4171f2fcfbd2e3c8e95ea87490b6bf"
+  },
+  {
+   "input": "//cdn.example.com/a/",
+   "expected": "f4fc97751022524844f2602b34c2592d98caf11cc773fa9acaecb981c1972fdc"
+  },
+  {
+   "input": "https://example.com/path with space/",
+   "expected": "2de5bd5c71beeddc5278b144dc6ebe3850838051426a1c6f85b174d49b1a7740"
+  },
+  {
+   "input": "https://example.com/%E2%9C%93/",
+   "expected": "81a47faf6d400ed01659253ece419bb4f15d0404681c121ac5c951d89c842457"
+  },
+  {
+   "input": "https://example.com/a?#",
+   "expected": "2dce0a4c50441bfccfa9caf4b58c3cba6e06c420505dd829f0436de1aa44baac"
+  },
+  {
+   "input": "https://example.com/a#",
+   "expected": "2dce0a4c50441bfccfa9caf4b58c3cba6e06c420505dd829f0436de1aa44baac"
+  },
+  {
+   "input": "https://example.com/?q=1",
+   "expected": "2adae9772e1a55f605d8c71d7b74313ff6c15f80d2afd7f39c3aa8be66970a7a"
+  },
+  {
+   "input": "https://example.com/a/?q=1/",
+   "expected": "8c1d6575def3040edae67bd7a795e309df3a45dbf3912a0a7765912c59e56567"
+  },
+  {
+   "input": "  https://example.com/lead  ",
+   "expected": "819bbd32a14de6b9f8a81fdeec04229ce520e4c3c51df58cf383356c35f31af8"
+  },
+  {
+   "input": "\thttps://ex\nample.com/tab\r/",
+   "expected": "21dafe3c948583501436a2f613a21e35a78a99c9d55bd392c53fa5709399d7eb"
+  },
+  {
+   "input": "custom+scheme://Host/Path/",
+   "expected": "8b9cb5cc027318a5de9a72adc4006106357249aa28d71e6a299c544ffb662336"
+  },
+  {
+   "input": "HTTP:/only-path/",
+   "expected": "4f45fe988300026fce7ca1fb7ca35cb7bd3e3366c034f8ce89ef96b28a607463"
+  },
+  {
+   "input": "https://example.com/a#f#g",
+   "expected": "2dce0a4c50441bfccfa9caf4b58c3cba6e06c420505dd829f0436de1aa44baac"
+  },
+  {
+   "input": "https://example.com/a?b#c?d",
+   "expected": "cb08e810c9eb970764496913696523e787bd7347bbbbafe64d99cafd326bfcdd"
+  },
+  {
+   "input": "",
+   "expected": "66dfeeedabf1f022d223bd6b9f464d1ca241d6da54ab7ade5b2c7758b4e08fa8"
+  },
+  {
+   "input": "#only-fragment",
+   "expected": "66dfeeedabf1f022d223bd6b9f464d1ca241d6da54ab7ade5b2c7758b4e08fa8"
+  },
+  {
+   "input": "?only=query",
+   "expected": "1a23c52fa47245bc98db97bf21c179be8177ed5e5c719976bd9f9bde9ba18237"
+  },
+  {
+   "input": "https:",
+   "expected": "66dfeeedabf1f022d223bd6b9f464d1ca241d6da54ab7ade5b2c7758b4e08fa8"
+  },
+  {
+   "input": "https://",
+   "expected": "66dfeeedabf1f022d223bd6b9f464d1ca241d6da54ab7ade5b2c7758b4e08fa8"
+  },
+  {
+   "input": "/rooted/path/",
+   "expected": "90196cf113d7ecaf540be88a23e149c3f34a54ae29d353508bd2162de878bea6"
+  },
+  {
+   "input": "https://example.com/a;/b;",
+   "expected": "72e41ddac413b7003ea720315d90cebab45491d5baa6f025dc5fa37e382c1929"
+  }
+ ],
+ "batch": [
+  {
+   "name": "mixed",
+   "remove_fragments": true,
+   "merge_metadata": true,
+   "input": [
+    {
+     "url": "https://a.com/x#one",
+     "title": "T",
+     "depth": 2,
+     "links": [
+      "l1",
+      "l2"
+     ],
+     "discovered_at": "2026-01-03"
+    },
+    {
+     "url": "https://a.com/x#two",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01"
+    },
+    {
+     "url": "https://a.com/x/",
+     "depth": 1,
+     "links": [],
+     "discovered_at": "2026-01-02",
+     "extra_field": 7
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0
+    },
+    {
+     "url": "https://a.com/z"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://a.com/x",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l1",
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01",
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da",
+     "fragments": [
+      "one",
+      "two"
+     ],
+     "merged_count": 3,
+     "source_urls": [
+      "https://a.com/x#one",
+      "https://a.com/x#two",
+      "https://a.com/x/"
+     ]
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0,
+     "url_hash": "794be49409816308b17480302bf0be7e995a596125d34efb969b0143846a1738"
+    },
+    {
+     "url": "https://a.com/z",
+     "url_hash": "8a8889f3d267624e1d06f4486a9c799d9d682d29878330ff9d90607d582334ad"
+    }
+   ],
+   "stats": {
+    "total_input": 5,
+    "total_output": 3,
+    "fragments_removed": 1,
+    "duplicates_merged": 2,
+    "urls_cleaned": 3
+   }
+  },
+  {
+   "name": "mixed",
+   "remove_fragments": true,
+   "merge_metadata": false,
+   "input": [
+    {
+     "url": "https://a.com/x#one",
+     "title": "T",
+     "depth": 2,
+     "links": [
+      "l1",
+      "l2"
+     ],
+     "discovered_at": "2026-01-03"
+    },
+    {
+     "url": "https://a.com/x#two",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01"
+    },
+    {
+     "url": "https://a.com/x/",
+     "depth": 1,
+     "links": [],
+     "discovered_at": "2026-01-02",
+     "extra_field": 7
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0
+    },
+    {
+     "url": "https://a.com/z"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://a.com/x",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01",
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0,
+     "url_hash": "794be49409816308b17480302bf0be7e995a596125d34efb969b0143846a1738"
+    },
+    {
+     "url": "https://a.com/z",
+     "url_hash": "8a8889f3d267624e1d06f4486a9c799d9d682d29878330ff9d90607d582334ad"
+    }
+   ],
+   "stats": {
+    "total_input": 5,
+    "total_output": 3,
+    "fragments_removed": 1,
+    "duplicates_merged": 2,
+    "urls_cleaned": 3
+   }
+  },
+  {
+   "name": "mixed",
+   "remove_fragments": false,
+   "merge_metadata": true,
+   "input": [
+    {
+     "url": "https://a.com/x#one",
+     "title": "T",
+     "depth": 2,
+     "links": [
+      "l1",
+      "l2"
+     ],
+     "discovered_at": "2026-01-03"
+    },
+    {
+     "url": "https://a.com/x#two",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01"
+    },
+    {
+     "url": "https://a.com/x/",
+     "depth": 1,
+     "links": [],
+     "discovered_at": "2026-01-02",
+     "extra_field": 7
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0
+    },
+    {
+     "url": "https://a.com/z"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://a.com/x#one",
+     "title": "T",
+     "depth": 2,
+     "links": [
+      "l1",
+      "l2"
+     ],
+     "discovered_at": "2026-01-03",
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://a.com/x#two",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01",
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://a.com/x",
+     "depth": 1,
+     "links": [],
+     "discovered_at": "2026-01-02",
+     "extra_field": 7,
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0,
+     "url_hash": "794be49409816308b17480302bf0be7e995a596125d34efb969b0143846a1738"
+    },
+    {
+     "url": "https://a.com/z",
+     "url_hash": "8a8889f3d267624e1d06f4486a9c799d9d682d29878330ff9d90607d582334ad"
+    }
+   ],
+   "stats": {
+    "total_input": 5,
+    "total_output": 5,
+    "fragments_removed": 0,
+    "duplicates_merged": 0,
+    "urls_cleaned": 5
+   }
+  },
+  {
+   "name": "mixed",
+   "remove_fragments": false,
+   "merge_metadata": false,
+   "input": [
+    {
+     "url": "https://a.com/x#one",
+     "title": "T",
+     "depth": 2,
+     "links": [
+      "l1",
+      "l2"
+     ],
+     "discovered_at": "2026-01-03"
+    },
+    {
+     "url": "https://a.com/x#two",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01"
+    },
+    {
+     "url": "https://a.com/x/",
+     "depth": 1,
+     "links": [],
+     "discovered_at": "2026-01-02",
+     "extra_field": 7
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0
+    },
+    {
+     "url": "https://a.com/z"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://a.com/x#one",
+     "title": "T",
+     "depth": 2,
+     "links": [
+      "l1",
+      "l2"
+     ],
+     "discovered_at": "2026-01-03",
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://a.com/x#two",
+     "content_type": "text/html",
+     "depth": 1,
+     "links": [
+      "l2",
+      "l3"
+     ],
+     "discovered_at": "2026-01-01",
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://a.com/x",
+     "depth": 1,
+     "links": [],
+     "discovered_at": "2026-01-02",
+     "extra_field": 7,
+     "url_hash": "6ce057ec563514915aa13616c7f728911a41c8b0022274e91a3204715aacf7da"
+    },
+    {
+     "url": "https://b.com/y",
+     "title": "Y",
+     "depth": 0,
+     "url_hash": "794be49409816308b17480302bf0be7e995a596125d34efb969b0143846a1738"
+    },
+    {
+     "url": "https://a.com/z",
+     "url_hash": "8a8889f3d267624e1d06f4486a9c799d9d682d29878330ff9d90607d582334ad"
+    }
+   ],
+   "stats": {
+    "total_input": 5,
+    "total_output": 5,
+    "fragments_removed": 0,
+    "duplicates_merged": 0,
+    "urls_cleaned": 5
+   }
+  },
+  {
+   "name": "ties",
+   "remove_fragments": true,
+   "merge_metadata": true,
+   "input": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first"
+    },
+    {
+     "url": "https://t.com/a#f",
+     "depth": 3,
+     "title": "second"
+    },
+    {
+     "url": "https://t.com/a#g",
+     "depth": 3,
+     "title": "third"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca",
+     "fragments": [
+      "f",
+      "g"
+     ],
+     "links": [],
+     "merged_count": 3,
+     "source_urls": [
+      "https://t.com/a",
+      "https://t.com/a#f",
+      "https://t.com/a#g"
+     ]
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 1,
+    "fragments_removed": 0,
+    "duplicates_merged": 2,
+    "urls_cleaned": 1
+   }
+  },
+  {
+   "name": "ties",
+   "remove_fragments": true,
+   "merge_metadata": false,
+   "input": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first"
+    },
+    {
+     "url": "https://t.com/a#f",
+     "depth": 3,
+     "title": "second"
+    },
+    {
+     "url": "https://t.com/a#g",
+     "depth": 3,
+     "title": "third"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 1,
+    "fragments_removed": 0,
+    "duplicates_merged": 2,
+    "urls_cleaned": 1
+   }
+  },
+  {
+   "name": "ties",
+   "remove_fragments": false,
+   "merge_metadata": true,
+   "input": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first"
+    },
+    {
+     "url": "https://t.com/a#f",
+     "depth": 3,
+     "title": "second"
+    },
+    {
+     "url": "https://t.com/a#g",
+     "depth": 3,
+     "title": "third"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    },
+    {
+     "url": "https://t.com/a#f",
+     "depth": 3,
+     "title": "second",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    },
+    {
+     "url": "https://t.com/a#g",
+     "depth": 3,
+     "title": "third",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 3,
+    "fragments_removed": 0,
+    "duplicates_merged": 0,
+    "urls_cleaned": 3
+   }
+  },
+  {
+   "name": "ties",
+   "remove_fragments": false,
+   "merge_metadata": false,
+   "input": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first"
+    },
+    {
+     "url": "https://t.com/a#f",
+     "depth": 3,
+     "title": "second"
+    },
+    {
+     "url": "https://t.com/a#g",
+     "depth": 3,
+     "title": "third"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://t.com/a",
+     "depth": 3,
+     "title": "first",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    },
+    {
+     "url": "https://t.com/a#f",
+     "depth": 3,
+     "title": "second",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    },
+    {
+     "url": "https://t.com/a#g",
+     "depth": 3,
+     "title": "third",
+     "url_hash": "039dfed7db86e3200f176dff0f2533fd626b9d78a36f766f1a28972ad649eaca"
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 3,
+    "fragments_removed": 0,
+    "duplicates_merged": 0,
+    "urls_cleaned": 3
+   }
+  },
+  {
+   "name": "fragments",
+   "remove_fragments": true,
+   "merge_metadata": true,
+   "input": [
+    {
+     "url": "https://c.com/p#k",
+     "links": [
+      "x"
+     ]
+    },
+    {
+     "url": "https://c.com/p",
+     "content_type": "a"
+    },
+    {
+     "url": "https://c.com/p#k",
+     "discovered_at": "2026-05-05"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://c.com/p",
+     "content_type": "a",
+     "url_hash": "8bf0f1124ab01ef348f4ed51a9fa422a70bae53388e9d79c44eee7db3e16a7dc",
+     "fragments": [
+      "k"
+     ],
+     "links": [
+      "x"
+     ],
+     "discovered_at": "2026-05-05",
+     "merged_count": 3,
+     "source_urls": [
+      "https://c.com/p#k",
+      "https://c.com/p",
+      "https://c.com/p#k"
+     ]
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 1,
+    "fragments_removed": 1,
+    "duplicates_merged": 2,
+    "urls_cleaned": 1
+   }
+  },
+  {
+   "name": "fragments",
+   "remove_fragments": true,
+   "merge_metadata": false,
+   "input": [
+    {
+     "url": "https://c.com/p#k",
+     "links": [
+      "x"
+     ]
+    },
+    {
+     "url": "https://c.com/p",
+     "content_type": "a"
+    },
+    {
+     "url": "https://c.com/p#k",
+     "discovered_at": "2026-05-05"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://c.com/p",
+     "content_type": "a",
+     "url_hash": "8bf0f1124ab01ef348f4ed51a9fa422a70bae53388e9d79c44eee7db3e16a7dc"
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 1,
+    "fragments_removed": 1,
+    "duplicates_merged": 2,
+    "urls_cleaned": 1
+   }
+  },
+  {
+   "name": "fragments",
+   "remove_fragments": false,
+   "merge_metadata": true,
+   "input": [
+    {
+     "url": "https://c.com/p#k",
+     "links": [
+      "x"
+     ]
+    },
+    {
+     "url": "https://c.com/p",
+     "content_type": "a"
+    },
+    {
+     "url": "https://c.com/p#k",
+     "discovered_at": "2026-05-05"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://c.com/p#k",
+     "links": [
+      "x"
+     ],
+     "url_hash": "8bf0f1124ab01ef348f4ed51a9fa422a70bae53388e9d79c44eee7db3e16a7dc",
+     "fragments": [
+      "k"
+     ],
+     "discovered_at": "2026-05-05",
+     "merged_count": 2,
+     "source_urls": [
+      "https://c.com/p#k",
+      "https://c.com/p#k"
+     ]
+    },
+    {
+     "url": "https://c.com/p",
+     "content_type": "a",
+     "url_hash": "8bf0f1124ab01ef348f4ed51a9fa422a70bae53388e9d79c44eee7db3e16a7dc"
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 2,
+    "fragments_removed": 0,
+    "duplicates_merged": 1,
+    "urls_cleaned": 2
+   }
+  },
+  {
+   "name": "fragments",
+   "remove_fragments": false,
+   "merge_metadata": false,
+   "input": [
+    {
+     "url": "https://c.com/p#k",
+     "links": [
+      "x"
+     ]
+    },
+    {
+     "url": "https://c.com/p",
+     "content_type": "a"
+    },
+    {
+     "url": "https://c.com/p#k",
+     "discovered_at": "2026-05-05"
+    }
+   ],
+   "output": [
+    {
+     "url": "https://c.com/p#k",
+     "links": [
+      "x"
+     ],
+     "url_hash": "8bf0f1124ab01ef348f4ed51a9fa422a70bae53388e9d79c44eee7db3e16a7dc"
+    },
+    {
+     "url": "https://c.com/p",
+     "content_type": "a",
+     "url_hash": "8bf0f1124ab01ef348f4ed51a9fa422a70bae53388e9d79c44eee7db3e16a7dc"
+    }
+   ],
+   "stats": {
+    "total_input": 3,
+    "total_output": 2,
+    "fragments_removed": 0,
+    "duplicates_merged": 1,
+    "urls_cleaned": 2
+   }
+  }
+ ]
+}
