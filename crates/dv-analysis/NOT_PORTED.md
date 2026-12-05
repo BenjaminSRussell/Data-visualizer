@@ -8,7 +8,6 @@ from `parity/analysis/gen_golden.py`.
 
 | Python item | Why |
 |---|---|
-| `analysis/fetch_content.py` (`execute`, httpx async crawler; re-exported as `analysis.fetch_content`) | Network fetch path. Not reachable from the pipeline, the validator or any CLI command; needs live HTTP. |
 | `manage.py migrate` (`app.migrations.apply_migrations`) | Belongs to the web app crate (dv-app), not to analysis. |
 | `run.sh` / `flush_outputs.sh` shell logic (Homebrew + postgres checks, venv creation, pip install, `organize`, archive tarballs) | Environment bootstrap of the Python toolchain; irrelevant for a single binary. The `analyze`, `validate`, `flush`, `summary` behaviours are provided by the `dv-analysis` subcommands instead. |
 | `NumpyEncoder` (master_pipeline) | numpy scalar/array serialisation; Rust values are already plain JSON. |
@@ -17,6 +16,19 @@ from `parity/analysis/gen_golden.py`.
 | `print_summary(results)` pretty printers of each analyzer | Ported as `format_summary` (returns `String`); stdout formatting is not parity-tested. |
 
 ## Known deviations (verified or documented, not silent)
+
+* **fetch_content** (`fetch_content.rs`, `dv-analysis fetch-content`): ported with `ureq` (rustls) and
+  checked by `tests/fetch_content.rs` against goldens from the original Python
+  (`parity/analysis/gen_fetch_golden.py`, `golden/fetch_*.json`, served from
+  `http_fixtures/scenarios.json`, no live network; 26 cases: html, charsets, binary, 204, ~0.7 MB
+  body, redirect chain/loop/no-Location, 404/5xx retries, flaky recovery, timeouts, custom headers,
+  defaults). Original quirk kept: after a retry that ends in success `error` still holds the
+  previous attempt's message. Not covered/deviating: Content-Encoding decompression
+  (gzip/deflate/br) is not decoded, charsets other than utf-8/latin-1/ascii decode as utf-8, env
+  proxies are ignored, and the text of non-timeout transport errors (connection refused, reset,
+  TLS) is library specific (`Request error: <msg>`), so only the prefix matches Python; those
+  paths are untested. Python's `execute_sync` event-loop wrapper has no Rust counterpart (the
+  Rust `execute` is already synchronous).
 
 * **Shapiro-Wilk p-value** (statistical analyzer): scipy's swilk is re-implemented; p differs from
   scipy by about 1e-9 (relative) on small samples. The parity test uses 1e-7 for paths containing

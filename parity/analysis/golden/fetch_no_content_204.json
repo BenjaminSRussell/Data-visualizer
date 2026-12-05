@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "no_content_204",
+ "hits": 1,
+ "result": {
+  "content": "",
+  "content_type": "",
+  "error": null,
+  "final_url": "{BASE}/empty204",
+  "status_code": 204
+ }
+}

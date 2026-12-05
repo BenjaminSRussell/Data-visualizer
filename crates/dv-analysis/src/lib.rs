@@ -7,6 +7,7 @@
 pub mod analyzers;
 pub mod config;
 pub mod data_validator;
+pub mod fetch_content;
 pub mod general_metrics;
 pub mod load_urls;
 pub mod master_pipeline;

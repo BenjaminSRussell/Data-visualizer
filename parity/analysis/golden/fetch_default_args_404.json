@@ -1,0 +1,12 @@
+{
+ "args": {},
+ "case": "default_args_404",
+ "hits": 3,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "text/html",
+  "error": "HTTP 404",
+  "final_url": "{BASE}/missing?c=defaults",
+  "status_code": 404
+ }
+}

@@ -78,6 +78,19 @@ enum Cmd {
         #[arg(long)]
         validate: bool,
     },
+    /// Fetch a URL with retry/timeout controls (analysis/fetch_content.py); prints JSON
+    FetchContent {
+        url: String,
+        /// Request timeout in seconds (default: ANALYSIS_REQUEST_TIMEOUT_SECONDS / 30)
+        #[arg(long)]
+        timeout: Option<f64>,
+        /// Max attempts (default: ANALYSIS_MAX_RETRIES / 3)
+        #[arg(long)]
+        max_retries: Option<i64>,
+        /// Extra request header, `Name: value` (repeatable)
+        #[arg(long = "header", short = 'H')]
+        headers: Vec<String>,
+    },
     /// scripts/check_no_emoji.py
     CheckNoEmoji { paths: Vec<String> },
     /// scripts/check_quality.py
@@ -275,6 +288,29 @@ fn real_main() -> Result<i32> {
                 println!("Loaded {} URLs from {file}", urls.len());
             }
             Ok(0)
+        }
+        Cmd::FetchContent {
+            url,
+            timeout,
+            max_retries,
+            headers,
+        } => {
+            let settings = Settings::from_env()?;
+            let mut map = indexmap::IndexMap::new();
+            for h in &headers {
+                let (k, v) = h
+                    .split_once(':')
+                    .ok_or_else(|| anyhow::anyhow!("header must be `Name: value`: {h}"))?;
+                map.insert(k.trim().to_string(), v.trim().to_string());
+            }
+            let r = dv_analysis::fetch_content::execute(
+                &url,
+                timeout.unwrap_or(settings.performance.request_timeout_seconds),
+                max_retries.unwrap_or(settings.max_retries),
+                Some(&map),
+            )?;
+            println!("{}", serde_json::to_string_pretty(&r)?);
+            Ok(if r.error.is_none() { 0 } else { 1 })
         }
         Cmd::CheckNoEmoji { paths } => {
             let (rc, lines) = scripts::check_no_emoji(&paths);

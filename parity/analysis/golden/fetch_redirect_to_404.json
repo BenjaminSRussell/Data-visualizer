@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 2,
+  "timeout": 5.0
+ },
+ "case": "redirect_to_404",
+ "hits": 2,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "text/html",
+  "error": "HTTP 404",
+  "final_url": "{BASE}/missing_r",
+  "status_code": 404
+ }
+}

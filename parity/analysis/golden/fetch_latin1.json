@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "latin1",
+ "hits": 1,
+ "result": {
+  "content": "<html><body>café naïve</body></html>\n",
+  "content_type": "text/html; charset=ISO-8859-1",
+  "error": null,
+  "final_url": "{BASE}/latin1",
+  "status_code": 200
+ }
+}

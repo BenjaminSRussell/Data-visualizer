@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 1,
+  "timeout": 5.0
+ },
+ "case": "echo_default_headers",
+ "hits": 1,
+ "result": {
+  "content": "{\"accept\":\"*/*\",\"user-agent\":\"Mozilla/5.0 (compatible; SitemapAnalyzer/1.0)\",\"x-custom\":null}",
+  "content_type": "application/json",
+  "error": null,
+  "final_url": "{BASE}/echo?c=default",
+  "status_code": 200
+ }
+}
