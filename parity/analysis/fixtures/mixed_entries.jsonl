@@ -1,0 +1,9 @@
+{"url": "https://example.com"}
+"https://example.org"
+{"url": ""}
+invalid
+
+[1,2]
+{"no_url": 1}
+{"url": 5}
+{"url":"https://a.test/x","depth":2}

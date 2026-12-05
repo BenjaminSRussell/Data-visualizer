@@ -1,0 +1,8 @@
+{"url": "https://example.com/ok", "url_normalized": "https://example.com/ok", "depth": 1, "parent_url": null, "fragments": [], "discovered_at": 1700000001, "queued_at": 1700000001, "crawled_at": 1700000101, "response_time_ms": 100, "status_code": 200, "content_type": "text/html", "content_length": 1000, "title": "T", "links": []}
+{"url": ""}
+{"url": 1, "depth": 0, "status_code": 200, "content_type": "x", "links": []}
+{"depth": 1, "status_code": 200, "content_type": "x", "links": []}
+{"url": "https://e.com/n", "depth": "1", "status_code": 200, "content_type": "x", "links": []}
+{"url": "https://e.com/n", "depth": 1, "status_code": "200", "content_type": "x", "links": "nope"}
+{"url": "https://e.com/n", "depth": 1, "status_code": 200, "content_type": 5, "links": [], "title": 5}
+{"url": "https://e.com/ok2", "depth": 1, "status_code": null, "content_type": "x", "links": [], "response_time_ms": 1}
