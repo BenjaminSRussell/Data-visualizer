@@ -1,0 +1,6 @@
+[package]
+name = "dv-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
