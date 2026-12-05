@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "json",
+ "hits": 1,
+ "result": {
+  "content": "{\"a\": 1, \"b\": [1, 2, 3]}\n",
+  "content_type": "application/json",
+  "error": null,
+  "final_url": "{BASE}/json",
+  "status_code": 200
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 0.3
+ },
+ "case": "timeout_then_ok",
+ "hits": 2,
+ "result": {
+  "content": "<!DOCTYPE html>\n<html><head><title>Fixture é中</title></head>\n<body><h1>Hello</h1><a href=\"/next\">next</a></body></html>\n",
+  "content_type": "text/html; charset=utf-8",
+  "error": "Timeout after 0.3s",
+  "final_url": "{BASE}/slow_first",
+  "status_code": 200
+ }
+}

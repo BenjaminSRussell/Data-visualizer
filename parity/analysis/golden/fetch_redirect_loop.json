@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 2,
+  "timeout": 5.0
+ },
+ "case": "redirect_loop",
+ "hits": 42,
+ "result": {
+  "content": null,
+  "content_type": null,
+  "error": "Request error: Exceeded maximum allowed redirects.",
+  "final_url": "{BASE}/loop",
+  "status_code": null
+ }
+}

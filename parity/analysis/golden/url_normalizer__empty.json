@@ -1,0 +1,27 @@
+{
+ "batch_default": [],
+ "batch_default_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 0,
+  "total_output": 0,
+  "urls_cleaned": 0
+ },
+ "batch_keep_fragments": [],
+ "batch_keep_fragments_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 0,
+  "total_output": 0,
+  "urls_cleaned": 0
+ },
+ "batch_no_merge": [],
+ "batch_no_merge_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 0,
+  "total_output": 0,
+  "urls_cleaned": 0
+ },
+ "per_url": {}
+}

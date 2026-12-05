@@ -1,0 +1,1980 @@
+{
+ "count_fragments": {
+  "fragment_distribution": {},
+  "fragment_percentage": 0.0,
+  "total_urls": 40,
+  "unique_fragments": 0,
+  "urls_with_fragments": 0
+ },
+ "depth_distribution": {
+  "average": 3.925,
+  "distribution": {
+   "2": 1,
+   "3": 14,
+   "4": 14,
+   "5": 9,
+   "6": 2
+  },
+  "max": 6,
+  "min": 2,
+  "total_urls": 40
+ },
+ "pairs": [
+  {
+   "a": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx",
+   "b": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2023/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx",
+   "b": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/1996/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx",
+   "b": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/schools-colleges/ceta/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx",
+   "b": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/giving/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx",
+   "b": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2018/01/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/2018/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx",
+   "b": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/about/campus-leadership/office-provost/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+   "b": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/hartt-community-division/classes-lessons/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx",
+   "b": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx",
+   "b": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2018/05/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/2018/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx",
+   "b": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/news/press-releases/2019/11/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/news/press-releases/2019/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx",
+   "b": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/schools-colleges/ceta/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx",
+   "b": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/barney/academics/strategic-management/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/barney/academics/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx",
+   "b": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2025/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx",
+   "b": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/unotes/2025/10/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/unotes/2025/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx",
+   "b": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/barney/student-life/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/barney/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx",
+   "b": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/graduate-professional-studies/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx",
+   "b": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx",
+   "b": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/about/policies/title-ix/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/about/policies/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx",
+   "b": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/student-life/clubs-activities/recreation/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/student-life/clubs-activities/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx",
+   "b": "https://www.hartford.edu/directory/hartt/landy-rachel.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/directory/hartt/landy-rachel.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/library/services/dissertation-submission/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/library/services/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/directory/hartt/landy-rachel.aspx",
+   "b": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/directory/hartt/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/directory/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx",
+   "b": "https://www.hartford.edu/news/unsubscribe-form.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/news/unsubscribe-form.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/library/open-educational-resources/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/library/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/news/unsubscribe-form.aspx",
+   "b": "https://www.hartford.edu/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/news/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx",
+   "b": "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2004/11/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/2004/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx",
+   "b": "https://www.hartford.edu/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/directory/hillyer/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/directory/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx",
+   "b": "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/unotes/2025/06/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/unotes/2025/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx",
+   "b": "https://www.hartford.edu/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2018/09/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/2018/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx",
+   "b": "https://www.hartford.edu/directory/hartt/brasch-blake.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/directory/hartt/brasch-blake.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/unotes/2025/09/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/unotes/2025/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/directory/hartt/brasch-blake.aspx",
+   "b": "https://www.hartford.edu/directory/staff/hayes-maggie.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/directory/staff/hayes-maggie.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/directory/hartt/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/directory/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/directory/staff/hayes-maggie.aspx",
+   "b": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/directory/staff/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/directory/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+   "b": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx",
+   "b": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/schools-colleges/art/about/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/schools-colleges/art/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx",
+   "b": "https://www.hartford.edu/directory/ceta/bravo-julio.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/directory/ceta/bravo-julio.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/directory/ceta/bravo-julio.aspx",
+   "b": "https://www.hartford.edu/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/directory/ceta/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/directory/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx",
+   "b": "https://www.hartford.edu/success-stories/2020/ss-artsscience-James%20Pickney.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2020/ss-artsscience-James%20Pickney.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/unotes/2025/06/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/unotes/2025/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2020/ss-artsscience-James%20Pickney.aspx",
+   "b": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2020/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx",
+   "b": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/barney/academics/strategic-management/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx",
+   "b": "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2019/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx",
+   "b": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/directory/hartt/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/directory/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx",
+   "b": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx",
+   "internal": true,
+   "resolved": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx",
+   "resolved_abs": "https://www.hartford.edu/root",
+   "resolved_base": "https://www.hartford.edu/success-stories/2020/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://www.hartford.edu/success-stories/x/y?z=1#f",
+   "same_domain": true
+  }
+ ],
+ "per_url": {
+  "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/about/campus-leadership/office-provost/faculty-development/default.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "about",
+     "campus-leadership",
+     "office-provost",
+     "faculty-development",
+     "default.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 72,
+   "path_segments": [
+    "about",
+    "campus-leadership",
+    "office-provost",
+    "faculty-development",
+    "default.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "about",
+     "offices-divisions",
+     "institutional-advancement",
+     "planned-giving",
+     "contact-us-pg.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 84,
+   "path_segments": [
+    "about",
+    "offices-divisions",
+    "institutional-advancement",
+    "planned-giving",
+    "contact-us-pg.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/about/policies/title-ix/on-off-campus-resources.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "about",
+     "policies",
+     "title-ix",
+     "on-off-campus-resources.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 53,
+   "path_segments": [
+    "about",
+    "policies",
+    "title-ix",
+    "on-off-campus-resources.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "academics",
+     "graduate-professional-studies",
+     "graduate-media",
+     "online-grad-msba.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 77,
+   "path_segments": [
+    "academics",
+    "graduate-professional-studies",
+    "graduate-media",
+    "online-grad-msba.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/library/open-educational-resources/default.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "academics",
+     "library",
+     "open-educational-resources",
+     "default.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 58,
+   "path_segments": [
+    "academics",
+    "library",
+    "open-educational-resources",
+    "default.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/library/services/dissertation-submission/thesis.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "academics",
+     "library",
+     "services",
+     "dissertation-submission",
+     "thesis.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 63,
+   "path_segments": [
+    "academics",
+    "library",
+    "services",
+    "dissertation-submission",
+    "thesis.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/schools-colleges/art/about/facilities.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "academics",
+     "schools-colleges",
+     "art",
+     "about",
+     "facilities.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 53,
+   "path_segments": [
+    "academics",
+    "schools-colleges",
+    "art",
+    "about",
+    "facilities.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "academics",
+     "schools-colleges",
+     "arts-sciences",
+     "career-ready",
+     "engaged-learning.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 76,
+   "path_segments": [
+    "academics",
+    "schools-colleges",
+    "arts-sciences",
+    "career-ready",
+    "engaged-learning.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+    "path_depth": 6,
+    "path_segments": [
+     "academics",
+     "schools-colleges",
+     "ceta",
+     "academics",
+     "department-of-electrical-and-computer-engineering",
+     "bs-in-electrical-engineering.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 6,
+   "path_length": 126,
+   "path_segments": [
+    "academics",
+    "schools-colleges",
+    "ceta",
+    "academics",
+    "department-of-electrical-and-computer-engineering",
+    "bs-in-electrical-engineering.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/schools-colleges/ceta/academics/departments.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "academics",
+     "schools-colleges",
+     "ceta",
+     "academics",
+     "departments.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 59,
+   "path_segments": [
+    "academics",
+    "schools-colleges",
+    "ceta",
+    "academics",
+    "departments.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/schools-colleges/ceta/admission/graduate-requirements.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "academics",
+     "schools-colleges",
+     "ceta",
+     "admission",
+     "graduate-requirements.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 69,
+   "path_segments": [
+    "academics",
+    "schools-colleges",
+    "ceta",
+    "admission",
+    "graduate-requirements.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx",
+    "path_depth": 6,
+    "path_segments": [
+     "academics",
+     "schools-colleges",
+     "enhp",
+     "academics",
+     "department-of-health-sciences",
+     "health-exploratory.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 6,
+   "path_length": 96,
+   "path_segments": [
+    "academics",
+    "schools-colleges",
+    "enhp",
+    "academics",
+    "department-of-health-sciences",
+    "health-exploratory.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "barney",
+     "academics",
+     "strategic-management",
+     "business-administration",
+     "dual-msat-mba.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 81,
+   "path_segments": [
+    "barney",
+    "academics",
+    "strategic-management",
+    "business-administration",
+    "dual-msat-mba.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/barney/academics/strategic-management/mba.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "barney",
+     "academics",
+     "strategic-management",
+     "mba.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 47,
+   "path_segments": [
+    "barney",
+    "academics",
+    "strategic-management",
+    "mba.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/barney/student-life/student-ambassador-program.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "barney",
+     "student-life",
+     "student-ambassador-program.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 52,
+   "path_segments": [
+    "barney",
+    "student-life",
+    "student-ambassador-program.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/directory/ceta/bravo-julio.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/directory/ceta/bravo-julio.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "directory",
+     "ceta",
+     "bravo-julio.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 32,
+   "path_segments": [
+    "directory",
+    "ceta",
+    "bravo-julio.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/directory/hartt/brasch-blake.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/directory/hartt/brasch-blake.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "directory",
+     "hartt",
+     "brasch-blake.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 34,
+   "path_segments": [
+    "directory",
+    "hartt",
+    "brasch-blake.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/directory/hartt/kelly-sondra.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "directory",
+     "hartt",
+     "kelly-sondra.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 34,
+   "path_segments": [
+    "directory",
+    "hartt",
+    "kelly-sondra.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/directory/hartt/landy-rachel.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/directory/hartt/landy-rachel.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "directory",
+     "hartt",
+     "landy-rachel.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 34,
+   "path_segments": [
+    "directory",
+    "hartt",
+    "landy-rachel.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/directory/hillyer/bullard-stephan.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "directory",
+     "hillyer",
+     "bullard-stephan.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 39,
+   "path_segments": [
+    "directory",
+    "hillyer",
+    "bullard-stephan.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/directory/staff/hayes-maggie.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/directory/staff/hayes-maggie.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "directory",
+     "staff",
+     "hayes-maggie.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 34,
+   "path_segments": [
+    "directory",
+    "staff",
+    "hayes-maggie.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "giving",
+     "do-not-use-planned-giving-new",
+     "contact-planned-giving.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 65,
+   "path_segments": [
+    "giving",
+    "do-not-use-planned-giving-new",
+    "contact-planned-giving.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "hartt-community-division",
+     "classes-lessons",
+     "music",
+     "chamber-music.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 66,
+   "path_segments": [
+    "hartt-community-division",
+    "classes-lessons",
+    "music",
+    "chamber-music.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx",
+    "path_depth": 5,
+    "path_segments": [
+     "news",
+     "press-releases",
+     "2019",
+     "11",
+     "ns-as-center-social-research-opioid-problem.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 5,
+   "path_length": 77,
+   "path_segments": [
+    "news",
+    "press-releases",
+    "2019",
+    "11",
+    "ns-as-center-social-research-opioid-problem.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/news/unsubscribe-form.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/news/unsubscribe-form.aspx",
+    "path_depth": 2,
+    "path_segments": [
+     "news",
+     "unsubscribe-form.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 2,
+   "path_length": 27,
+   "path_segments": [
+    "news",
+    "unsubscribe-form.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/student-life/clubs-activities/recreation/default.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "student-life",
+     "clubs-activities",
+     "recreation",
+     "default.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 54,
+   "path_segments": [
+    "student-life",
+    "clubs-activities",
+    "recreation",
+    "default.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/1996/jon-paul-venoit-96.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "success-stories",
+     "1996",
+     "jon-paul-venoit-96.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 45,
+   "path_segments": [
+    "success-stories",
+    "1996",
+    "jon-paul-venoit-96.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "success-stories",
+     "2004",
+     "11",
+     "ss-hillyer-ebony-wright-campbell.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 62,
+   "path_segments": [
+    "success-stories",
+    "2004",
+    "11",
+    "ss-hillyer-ebony-wright-campbell.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "success-stories",
+     "2018",
+     "01",
+     "ss-ceta-afam%20chiagoro-18.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 56,
+   "path_segments": [
+    "success-stories",
+    "2018",
+    "01",
+    "ss-ceta-afam%20chiagoro-18.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2018/05/ss-barney-mullen-18.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "success-stories",
+     "2018",
+     "05",
+     "ss-barney-mullen-18.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 49,
+   "path_segments": [
+    "success-stories",
+    "2018",
+    "05",
+    "ss-barney-mullen-18.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2018/09/ss-enhp-rubinstein.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "success-stories",
+     "2018",
+     "09",
+     "ss-enhp-rubinstein.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 48,
+   "path_segments": [
+    "success-stories",
+    "2018",
+    "09",
+    "ss-enhp-rubinstein.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2019/ss-as-kaylah-miller-19.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "success-stories",
+     "2019",
+     "ss-as-kaylah-miller-19.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 49,
+   "path_segments": [
+    "success-stories",
+    "2019",
+    "ss-as-kaylah-miller-19.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2020/ss-artsscience-James%20Pickney.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2020/ss-artsscience-James%20Pickney.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "success-stories",
+     "2020",
+     "ss-artsscience-James%20Pickney.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 57,
+   "path_segments": [
+    "success-stories",
+    "2020",
+    "ss-artsscience-James%20Pickney.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "success-stories",
+     "2020",
+     "ss-ceta-keshawn-smith-20-m-22.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 56,
+   "path_segments": [
+    "success-stories",
+    "2020",
+    "ss-ceta-keshawn-smith-20-m-22.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2023/ss-hartt-chris-ramos-23.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "success-stories",
+     "2023",
+     "ss-hartt-chris-ramos-23.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 50,
+   "path_segments": [
+    "success-stories",
+    "2023",
+    "ss-hartt-chris-ramos-23.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/success-stories/2025/ss-barney-kristen-citerella-m25.aspx",
+    "path_depth": 3,
+    "path_segments": [
+     "success-stories",
+     "2025",
+     "ss-barney-kristen-citerella-m25.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 3,
+   "path_length": 58,
+   "path_segments": [
+    "success-stories",
+    "2025",
+    "ss-barney-kristen-citerella-m25.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "unotes",
+     "2025",
+     "06",
+     "ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 91,
+   "path_segments": [
+    "unotes",
+    "2025",
+    "06",
+    "ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "unotes",
+     "2025",
+     "06",
+     "exercise-physiology-study-seeking-participants.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 67,
+   "path_segments": [
+    "unotes",
+    "2025",
+    "06",
+    "exercise-physiology-study-seeking-participants.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "unotes",
+     "2025",
+     "09",
+     "hartford-art-school-hosts-national-portfolio-day.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 69,
+   "path_segments": [
+    "unotes",
+    "2025",
+    "09",
+    "hartford-art-school-hosts-national-portfolio-day.aspx"
+   ],
+   "query_param_count": 0
+  },
+  "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx": {
+   "base_url": "https://www.hartford.edu",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "www.hartford.edu",
+    "netloc": "www.hartford.edu",
+    "password": null,
+    "path": "/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx",
+    "path_depth": 4,
+    "path_segments": [
+     "unotes",
+     "2025",
+     "10",
+     "call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": "aspx",
+   "fragment": null,
+   "path_depth": 4,
+   "path_length": 87,
+   "path_segments": [
+    "unotes",
+    "2025",
+    "10",
+    "call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   ],
+   "query_param_count": 0
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "classify": [
+  "shallow",
+  "shallow",
+  "optimal",
+  "optimal",
+  "optimal",
+  "deep",
+  "deep",
+  "deep",
+  "very_deep",
+  "very_deep",
+  "very_deep",
+  "very_deep"
+ ],
+ "depth_distribution": {
+  "average": 1.0,
+  "distribution": {
+   "1": 9
+  },
+  "histogram": {
+   "1": 9
+  },
+  "max": 1,
+  "median": 1,
+  "min": 1,
+  "total_urls": 9
+ },
+ "depth_flow": {
+  "1": {
+   "avg_children": 0.5,
+   "count": 4,
+   "max_children": 2,
+   "min_children": 0,
+   "total_children": 2
+  },
+  "2": {
+   "avg_children": 0.0,
+   "count": 4,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0
+  },
+  "3": {
+   "avg_children": 0.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0
+  }
+ },
+ "depth_patterns": {
+  "1": {
+   "avg_links": 0.0,
+   "avg_path_length": 2.25,
+   "count": 4,
+   "fragment_percentage": 25.0,
+   "query_percentage": 25.0,
+   "sample_urls": [
+    "https://example.com/p",
+    "https://example.com/p#a",
+    "https://example.com/p/",
+    "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   ]
+  },
+  "2": {
+   "avg_links": 0.5,
+   "avg_path_length": 2.0,
+   "count": 4,
+   "fragment_percentage": 25.0,
+   "query_percentage": 50.0,
+   "sample_urls": [
+    "https://example.com/q",
+    "https://example.com/q#x",
+    "https://example.com/q?a=1&b=2",
+    "https://example.com/q?b=2&a=1"
+   ]
+  },
+  "3": {
+   "avg_links": 0.0,
+   "avg_path_length": 2.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "query_percentage": 0.0,
+   "sample_urls": [
+    "https://example.com/r"
+   ]
+  }
+ },
+ "health_default": {
+  "depth_score": 0.0,
+  "optimal_count": 0,
+  "optimal_percentage": 0.0,
+  "too_deep": 0,
+  "too_shallow": 9,
+  "total_urls": 9
+ },
+ "health_range": {
+  "depth_score": 100.0,
+  "optimal_count": 9,
+  "optimal_percentage": 100.0,
+  "too_deep": 0,
+  "too_shallow": 0,
+  "total_urls": 9
+ },
+ "max_depth": 3
+}

@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "not_found",
+ "hits": 3,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "text/html",
+  "error": "HTTP 404",
+  "final_url": "{BASE}/missing",
+  "status_code": 404
+ }
+}

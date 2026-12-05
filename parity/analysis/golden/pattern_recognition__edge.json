@@ -1,0 +1,91 @@
+{
+ "patterns": {
+  "file_patterns": {
+   "extension_distribution": {
+    "gz": 1,
+    "html": 2,
+    "json": 1,
+    "pdf": 1,
+    "php": 1
+   },
+   "unique_extensions": 5,
+   "urls_with_extensions": 6
+  },
+  "id_patterns": {
+   "id_range": [
+    31,
+    67890
+   ],
+   "total_numeric_ids": 10,
+   "unique_numeric_ids": 9,
+   "urls_with_numeric_ids": 9,
+   "urls_with_uuids": 1
+  },
+  "naming_conventions": {
+   "common_prefixes": {},
+   "kebab_case_urls": 5,
+   "separator_usage": {
+    "-": 23,
+    ".": 11,
+    "_": 1
+   },
+   "snake_case_urls": 0
+  },
+  "structure_patterns": {
+   "depth_structure_variety": {
+    "0": 1,
+    "1": 9,
+    "12": 1,
+    "2": 7,
+    "3": 7,
+    "4": 3,
+    "5": 1
+   },
+   "most_common_structures": {
+    "/": 2,
+    "/<FILE>": 1,
+    "/<FILE>/a/<FILE>/b/c": 1,
+    "/Path/<FILE>": 1,
+    "/a": 1,
+    "/a%2Fb/%7Euser/%E2%9C%93": 1,
+    "/a/b": 1,
+    "/a/b/<FILE>": 1,
+    "/admin/login": 1,
+    "/api/v1/users/<NUM>": 3,
+    "/blog/<NUM>/<NUM>/hello-world": 1,
+    "/blog/<NUM>/<NUM>/second-post": 1,
+    "/dashboard/stats": 1,
+    "/docs/guide/<FILE>": 1,
+    "/page": 1,
+    "/pfad/seite": 1,
+    "/products/hats/<NUM>": 1,
+    "/products/shoes/<NUM>": 2,
+    "/search": 1,
+    "/straße/café": 1
+   },
+   "unique_structures": 29
+  },
+  "temporal_patterns": {
+   "has_temporal_patterns": true,
+   "month_distribution": {
+    "1": 1,
+    "12": 1,
+    "5": 1
+   },
+   "most_common_months": {
+    "1": 1,
+    "12": 1,
+    "5": 1
+   },
+   "unique_years": 2,
+   "year_distribution": {
+    "2023": 2,
+    "2024": 1
+   },
+   "year_month_patterns": 3,
+   "years_found": 3
+  }
+ },
+ "template": "<DOMAIN>/",
+ "template_pair": "a.test/x/<NUM>/y"
+}

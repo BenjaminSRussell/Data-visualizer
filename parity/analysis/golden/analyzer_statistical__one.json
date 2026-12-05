@@ -1,0 +1,240 @@
+{
+ "anomalies": {
+  "depth_outliers": {
+   "count": 0,
+   "examples": [],
+   "lower_bound": 0.0,
+   "percentage": 0.0,
+   "upper_bound": 0.0
+  },
+  "link_count_outliers": {
+   "count": 0,
+   "examples": [],
+   "lower_bound": 0.0,
+   "percentage": 0.0,
+   "upper_bound": 0.0
+  },
+  "path_length_outliers": {
+   "count": 0,
+   "examples": [],
+   "lower_bound": 5.0,
+   "percentage": 0.0,
+   "upper_bound": 5.0
+  }
+ },
+ "content_analysis": {
+  "content_types": {
+   "text/html": 1
+  },
+  "status_codes": {
+   "200": 1
+  },
+  "success_rate": 100.0
+ },
+ "correlations": {},
+ "depth_analysis": {
+  "0": {
+   "avg_links": 0.0,
+   "avg_path_length": 5.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  }
+ },
+ "distributions": {
+  "depth_distribution": {
+   "0": 1
+  },
+  "depth_histogram": {
+   "bins": [
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+   ],
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "name": "Depth"
+  },
+  "link_count_histogram": {
+   "bins": [
+    -0.5,
+    -0.45,
+    -0.4,
+    -0.35,
+    -0.3,
+    -0.25,
+    -0.2,
+    -0.15,
+    -0.1,
+    -0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5
+   ],
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "name": "Link Count"
+  },
+  "path_length_histogram": {
+   "bins": [
+    4.5,
+    4.55,
+    4.6,
+    4.65,
+    4.7,
+    4.75,
+    4.8,
+    4.85,
+    4.9,
+    4.95,
+    5.0,
+    5.05,
+    5.1,
+    5.15,
+    5.2,
+    5.25,
+    5.3,
+    5.35,
+    5.4,
+    5.45,
+    5.5
+   ],
+   "counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "name": "Path Length"
+  }
+ },
+ "link_analysis": {
+  "dead_end_pages": {
+   "count": 1,
+   "percentage": 100.0
+  },
+  "hub_pages": {
+   "count": 1,
+   "examples": [
+    {
+     "link_count": 0,
+     "url": "https://example.com/only"
+    }
+   ],
+   "threshold": 0.0
+  }
+ },
+ "summary_stats": {
+  "depth_count": 1,
+  "depth_max": 0.0,
+  "depth_mean": 0.0,
+  "depth_median": 0.0,
+  "depth_min": 0.0,
+  "depth_q25": 0.0,
+  "depth_q75": 0.0,
+  "depth_std": 0.0,
+  "outbound_links_count": 1,
+  "outbound_links_max": 0.0,
+  "outbound_links_mean": 0.0,
+  "outbound_links_median": 0.0,
+  "outbound_links_min": 0.0,
+  "outbound_links_q25": 0.0,
+  "outbound_links_q75": 0.0,
+  "outbound_links_std": 0.0,
+  "path_length_count": 1,
+  "path_length_max": 5.0,
+  "path_length_mean": 5.0,
+  "path_length_median": 5.0,
+  "path_length_min": 5.0,
+  "path_length_q25": 5.0,
+  "path_length_q75": 5.0,
+  "path_length_std": 0.0,
+  "query_params_count": 1,
+  "query_params_max": 0.0,
+  "query_params_mean": 0.0,
+  "query_params_median": 0.0,
+  "query_params_min": 0.0,
+  "query_params_q25": 0.0,
+  "query_params_q75": 0.0,
+  "query_params_std": 0.0,
+  "total_urls": 1
+ },
+ "temporal_patterns": {
+  "available": true,
+  "discovery_rate": 0,
+  "first_discovered": 1700000000,
+  "last_discovered": 1700000000,
+  "time_span_seconds": 0
+ },
+ "url_health": {
+  "depth_score": 0.0,
+  "fragment_score": 100.0,
+  "health_grade": "F",
+  "overall_health": 30.0,
+  "url_length_score": 0.0
+ }
+}

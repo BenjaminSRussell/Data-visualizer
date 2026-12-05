@@ -1,0 +1,289 @@
+{
+ "authority_hub_analysis": {
+  "top_authorities": [
+   {
+    "authority_score": 1.0,
+    "url": "https://example.com/p"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/q"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/r"
+   }
+  ],
+  "top_hubs": [
+   {
+    "hub_score": 1.0,
+    "url": "https://example.com/q"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/p"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/r"
+   }
+  ]
+ },
+ "bottlenecks": {
+  "count": 0,
+  "examples": []
+ },
+ "centrality": {
+  "top_by_betweenness": [
+   {
+    "betweenness": 1.0,
+    "url": "https://example.com/r"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/q"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "https://example.com/p"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "https://example.com/p/"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   }
+  ],
+  "top_by_degree": [
+   {
+    "degree": 1,
+    "url": "https://example.com/p"
+   },
+   {
+    "degree": 1,
+    "url": "https://example.com/q"
+   },
+   {
+    "degree": 1,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "degree": 0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/r"
+   }
+  ],
+  "top_by_in_degree": [
+   {
+    "in_degree": 1,
+    "url": "https://example.com/p"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "in_degree": 0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/q"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/r"
+   }
+  ],
+  "top_by_out_degree": [
+   {
+    "out_degree": 1,
+    "url": "https://example.com/q"
+   },
+   {
+    "out_degree": 1,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/p"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "out_degree": 0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/r"
+   }
+  ]
+ },
+ "clustering": {
+  "global_clustering_coefficient": 0.0,
+  "highly_clustered_pages": []
+ },
+ "community_detection": {
+  "top_communities": [
+   {
+    "community": "p",
+    "percentage": 44.444444444444,
+    "size": 4
+   },
+   {
+    "community": "q",
+    "percentage": 44.444444444444,
+    "size": 4
+   },
+   {
+    "community": "r",
+    "percentage": 11.111111111111,
+    "size": 1
+   }
+  ],
+  "total_communities": 3
+ },
+ "domain_analysis": {
+  "domain_diversity_score": 0.111111111111,
+  "top_linked_domains": {
+   "example.com": 2
+  },
+  "unique_domains_linked": 1
+ },
+ "link_patterns": {
+  "cross_depth_distribution": {
+   "-1": 1
+  },
+  "external_links": 0,
+  "fragment_links": 0,
+  "self_links": 0,
+  "sibling_links": 0
+ },
+ "network_metrics": {
+  "average_degree": 0.166666666667,
+  "average_in_degree": 0.111111111111,
+  "average_out_degree": 0.222222222222,
+  "density": 0.027777777778,
+  "edges": 2,
+  "max_in_degree": 1,
+  "max_out_degree": 1,
+  "nodes": 9,
+  "reciprocity": 0.0
+ }
+}

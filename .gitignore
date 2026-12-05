@@ -36,3 +36,7 @@ data/archive/
 .forensics/
 data/input/*.jsonl
 !data/input/sample.jsonl
+/target/
+
+!parity/**/*.jsonl
+!parity/**/*.json

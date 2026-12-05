@@ -1,0 +1,426 @@
+{
+ "anomalies": {
+  "depth_outliers": {
+   "count": 2,
+   "examples": [
+    {
+     "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx",
+     "value": 11.0,
+     "z_score": 3.195048252113
+    },
+    {
+     "url": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+     "value": 9.0,
+     "z_score": 2.282177322938
+    }
+   ],
+   "lower_bound": -0.625,
+   "percentage": 5.0,
+   "upper_bound": 8.375
+  },
+  "link_count_outliers": {
+   "count": 8,
+   "examples": [
+    {
+     "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx",
+     "value": 245.0,
+     "z_score": 0.624313251875
+    },
+    {
+     "url": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+     "value": 0.0,
+     "z_score": -3.430206210271
+    },
+    {
+     "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx",
+     "value": 248.0,
+     "z_score": 0.673960428963
+    },
+    {
+     "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx",
+     "value": 263.0,
+     "z_score": 0.9221963144
+    },
+    {
+     "url": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx",
+     "value": 0.0,
+     "z_score": -3.430206210271
+    },
+    {
+     "url": "https://www.hartford.edu/news/unsubscribe-form.aspx",
+     "value": 0.0,
+     "z_score": -3.430206210271
+    },
+    {
+     "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+     "value": 267.0,
+     "z_score": 0.988392550517
+    },
+    {
+     "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx",
+     "value": 248.0,
+     "z_score": 0.673960428963
+    }
+   ],
+   "lower_bound": 201.5,
+   "percentage": 20.0,
+   "upper_bound": 237.5
+  },
+  "path_length_outliers": {
+   "count": 1,
+   "examples": [
+    {
+     "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+     "value": 126.0,
+     "z_score": 3.316728051952
+    }
+   ],
+   "lower_bound": 17.25,
+   "percentage": 2.5,
+   "upper_bound": 101.25
+  }
+ },
+ "content_analysis": {
+  "content_types": {
+   "text/html": 37
+  },
+  "status_codes": {
+   "200": 37
+  },
+  "success_rate": 100.0
+ },
+ "correlations": {
+  "depth_vs_link_count": {
+   "correlation": -0.448115982012,
+   "interpretation": "moderate negative correlation",
+   "p_value": 0.003734475979,
+   "significant": true
+  },
+  "depth_vs_path_length": {
+   "correlation": 0.032185591997,
+   "interpretation": "negligible positive correlation",
+   "p_value": 0.843705745215,
+   "significant": false
+  },
+  "path_length_vs_link_count": {
+   "correlation": 0.112681307918,
+   "interpretation": "weak positive correlation",
+   "p_value": 0.488767492257,
+   "significant": false
+  }
+ },
+ "depth_analysis": {
+  "1": {
+   "avg_links": 253.0,
+   "avg_path_length": 77.0,
+   "count": 4,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "11": {
+   "avg_links": 220.0,
+   "avg_path_length": 65.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "2": {
+   "avg_links": 231.833333333333,
+   "avg_path_length": 60.0,
+   "count": 6,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "3": {
+   "avg_links": 196.666666666667,
+   "avg_path_length": 55.888888888889,
+   "count": 9,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "4": {
+   "avg_links": 216.625,
+   "avg_path_length": 48.5,
+   "count": 8,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "5": {
+   "avg_links": 218.0,
+   "avg_path_length": 58.5,
+   "count": 4,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "6": {
+   "avg_links": 215.2,
+   "avg_path_length": 69.2,
+   "count": 5,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "7": {
+   "avg_links": 217.0,
+   "avg_path_length": 52.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "8": {
+   "avg_links": 0.0,
+   "avg_path_length": 84.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "9": {
+   "avg_links": 0.0,
+   "avg_path_length": 66.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  }
+ },
+ "distributions": {
+  "depth_distribution": {
+   "1": 4,
+   "11": 1,
+   "2": 6,
+   "3": 9,
+   "4": 8,
+   "5": 4,
+   "6": 5,
+   "7": 1,
+   "8": 1,
+   "9": 1
+  },
+  "depth_histogram": {
+   "bins": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0
+   ],
+   "counts": [
+    4,
+    6,
+    9,
+    8,
+    4,
+    5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "name": "Depth"
+  },
+  "depth_normality_test": {
+   "is_normal": false,
+   "p_value": 0.00534153482
+  },
+  "link_count_histogram": {
+   "bins": [
+    0.0,
+    13.35,
+    26.7,
+    40.05,
+    53.4,
+    66.75,
+    80.1,
+    93.45,
+    106.8,
+    120.15,
+    133.5,
+    146.85,
+    160.2,
+    173.55,
+    186.9,
+    200.25,
+    213.6,
+    226.95,
+    240.3,
+    253.65,
+    267.0
+   ],
+   "counts": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    28,
+    4,
+    3,
+    2
+   ],
+   "name": "Link Count"
+  },
+  "path_length_histogram": {
+   "bins": [
+    27.0,
+    31.95,
+    36.9,
+    41.85,
+    46.8,
+    51.75,
+    56.7,
+    61.65,
+    66.6,
+    71.55,
+    76.5,
+    81.45,
+    86.4,
+    91.35,
+    96.3,
+    101.25,
+    106.2,
+    111.15,
+    116.1,
+    121.05,
+    126.0
+   ],
+   "counts": [
+    1,
+    5,
+    1,
+    1,
+    5,
+    6,
+    4,
+    4,
+    3,
+    2,
+    3,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "name": "Path Length"
+  }
+ },
+ "link_analysis": {
+  "dead_end_pages": {
+   "count": 3,
+   "percentage": 7.5
+  },
+  "hub_pages": {
+   "count": 2,
+   "examples": [
+    {
+     "link_count": 263,
+     "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+    },
+    {
+     "link_count": 267,
+     "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx"
+    }
+   ],
+   "threshold": 248.75
+  }
+ },
+ "summary_stats": {
+  "depth_count": 40,
+  "depth_max": 11.0,
+  "depth_mean": 4.0,
+  "depth_median": 4.0,
+  "depth_min": 1.0,
+  "depth_q25": 2.75,
+  "depth_q75": 5.0,
+  "depth_std": 2.190890230021,
+  "outbound_links_count": 40,
+  "outbound_links_max": 267.0,
+  "outbound_links_mean": 207.275,
+  "outbound_links_median": 217.0,
+  "outbound_links_min": 0.0,
+  "outbound_links_q25": 215.0,
+  "outbound_links_q75": 224.0,
+  "outbound_links_std": 60.426396342989,
+  "path_length_count": 40,
+  "path_length_max": 126.0,
+  "path_length_mean": 60.15,
+  "path_length_median": 57.5,
+  "path_length_min": 27.0,
+  "path_length_q25": 48.75,
+  "path_length_q75": 69.75,
+  "path_length_std": 19.853903898226,
+  "query_params_count": 40,
+  "query_params_max": 0.0,
+  "query_params_mean": 0.0,
+  "query_params_median": 0.0,
+  "query_params_min": 0.0,
+  "query_params_q25": 0.0,
+  "query_params_q75": 0.0,
+  "query_params_std": 0.0,
+  "total_urls": 40
+ },
+ "temporal_patterns": {
+  "available": true,
+  "discovery_rate": 0.042507970244,
+  "discovery_timeline": {
+   "0": 14,
+   "1": 3,
+   "10": 1,
+   "2": 5,
+   "3": 6,
+   "4": 2,
+   "5": 3,
+   "7": 5,
+   "8": 1
+  },
+  "first_discovered": 1761547044,
+  "last_discovered": 1761547985,
+  "time_span_seconds": 941
+ },
+ "url_health": {
+  "depth_score": 72.5,
+  "fragment_score": 100.0,
+  "health_grade": "B",
+  "overall_health": 83.0,
+  "url_length_score": 80.0
+ }
+}

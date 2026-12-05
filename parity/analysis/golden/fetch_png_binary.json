@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "png_binary",
+ "hits": 1,
+ "result": {
+  "content": "�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR����",
+  "content_type": "image/png",
+  "error": null,
+  "final_url": "{BASE}/png",
+  "status_code": 200
+ }
+}

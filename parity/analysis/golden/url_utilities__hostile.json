@@ -1,0 +1,241 @@
+{
+ "count_fragments": {
+  "__error__": "ValueError"
+ },
+ "depth_distribution": {
+  "__error__": "ValueError"
+ },
+ "pairs": [
+  {
+   "a": "http://[::1/bad",
+   "b": "https://example.com/ok",
+   "internal": false,
+   "resolved": "https://example.com/ok",
+   "resolved_abs": {
+    "__error__": "ValueError"
+   },
+   "resolved_base": {
+    "__error__": "ValueError"
+   },
+   "resolved_frag": null,
+   "resolved_mail": {
+    "__error__": "ValueError"
+   },
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": {
+    "__error__": "ValueError"
+   },
+   "same_domain": false
+  },
+  {
+   "a": "https://example.com/ok",
+   "b": "http://host:99999/p",
+   "internal": false,
+   "resolved": "http://host:99999/p",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": false
+  },
+  {
+   "a": "http://host:99999/p",
+   "b": "not a url",
+   "internal": false,
+   "resolved": "http://host:99999/not a url",
+   "resolved_abs": "http://host:99999/root",
+   "resolved_base": "http://host:99999/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "http://host:99999/x/y?z=1#f",
+   "same_domain": false
+  },
+  {
+   "a": "not a url",
+   "b": "http://host:abc/p",
+   "internal": false,
+   "resolved": "http://host:abc/p",
+   "resolved_abs": "/root",
+   "resolved_base": "rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "x/y?z=1#f",
+   "same_domain": false
+  },
+  {
+   "a": "http://host:abc/p",
+   "b": "http://[::1/bad",
+   "internal": false,
+   "resolved": "http://[::1/bad",
+   "resolved_abs": "http://host:abc/root",
+   "resolved_base": "http://host:abc/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "http://host:abc/x/y?z=1#f",
+   "same_domain": false
+  }
+ ],
+ "per_url": {
+  "http://[::1/bad": {
+   "base_url": {
+    "__error__": "ValueError"
+   },
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": null,
+    "netloc": "",
+    "password": null,
+    "path": "",
+    "path_depth": 0,
+    "path_segments": [],
+    "port": null,
+    "query": "",
+    "scheme": "",
+    "username": null
+   },
+   "file_extension": {
+    "__error__": "ValueError"
+   },
+   "fragment": {
+    "__error__": "ValueError"
+   },
+   "path_depth": {
+    "__error__": "ValueError"
+   },
+   "path_length": {
+    "__error__": "ValueError"
+   },
+   "path_segments": {
+    "__error__": "ValueError"
+   },
+   "query_param_count": {
+    "__error__": "ValueError"
+   }
+  },
+  "http://host:99999/p": {
+   "base_url": "http://host:99999",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": null,
+    "netloc": "",
+    "password": null,
+    "path": "",
+    "path_depth": 0,
+    "path_segments": [],
+    "port": null,
+    "query": "",
+    "scheme": "",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "p"
+   ],
+   "query_param_count": 0
+  },
+  "http://host:abc/p": {
+   "base_url": "http://host:abc",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": null,
+    "netloc": "",
+    "password": null,
+    "path": "",
+    "path_depth": 0,
+    "path_segments": [],
+    "port": null,
+    "query": "",
+    "scheme": "",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "p"
+   ],
+   "query_param_count": 0
+  },
+  "https://example.com/ok": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/ok",
+    "path_depth": 1,
+    "path_segments": [
+     "ok"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 3,
+   "path_segments": [
+    "ok"
+   ],
+   "query_param_count": 0
+  },
+  "not a url": {
+   "base_url": "://",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": null,
+    "netloc": "",
+    "password": null,
+    "path": "not a url",
+    "path_depth": 1,
+    "path_segments": [
+     "not a url"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 9,
+   "path_segments": [
+    "not a url"
+   ],
+   "query_param_count": 0
+  }
+ }
+}

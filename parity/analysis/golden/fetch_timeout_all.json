@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 2,
+  "timeout": 0.3
+ },
+ "case": "timeout_all",
+ "hits": 2,
+ "result": {
+  "content": null,
+  "content_type": null,
+  "error": "Timeout after 0.3s",
+  "final_url": "{BASE}/slow",
+  "status_code": null
+ }
+}

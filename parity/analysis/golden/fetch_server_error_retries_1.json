@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 1,
+  "timeout": 5.0
+ },
+ "case": "server_error_retries_1",
+ "hits": 1,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "text/plain",
+  "error": "HTTP 500",
+  "final_url": "{BASE}/boom",
+  "status_code": 500
+ }
+}

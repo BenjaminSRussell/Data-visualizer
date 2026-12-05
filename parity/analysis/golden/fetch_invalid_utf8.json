@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "invalid_utf8",
+ "hits": 1,
+ "result": {
+  "content": "<html><body>bad �� bytes � end</body></html>\n",
+  "content_type": "text/html",
+  "error": null,
+  "final_url": "{BASE}/bad_utf8",
+  "status_code": 200
+ }
+}

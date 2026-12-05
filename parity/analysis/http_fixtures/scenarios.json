@@ -1,0 +1,358 @@
+{
+ "routes": {
+  "/page": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_file": "page.html"
+  },
+  "/": {
+   "headers": {
+    "Content-Type": "text/html"
+   },
+   "body_file": "page.html"
+  },
+  "/latin1": {
+   "headers": {
+    "Content-Type": "text/html; charset=ISO-8859-1"
+   },
+   "body_file": "page_latin1.html"
+  },
+  "/ascii": {
+   "headers": {
+    "Content-Type": "text/html; charset=us-ascii"
+   },
+   "body_file": "page_latin1.html"
+  },
+  "/bad_utf8": {
+   "headers": {
+    "Content-Type": "text/html"
+   },
+   "body_file": "bad_utf8.html"
+  },
+  "/notype": {
+   "headers": {},
+   "body_file": "plain.txt"
+  },
+  "/json": {
+   "headers": {
+    "Content-Type": "application/json"
+   },
+   "body_file": "data.json"
+  },
+  "/png": {
+   "headers": {
+    "Content-Type": "image/png"
+   },
+   "body_file": "image.png"
+  },
+  "/text": {
+   "headers": {
+    "Content-Type": "text/plain; charset=utf-8"
+   },
+   "body_file": "plain.txt"
+  },
+  "/empty204": {
+   "status": 204,
+   "headers": {}
+  },
+  "/large": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_repeat": {
+    "text": "<p>row é of the large body</p>\n",
+    "times": 20000
+   }
+  },
+  "/redir1": {
+   "status": 301,
+   "headers": {
+    "Location": "/redir2"
+   }
+  },
+  "/redir2": {
+   "status": 302,
+   "headers": {
+    "Location": "{BASE}/redir3?via=abs"
+   }
+  },
+  "/redir3": {
+   "status": 307,
+   "headers": {
+    "Location": "page"
+   }
+  },
+  "/redir_nolocation": {
+   "status": 302,
+   "headers": {
+    "Content-Type": "text/html"
+   },
+   "body_file": "plain.txt"
+  },
+  "/redir_to_404": {
+   "status": 302,
+   "headers": {
+    "Location": "/missing_r"
+   }
+  },
+  "/loop": {
+   "status": 302,
+   "headers": {
+    "Location": "/loop"
+   }
+  },
+  "/missing": {
+   "status": 404,
+   "headers": {
+    "Content-Type": "text/html"
+   },
+   "body_file": "plain.txt"
+  },
+  "/boom": {
+   "status": 500,
+   "headers": {
+    "Content-Type": "text/plain"
+   },
+   "body_file": "plain.txt"
+  },
+  "/flaky": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_file": "page.html",
+   "sequence": [
+    {
+     "status": 503
+    },
+    {
+     "status": 503
+    },
+    {}
+   ]
+  },
+  "/flaky_exhausted": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_file": "page.html",
+   "sequence": [
+    {
+     "status": 503
+    }
+   ]
+  },
+  "/slow": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_file": "page.html",
+   "delay_ms": 1500
+  },
+  "/slow_first": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_file": "page.html",
+   "sequence": [
+    {
+     "delay_ms": 1500
+    },
+    {}
+   ]
+  },
+  "/gone_then_slow": {
+   "headers": {
+    "Content-Type": "text/html; charset=utf-8"
+   },
+   "body_file": "page.html",
+   "sequence": [
+    {
+     "status": 404,
+     "headers": {
+      "Content-Type": "text/plain"
+     },
+     "body_file": "plain.txt"
+    },
+    {
+     "delay_ms": 1500
+    }
+   ]
+  },
+  "/echo": {
+   "headers": {},
+   "echo_headers": [
+    "user-agent",
+    "x-custom",
+    "accept"
+   ]
+  },
+  "/missing_r": {
+   "status": 404,
+   "headers": {
+    "Content-Type": "text/html"
+   },
+   "body_file": "plain.txt"
+  }
+ },
+ "cases": [
+  {
+   "name": "html_ok",
+   "path": "/page?c=html_ok",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "bare_root",
+   "path": "",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "latin1",
+   "path": "/latin1",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "ascii_declared",
+   "path": "/ascii",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "invalid_utf8",
+   "path": "/bad_utf8",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "no_content_type",
+   "path": "/notype",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "json",
+   "path": "/json",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "png_binary",
+   "path": "/png",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "plain_text",
+   "path": "/text",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "no_content_204",
+   "path": "/empty204",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "large_body",
+   "path": "/large",
+   "timeout": 10.0,
+   "max_retries": 1
+  },
+  {
+   "name": "redirect_chain",
+   "path": "/redir1",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "redirect_no_location",
+   "path": "/redir_nolocation",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "redirect_to_404",
+   "path": "/redir_to_404",
+   "timeout": 5.0,
+   "max_retries": 2
+  },
+  {
+   "name": "redirect_loop",
+   "path": "/loop",
+   "timeout": 5.0,
+   "max_retries": 2
+  },
+  {
+   "name": "not_found",
+   "path": "/missing",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "server_error_retries_1",
+   "path": "/boom",
+   "timeout": 5.0,
+   "max_retries": 1
+  },
+  {
+   "name": "flaky_recovers",
+   "path": "/flaky",
+   "timeout": 5.0,
+   "max_retries": 3
+  },
+  {
+   "name": "flaky_exhausted",
+   "path": "/flaky_exhausted",
+   "timeout": 5.0,
+   "max_retries": 2
+  },
+  {
+   "name": "timeout_all",
+   "path": "/slow",
+   "timeout": 0.3,
+   "max_retries": 2
+  },
+  {
+   "name": "timeout_then_ok",
+   "path": "/slow_first",
+   "timeout": 0.3,
+   "max_retries": 3
+  },
+  {
+   "name": "404_then_timeout",
+   "path": "/gone_then_slow",
+   "timeout": 0.3,
+   "max_retries": 2
+  },
+  {
+   "name": "zero_retries",
+   "path": "/page?c=zero",
+   "timeout": 5.0,
+   "max_retries": 0
+  },
+  {
+   "name": "default_args_404",
+   "path": "/missing?c=defaults"
+  },
+  {
+   "name": "echo_default_headers",
+   "path": "/echo?c=default",
+   "timeout": 5.0,
+   "max_retries": 1
+  },
+  {
+   "name": "echo_custom_headers",
+   "path": "/echo?c=custom",
+   "timeout": 5.0,
+   "max_retries": 1,
+   "headers": {
+    "X-Custom": "abc 123",
+    "User-Agent": "CustomBot/2.0"
+   }
+  }
+ ]
+}

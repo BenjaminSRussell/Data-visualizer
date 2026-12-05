@@ -1,0 +1,101 @@
+{
+ "patterns": {
+  "file_patterns": {
+   "extension_distribution": {
+    "aspx": 40
+   },
+   "unique_extensions": 1,
+   "urls_with_extensions": 40
+  },
+  "id_patterns": {
+   "id_range": [
+    1996,
+    2025
+   ],
+   "total_numeric_ids": 15,
+   "unique_numeric_ids": 7,
+   "urls_with_numeric_ids": 15,
+   "urls_with_uuids": 0
+  },
+  "naming_conventions": {
+   "common_prefixes": {
+    "bs": 1,
+    "do": 1,
+    "jon": 1,
+    "ns": 1,
+    "on": 1,
+    "ss": 9
+   },
+   "kebab_case_urls": 40,
+   "separator_usage": {
+    "-": 151,
+    ".": 41,
+    "_": 1
+   },
+   "snake_case_urls": 0
+  },
+  "structure_patterns": {
+   "depth_structure_variety": {
+    "2": 1,
+    "3": 7,
+    "4": 8,
+    "5": 9,
+    "6": 2
+   },
+   "most_common_structures": {
+    "/about/campus-leadership/office-provost/faculty-development/<FILE>": 1,
+    "/about/offices-divisions/institutional-advancement/planned-giving/<FILE>": 1,
+    "/about/policies/title-ix/<FILE>": 1,
+    "/academics/graduate-professional-studies/graduate-media/<FILE>": 1,
+    "/academics/library/open-educational-resources/<FILE>": 1,
+    "/academics/library/services/dissertation-submission/<FILE>": 1,
+    "/academics/schools-colleges/arts-sciences/career-ready/<FILE>": 1,
+    "/academics/schools-colleges/ceta/academics/<FILE>": 1,
+    "/academics/schools-colleges/ceta/admission/<FILE>": 1,
+    "/barney/academics/strategic-management/<FILE>": 1,
+    "/barney/student-life/<FILE>": 1,
+    "/directory/hartt/<FILE>": 3,
+    "/giving/do-not-use-planned-giving-new/<FILE>": 1,
+    "/hartt-community-division/classes-lessons/music/<FILE>": 1,
+    "/news/<FILE>": 1,
+    "/news/press-releases/<NUM>/<NUM>/<FILE>": 1,
+    "/student-life/clubs-activities/recreation/<FILE>": 1,
+    "/success-stories/<NUM>/<FILE>": 6,
+    "/success-stories/<NUM>/<NUM>/<FILE>": 4,
+    "/unotes/<NUM>/<NUM>/<FILE>": 4
+   },
+   "unique_structures": 27
+  },
+  "temporal_patterns": {
+   "has_temporal_patterns": true,
+   "month_distribution": {
+    "1": 1,
+    "10": 1,
+    "11": 2,
+    "5": 1,
+    "6": 2,
+    "9": 2
+   },
+   "most_common_months": {
+    "1": 1,
+    "11": 2,
+    "5": 1,
+    "6": 2,
+    "9": 2
+   },
+   "unique_years": 6,
+   "year_distribution": {
+    "2004": 1,
+    "2018": 3,
+    "2019": 2,
+    "2020": 2,
+    "2023": 1,
+    "2025": 5
+   },
+   "year_month_patterns": 9,
+   "years_found": 14
+  }
+ },
+ "template": "www.hartford.edu/<VAR>/<VAR>",
+ "template_pair": "a.test/x/<NUM>/y"
+}

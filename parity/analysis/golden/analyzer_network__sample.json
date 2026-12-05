@@ -1,0 +1,730 @@
+{
+ "authority_hub_analysis": {
+  "top_authorities": [
+   {
+    "authority_score": 1.0,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "authority_score": 0.027027027027,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   }
+  ],
+  "top_hubs": [
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   },
+   {
+    "hub_score": 0.973684210526,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   }
+  ]
+ },
+ "bottlenecks": {
+  "count": 7,
+  "examples": [
+   {
+    "in_degree": 1,
+    "out_degree": 90,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "in_degree": 1,
+    "out_degree": 89,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "in_degree": 1,
+    "out_degree": 86,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "in_degree": 1,
+    "out_degree": 85,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "in_degree": 1,
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "in_degree": 1,
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "in_degree": 1,
+    "out_degree": 77,
+    "url": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx"
+   }
+  ]
+ },
+ "centrality": {
+  "top_by_betweenness": [
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/news/unsubscribe-form.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/directory/hartt/landy-rachel.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/directory/hartt/brasch-blake.aspx"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://www.hartford.edu/directory/staff/hayes-maggie.aspx"
+   }
+  ],
+  "top_by_degree": [
+   {
+    "degree": 119,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "degree": 101,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx"
+   },
+   {
+    "degree": 91,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "degree": 90,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "degree": 88,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "degree": 87,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "degree": 86,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "degree": 84,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "degree": 82,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "degree": 81,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "degree": 81,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "degree": 81,
+    "url": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "degree": 81,
+    "url": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx"
+   },
+   {
+    "degree": 80,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "degree": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx"
+   },
+   {
+    "degree": 80,
+    "url": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx"
+   },
+   {
+    "degree": 79,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "degree": 79,
+    "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "degree": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "degree": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   }
+  ],
+  "top_by_in_degree": [
+   {
+    "in_degree": 37,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   }
+  ],
+  "top_by_out_degree": [
+   {
+    "out_degree": 101,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx"
+   },
+   {
+    "out_degree": 90,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "out_degree": 89,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "out_degree": 88,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "out_degree": 86,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "out_degree": 85,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "out_degree": 84,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "out_degree": 82,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "out_degree": 82,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "out_degree": 81,
+    "url": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "out_degree": 81,
+    "url": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx"
+   },
+   {
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx"
+   },
+   {
+    "out_degree": 80,
+    "url": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx"
+   },
+   {
+    "out_degree": 79,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "out_degree": 79,
+    "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "out_degree": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "out_degree": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   }
+  ]
+ },
+ "clustering": {
+  "global_clustering_coefficient": 0.013029825108,
+  "highly_clustered_pages": [
+   {
+    "clustering_coefficient": 0.025632262474,
+    "url": "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx"
+   },
+   {
+    "clustering_coefficient": 0.024208860759,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "clustering_coefficient": 0.024208860759,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "clustering_coefficient": 0.022128851541,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "clustering_coefficient": 0.022088353414,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "clustering_coefficient": 0.021751025992,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "clustering_coefficient": 0.020684371808,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/directory/hartt/landy-rachel.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/directory/hartt/brasch-blake.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/directory/staff/hayes-maggie.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/directory/ceta/bravo-julio.aspx"
+   },
+   {
+    "clustering_coefficient": 0.013333333333,
+    "url": "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx"
+   },
+   {
+    "clustering_coefficient": 0.01298245614,
+    "url": "https://www.hartford.edu/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx"
+   },
+   {
+    "clustering_coefficient": 0.012645249487,
+    "url": "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   },
+   {
+    "clustering_coefficient": 0.012645249487,
+    "url": "https://www.hartford.edu/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx"
+   },
+   {
+    "clustering_coefficient": 0.012645249487,
+    "url": "https://www.hartford.edu/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx"
+   },
+   {
+    "clustering_coefficient": 0.012321012321,
+    "url": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "clustering_coefficient": 0.012321012321,
+    "url": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx"
+   }
+  ]
+ },
+ "community_detection": {
+  "top_communities": [
+   {
+    "community": "success-stories",
+    "percentage": 25.0,
+    "size": 10
+   },
+   {
+    "community": "academics",
+    "percentage": 22.5,
+    "size": 9
+   },
+   {
+    "community": "directory",
+    "percentage": 15.0,
+    "size": 6
+   },
+   {
+    "community": "unotes",
+    "percentage": 10.0,
+    "size": 4
+   },
+   {
+    "community": "about",
+    "percentage": 7.5,
+    "size": 3
+   },
+   {
+    "community": "barney",
+    "percentage": 7.5,
+    "size": 3
+   },
+   {
+    "community": "news",
+    "percentage": 5.0,
+    "size": 2
+   },
+   {
+    "community": "giving",
+    "percentage": 2.5,
+    "size": 1
+   },
+   {
+    "community": "hartt-community-division",
+    "percentage": 2.5,
+    "size": 1
+   },
+   {
+    "community": "student-life",
+    "percentage": 2.5,
+    "size": 1
+   }
+  ],
+  "total_communities": 10
+ },
+ "domain_analysis": {
+  "domain_diversity_score": 0.95,
+  "top_linked_domains": {
+   "app.smartsheet.com": 3,
+   "blackboard.hartford.edu": 74,
+   "catalog.hartford.edu": 10,
+   "engage.hartford.edu": 74,
+   "experience.elluciancloud.com": 148,
+   "go.hartford.edu": 6,
+   "hartford.meritpages.com": 37,
+   "hartford.presence.io": 148,
+   "hartford.starfishsolutions.com": 74,
+   "hawkmail.hartford.edu": 74,
+   "secure-01.hartford.edu": 7,
+   "www.bkstr.com": 74,
+   "www.facebook.com": 37,
+   "www.hartford.edu": 80,
+   "www.hartfordhawks.com": 148,
+   "www.instagram.com": 39,
+   "www.linkedin.com": 37,
+   "www.tiktok.com": 37,
+   "www.youtube.com": 111,
+   "x.com": 37
+  },
+  "unique_domains_linked": 38
+ },
+ "link_patterns": {
+  "cross_depth_distribution": {
+   "-1": 12,
+   "-10": 2,
+   "-2": 16,
+   "-3": 16,
+   "-4": 8,
+   "-5": 10,
+   "-6": 2
+  },
+  "external_links": 1199,
+  "fragment_links": 109,
+  "self_links": 109,
+  "sibling_links": 15
+ },
+ "network_metrics": {
+  "average_degree": 37.6375,
+  "average_in_degree": 1.1,
+  "average_out_degree": 74.175,
+  "density": 1.901923076923,
+  "edges": 2967,
+  "max_in_degree": 37,
+  "max_out_degree": 101,
+  "nodes": 40,
+  "reciprocity": 0.002359285474
+ }
+}
