@@ -3,6 +3,7 @@
 //! SQL is written with `?` placeholders and rewritten to `$n` for PostgreSQL. PostgreSQL SELECTs
 //! are wrapped in `to_json(...)` so that arbitrary column types come back as JSON in column order.
 
+use sqlx::AssertSqlSafe;
 use std::str::FromStr;
 use std::time::Duration;
 
@@ -256,12 +257,14 @@ impl Db {
     pub async fn fetch_rows(&self, sql: &str, params: &[Param]) -> Result<Vec<Row>, DbError> {
         match self {
             Db::Sqlite(p) => {
-                let rows = bind_all!(sqlx::query(sql), params).fetch_all(p).await?;
+                let rows = bind_all!(sqlx::query(AssertSqlSafe(sql.to_string())), params)
+                    .fetch_all(p)
+                    .await?;
                 Ok(rows.iter().map(sqlite_row).collect())
             }
             Db::Pg(p) => {
                 let wrapped = pg_wrap(sql);
-                let rows = bind_all!(sqlx::query(&wrapped), params)
+                let rows = bind_all!(sqlx::query(AssertSqlSafe(wrapped.clone())), params)
                     .fetch_all(p)
                     .await?;
                 rows.iter().map(pg_json_row).collect()
@@ -273,7 +276,7 @@ impl Db {
     pub async fn scalar_i64(&self, sql: &str, params: &[Param]) -> Result<Option<i64>, DbError> {
         match self {
             Db::Sqlite(p) => {
-                let row = bind_all!(sqlx::query(sql), params)
+                let row = bind_all!(sqlx::query(AssertSqlSafe(sql.to_string())), params)
                     .fetch_optional(p)
                     .await?;
                 row.map(|r| r.try_get::<i64, _>(0).map_err(DbError::from))
@@ -281,7 +284,9 @@ impl Db {
             }
             Db::Pg(p) => {
                 let q = to_pg_placeholders(sql);
-                let row = bind_all!(sqlx::query(&q), params).fetch_optional(p).await?;
+                let row = bind_all!(sqlx::query(AssertSqlSafe(q.clone())), params)
+                    .fetch_optional(p)
+                    .await?;
                 row.as_ref().map(pg_scalar).transpose()
             }
         }
@@ -289,13 +294,15 @@ impl Db {
 
     pub async fn execute(&self, sql: &str, params: &[Param]) -> Result<u64, DbError> {
         match self {
-            Db::Sqlite(p) => Ok(bind_all!(sqlx::query(sql), params)
-                .execute(p)
-                .await?
-                .rows_affected()),
+            Db::Sqlite(p) => Ok(
+                bind_all!(sqlx::query(AssertSqlSafe(sql.to_string())), params)
+                    .execute(p)
+                    .await?
+                    .rows_affected(),
+            ),
             Db::Pg(p) => {
                 let q = to_pg_placeholders(sql);
-                Ok(bind_all!(sqlx::query(&q), params)
+                Ok(bind_all!(sqlx::query(AssertSqlSafe(q.clone())), params)
                     .execute(p)
                     .await?
                     .rows_affected())
@@ -306,8 +313,14 @@ impl Db {
     /// Execute a multi-statement script (migrations, seed files).
     pub async fn exec_script(&self, sql: &str) -> Result<(), DbError> {
         match self {
-            Db::Sqlite(p) => sqlx::raw_sql(sql).execute(p).await.map(|_| ())?,
-            Db::Pg(p) => sqlx::raw_sql(sql).execute(p).await.map(|_| ())?,
+            Db::Sqlite(p) => sqlx::raw_sql(AssertSqlSafe(sql.to_string()))
+                .execute(p)
+                .await
+                .map(|_| ())?,
+            Db::Pg(p) => sqlx::raw_sql(AssertSqlSafe(sql.to_string()))
+                .execute(p)
+                .await
+                .map(|_| ())?,
         }
         Ok(())
     }
@@ -317,12 +330,18 @@ impl Db {
         use sqlx::Executor;
         match self {
             Db::Sqlite(p) => {
-                let st = p.prepare(sql).await?;
+                let st = p
+                    .prepare(sqlx::SqlSafeStr::into_sql_str(AssertSqlSafe(
+                        sql.to_string(),
+                    )))
+                    .await?;
                 Ok(st.columns().iter().map(|c| c.name().to_string()).collect())
             }
             Db::Pg(p) => {
                 let q = to_pg_placeholders(sql);
-                let st = p.prepare(&q).await?;
+                let st = p
+                    .prepare(sqlx::SqlSafeStr::into_sql_str(AssertSqlSafe(q.clone())))
+                    .await?;
                 Ok(st.columns().iter().map(|c| c.name().to_string()).collect())
             }
         }
@@ -344,14 +363,14 @@ impl Tx {
     pub async fn fetch_rows(&mut self, sql: &str, params: &[Param]) -> Result<Vec<Row>, DbError> {
         match self {
             Tx::Sqlite(t) => {
-                let rows = bind_all!(sqlx::query(sql), params)
+                let rows = bind_all!(sqlx::query(AssertSqlSafe(sql.to_string())), params)
                     .fetch_all(&mut **t)
                     .await?;
                 Ok(rows.iter().map(sqlite_row).collect())
             }
             Tx::Pg(t) => {
                 let wrapped = pg_wrap(sql);
-                let rows = bind_all!(sqlx::query(&wrapped), params)
+                let rows = bind_all!(sqlx::query(AssertSqlSafe(wrapped.clone())), params)
                     .fetch_all(&mut **t)
                     .await?;
                 rows.iter().map(pg_json_row).collect()
@@ -361,13 +380,15 @@ impl Tx {
 
     pub async fn execute(&mut self, sql: &str, params: &[Param]) -> Result<u64, DbError> {
         match self {
-            Tx::Sqlite(t) => Ok(bind_all!(sqlx::query(sql), params)
-                .execute(&mut **t)
-                .await?
-                .rows_affected()),
+            Tx::Sqlite(t) => Ok(
+                bind_all!(sqlx::query(AssertSqlSafe(sql.to_string())), params)
+                    .execute(&mut **t)
+                    .await?
+                    .rows_affected(),
+            ),
             Tx::Pg(t) => {
                 let q = to_pg_placeholders(sql);
-                Ok(bind_all!(sqlx::query(&q), params)
+                Ok(bind_all!(sqlx::query(AssertSqlSafe(q.clone())), params)
                     .execute(&mut **t)
                     .await?
                     .rows_affected())
@@ -439,7 +460,9 @@ pub async fn apply_migrations(db: &Db) -> Result<Vec<String>, DbError> {
         match db {
             Db::Sqlite(p) => {
                 let mut tx = p.begin().await?;
-                sqlx::raw_sql(sql).execute(&mut *tx).await?;
+                sqlx::raw_sql(AssertSqlSafe(sql.to_string()))
+                    .execute(&mut *tx)
+                    .await?;
                 sqlx::query("INSERT INTO schema_migrations(version) VALUES (?)")
                     .bind(*name)
                     .execute(&mut *tx)
@@ -448,7 +471,9 @@ pub async fn apply_migrations(db: &Db) -> Result<Vec<String>, DbError> {
             }
             Db::Pg(p) => {
                 let mut tx = p.begin().await?;
-                sqlx::raw_sql(sql).execute(&mut *tx).await?;
+                sqlx::raw_sql(AssertSqlSafe(sql.to_string()))
+                    .execute(&mut *tx)
+                    .await?;
                 sqlx::query("INSERT INTO schema_migrations(version) VALUES ($1)")
                     .bind(*name)
                     .execute(&mut *tx)
