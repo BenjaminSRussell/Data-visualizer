@@ -1,0 +1,375 @@
+{
+ "anomalies": {
+  "depth_outliers": {
+   "count": 1,
+   "examples": [
+    {
+     "url": "https://example.com/very/deep/path/with/many/segments/that/go/on/and/on/file.json?x=1",
+     "value": 9.0,
+     "z_score": 4.718881487582
+    }
+   ],
+   "lower_bound": -0.5,
+   "percentage": 3.030303030303,
+   "upper_bound": 3.5
+  },
+  "link_count_outliers": {
+   "count": 7,
+   "examples": [
+    {
+     "url": "https://example.com/",
+     "value": 6.0,
+     "z_score": 5.099690079385
+    },
+    {
+     "url": "https://example.com/a",
+     "value": 2.0,
+     "z_score": 1.460992293013
+    },
+    {
+     "url": "https://example.com/a/b/",
+     "value": 1.0,
+     "z_score": 0.55131784642
+    },
+    {
+     "url": "https://example.com/a/b/c.html#section-1",
+     "value": 1.0,
+     "z_score": 0.55131784642
+    },
+    {
+     "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world",
+     "value": 1.0,
+     "z_score": 0.55131784642
+    },
+    {
+     "url": "https://cycle.example.com/x",
+     "value": 1.0,
+     "z_score": 0.55131784642
+    },
+    {
+     "url": "https://cycle.example.com/y",
+     "value": 1.0,
+     "z_score": 0.55131784642
+    }
+   ],
+   "lower_bound": 0.0,
+   "percentage": 21.212121212121,
+   "upper_bound": 0.0
+  },
+  "path_length_outliers": {
+   "count": 3,
+   "examples": [
+    {
+     "url": "https://example.com/very/deep/path/with/many/segments/that/go/on/and/on/file.json?x=1",
+     "value": 62.0,
+     "z_score": 2.750201759328
+    },
+    {
+     "url": "https://example.com/a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug",
+     "value": 77.0,
+     "z_score": 3.678183948058
+    },
+    {
+     "url": "https://example.com/uuid/123e4567-e89b-12d3-a456-426614174000/view",
+     "value": 47.0,
+     "z_score": 1.822219570597
+    }
+   ],
+   "lower_bound": -9.0,
+   "percentage": 9.090909090909,
+   "upper_bound": 39.0
+  }
+ },
+ "content_analysis": {
+  "content_types": {
+   "application/json": 2,
+   "text/html": 30
+  },
+  "status_codes": {
+   "200": 30,
+   "404": 1,
+   "500": 1
+  },
+  "success_rate": 93.75
+ },
+ "correlations": {
+  "depth_vs_link_count": {
+   "correlation": -0.243411837028,
+   "interpretation": "weak negative correlation",
+   "p_value": 0.172249257154,
+   "significant": false
+  },
+  "depth_vs_path_length": {
+   "correlation": 0.526350226686,
+   "interpretation": "strong positive correlation",
+   "p_value": 0.001652662186,
+   "significant": true
+  },
+  "path_length_vs_link_count": {
+   "correlation": -0.295185279394,
+   "interpretation": "weak negative correlation",
+   "p_value": 0.095370753671,
+   "significant": false
+  }
+ },
+ "depth_analysis": {
+  "0": {
+   "avg_links": 6.0,
+   "avg_path_length": 1.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "1": {
+   "avg_links": 0.214285714286,
+   "avg_path_length": 14.5,
+   "count": 14,
+   "fragment_percentage": 14.285714285714,
+   "has_fragment": 2,
+   "has_query": 2,
+   "query_percentage": 14.285714285714
+  },
+  "2": {
+   "avg_links": 0.3,
+   "avg_path_length": 15.7,
+   "count": 10,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 2,
+   "query_percentage": 20.0
+  },
+  "3": {
+   "avg_links": 0.142857142857,
+   "avg_path_length": 22.285714285714,
+   "count": 7,
+   "fragment_percentage": 14.285714285714,
+   "has_fragment": 1,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "9": {
+   "avg_links": 0.0,
+   "avg_path_length": 62.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 1,
+   "query_percentage": 100.0
+  }
+ },
+ "distributions": {
+  "depth_distribution": {
+   "0": 1,
+   "1": 14,
+   "2": 10,
+   "3": 7,
+   "9": 1
+  },
+  "depth_histogram": {
+   "bins": [
+    0.0,
+    0.9,
+    1.8,
+    2.7,
+    3.6,
+    4.5,
+    5.4,
+    6.3,
+    7.2,
+    8.1,
+    9.0
+   ],
+   "counts": [
+    1,
+    14,
+    10,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "name": "Depth"
+  },
+  "depth_normality_test": {
+   "is_normal": false,
+   "p_value": 1.06458e-07
+  },
+  "link_count_histogram": {
+   "bins": [
+    0.0,
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5,
+    1.8,
+    2.1,
+    2.4,
+    2.7,
+    3.0,
+    3.3,
+    3.6,
+    3.9,
+    4.2,
+    4.5,
+    4.8,
+    5.1,
+    5.4,
+    5.7,
+    6.0
+   ],
+   "counts": [
+    26,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "name": "Link Count"
+  },
+  "path_length_histogram": {
+   "bins": [
+    1.0,
+    4.8,
+    8.6,
+    12.4,
+    16.2,
+    20.0,
+    23.8,
+    27.6,
+    31.4,
+    35.2,
+    39.0,
+    42.8,
+    46.6,
+    50.4,
+    54.2,
+    58.0,
+    61.8,
+    65.6,
+    69.4,
+    73.2,
+    77.0
+   ],
+   "counts": [
+    5,
+    3,
+    7,
+    4,
+    4,
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "name": "Path Length"
+  }
+ },
+ "link_analysis": {
+  "dead_end_pages": {
+   "count": 26,
+   "percentage": 78.787878787879
+  },
+  "hub_pages": {
+   "count": 2,
+   "examples": [
+    {
+     "link_count": 6,
+     "url": "https://example.com/"
+    },
+    {
+     "link_count": 2,
+     "url": "https://example.com/a"
+    }
+   ],
+   "threshold": 1.4
+  }
+ },
+ "summary_stats": {
+  "depth_count": 33,
+  "depth_max": 9.0,
+  "depth_mean": 1.939393939394,
+  "depth_median": 2.0,
+  "depth_min": 0.0,
+  "depth_q25": 1.0,
+  "depth_q75": 2.0,
+  "depth_std": 1.496245684319,
+  "outbound_links_count": 33,
+  "outbound_links_max": 6.0,
+  "outbound_links_mean": 0.393939393939,
+  "outbound_links_median": 0.0,
+  "outbound_links_min": 0.0,
+  "outbound_links_q25": 0.0,
+  "outbound_links_q75": 0.0,
+  "outbound_links_std": 1.099294372559,
+  "path_length_count": 33,
+  "path_length_max": 77.0,
+  "path_length_mean": 17.545454545455,
+  "path_length_median": 15.0,
+  "path_length_min": 1.0,
+  "path_length_q25": 9.0,
+  "path_length_q75": 21.0,
+  "path_length_std": 16.164103343972,
+  "query_params_count": 33,
+  "query_params_max": 4.0,
+  "query_params_mean": 0.363636363636,
+  "query_params_median": 0.0,
+  "query_params_min": 0.0,
+  "query_params_q25": 0.0,
+  "query_params_q75": 0.0,
+  "query_params_std": 0.94766641037,
+  "total_urls": 33
+ },
+ "temporal_patterns": {
+  "available": true,
+  "discovery_rate": 3.666666666667,
+  "discovery_timeline": {
+   "0": 1,
+   "1": 14,
+   "10": 1,
+   "2": 10,
+   "3": 7
+  },
+  "first_discovered": 1700000000,
+  "last_discovered": 1700000009,
+  "time_span_seconds": 9
+ },
+ "url_health": {
+  "depth_score": 60.606060606061,
+  "fragment_score": 90.909090909091,
+  "health_grade": "F",
+  "overall_health": 58.787878787879,
+  "url_length_score": 24.242424242424
+ }
+}

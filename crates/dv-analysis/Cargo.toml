@@ -2,5 +2,28 @@
 name = "dv-analysis"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
+description = "Rust port of the Python analysis/ package, scripts/ and analysis-driving CLI"
+
+[lib]
+name = "dv_analysis"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dv-analysis"
+path = "src/main.rs"
 
 [dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4", features = ["derive"] }
+idna = "1"
+indexmap = "2"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+serde_yaml = "0.9"
+sha2 = "0.10"
+
+[dev-dependencies]
+tempfile = "3"

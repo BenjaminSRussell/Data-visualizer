@@ -1,0 +1,18 @@
+{
+ "count_fragments": {
+  "fragment_distribution": {},
+  "fragment_percentage": 0,
+  "total_urls": 0,
+  "unique_fragments": 0,
+  "urls_with_fragments": 0
+ },
+ "depth_distribution": {
+  "average": 0,
+  "distribution": {},
+  "max": 0,
+  "min": 0,
+  "total_urls": 0
+ },
+ "pairs": [],
+ "per_url": {}
+}

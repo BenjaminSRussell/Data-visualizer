@@ -1,0 +1,155 @@
+{
+ "batch_default": {
+  "__error__": "ValueError"
+ },
+ "batch_default_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 5,
+  "total_output": 0,
+  "urls_cleaned": 0
+ },
+ "batch_keep_fragments": {
+  "__error__": "ValueError"
+ },
+ "batch_keep_fragments_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 5,
+  "total_output": 0,
+  "urls_cleaned": 0
+ },
+ "batch_no_merge": {
+  "__error__": "ValueError"
+ },
+ "batch_no_merge_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 5,
+  "total_output": 0,
+  "urls_cleaned": 0
+ },
+ "per_url": {
+  "http://[::1/bad": {
+   "components": {
+    "__error__": "ValueError"
+   },
+   "default": {
+    "__error__": "ValueError"
+   },
+   "hash": {
+    "__error__": "ValueError"
+   },
+   "keep_fragment": {
+    "__error__": "ValueError"
+   },
+   "remove_query": {
+    "__error__": "ValueError"
+   }
+  },
+  "http://host:99999/p": {
+   "components": {
+    "domain": "",
+    "file_extension": null,
+    "filename": "p",
+    "fqdn": "",
+    "fragment": "",
+    "netloc": "host:99999",
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "",
+    "scheme": "http",
+    "subdomain": "",
+    "suffix": "host"
+   },
+   "default": "http://host:99999/p",
+   "hash": "a9357554454523375051b86a36b516146a3a200c958ab9be2bd96098081b68b1",
+   "keep_fragment": "http://host:99999/p",
+   "remove_query": "http://host:99999/p"
+  },
+  "http://host:abc/p": {
+   "components": {
+    "domain": "",
+    "file_extension": null,
+    "filename": "p",
+    "fqdn": "",
+    "fragment": "",
+    "netloc": "host:abc",
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "",
+    "scheme": "http",
+    "subdomain": "",
+    "suffix": "host"
+   },
+   "default": "http://host:abc/p",
+   "hash": "18494e8b81ef88d11a78c5289402388ba14f563aa59d89c3e2579448f089d71e",
+   "keep_fragment": "http://host:abc/p",
+   "remove_query": "http://host:abc/p"
+  },
+  "https://example.com/ok": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "ok",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/ok",
+    "path_depth": 1,
+    "path_segments": [
+     "ok"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/ok",
+   "hash": "306de977778812be0cca7dfd87225b38fabd0475ef764f89b5792454e9cec04c",
+   "keep_fragment": "https://example.com/ok",
+   "remove_query": "https://example.com/ok"
+  },
+  "not a url": {
+   "components": {
+    "domain": "not a url",
+    "file_extension": null,
+    "filename": "not a url",
+    "fqdn": "",
+    "fragment": "",
+    "netloc": "",
+    "path": "not a url",
+    "path_depth": 1,
+    "path_segments": [
+     "not a url"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "",
+    "scheme": "",
+    "subdomain": "",
+    "suffix": ""
+   },
+   "default": "https:///not a url",
+   "hash": "da37efd1440aa53a499d94eae7bb9532870f79aef81a97a4554d27beb23e32a1",
+   "keep_fragment": "https:///not a url",
+   "remove_query": "https:///not a url"
+  }
+ }
+}

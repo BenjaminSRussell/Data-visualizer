@@ -1,0 +1,112 @@
+{
+ "authentication": {
+  "security_concern": false,
+  "unique_usernames": 0,
+  "urls_with_auth": 0,
+  "usernames": {}
+ },
+ "data_extraction": {
+  "date_count": 0,
+  "numeric_id_count": 0,
+  "top_dates": {},
+  "top_ids": {},
+  "unique_dates": 0,
+  "unique_uuids": 0,
+  "uuid_count": 0
+ },
+ "encoding_analysis": {
+  "encoding_counts": {},
+  "encoding_types_found": [],
+  "examples": {}
+ },
+ "extension_analysis": {
+  "categorized_extensions": {},
+  "extension_distribution": {},
+  "most_common": null,
+  "total_with_extension": 0,
+  "unique_extensions": 0
+ },
+ "fragment_analysis": {
+  "anchor_links": 0,
+  "client_side_routes": 0,
+  "fragment_distribution": {},
+  "other_fragments": 0,
+  "top_fragments": [],
+  "total_urls_with_fragments": 0,
+  "unique_fragments": 0
+ },
+ "host_analysis": {
+  "domain_count": 1,
+  "host_distribution": {
+   "example.com": 2
+  },
+  "ip_addresses": [],
+  "localhost_count": 0,
+  "most_common_host": [
+   "example.com",
+   2
+  ],
+  "total_unique_hosts": 1
+ },
+ "parameter_analysis": {
+  "parameter_statistics": {},
+  "parameters_by_frequency": [],
+  "total_unique_parameters": 0
+ },
+ "path_analysis": {
+  "avg_depth": 0.5,
+  "avg_path_length": 1.5,
+  "depth_distribution": {
+   "0": 1,
+   "1": 1
+  },
+  "empty_paths": 1,
+  "max_depth": 1,
+  "top_path_segments": {
+   "x": 1
+  },
+  "total_paths": 2,
+  "trailing_slash_count": 1,
+  "trailing_slash_percent": 50.0,
+  "unique_segments": 1
+ },
+ "port_analysis": {
+  "non_standard_ports": [],
+  "port_distribution": {},
+  "port_purposes": {},
+  "unique_ports": 0,
+  "urls_with_explicit_port": 0
+ },
+ "scheme_analysis": {
+  "insecure_count": 0,
+  "most_common": [
+   "https",
+   2
+  ],
+  "scheme_distribution": {
+   "https": 2
+  },
+  "secure_count": 2,
+  "security_ratio": 1.0,
+  "total_schemes": 1
+ },
+ "special_character_analysis": {
+  "character_distribution": {
+   ":": 2
+  },
+  "total_special_chars": 2,
+  "unique_special_chars": 1,
+  "unusual_chars": []
+ },
+ "url_structure_patterns": {
+  "top_structures": {
+   "https://HOST/PATH[0]": 1,
+   "https://HOST/PATH[1]": 1
+  },
+  "total_structure_patterns": 2,
+  "urls_with_auth": 0,
+  "urls_with_fragment": 0,
+  "urls_with_port": 0,
+  "urls_with_query": 0
+ }
+}

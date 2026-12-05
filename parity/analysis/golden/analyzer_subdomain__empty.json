@@ -1,0 +1,45 @@
+{
+ "cross_domain_patterns": {
+  "domain_pairs": {},
+  "link_types": {
+   "different_tld": 0,
+   "same_org_different_tld": 0,
+   "same_tld": 0
+  },
+  "top_domain_pairs": {},
+  "top_external_targets": {},
+  "total_cross_domain_links": 0,
+  "unique_external_domains": 0
+ },
+ "domain_authority_estimate": {},
+ "domain_clustering": {
+  "by_complexity": {},
+  "by_external_ratio": {},
+  "by_size": {}
+ },
+ "domain_health": {},
+ "domain_overview": {
+  "domains": {},
+  "top_domains": [],
+  "total_domains": 0,
+  "total_subdomains": 0,
+  "total_urls": 0
+ },
+ "external_dependencies": {
+  "by_category": {},
+  "critical_dependencies": [],
+  "third_party_services": {}
+ },
+ "subdomain_analysis": {
+  "multi_subdomain_urls": 0,
+  "subdomain_distribution": {},
+  "subdomain_purposes": {},
+  "total_unique_subdomains": 0
+ },
+ "subdomain_hierarchy": {},
+ "tld_analysis": {
+  "domain_distribution": {},
+  "tld_distribution": {},
+  "tld_insights": {}
+ }
+}

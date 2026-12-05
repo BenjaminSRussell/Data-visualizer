@@ -1,0 +1,44 @@
+{
+ "architecture": {
+  "architecture_type": "balanced",
+  "avg_children_per_parent": 0,
+  "max_depth": 0,
+  "orphan_pages": 0,
+  "total_pages": 0,
+  "total_relationships": 0
+ },
+ "breadcrumb_analysis": {
+  "avg_breadcrumb_length": 0,
+  "clear_hierarchy": 0,
+  "hierarchy_clarity_percentage": 0,
+  "unclear_hierarchy": 0
+ },
+ "connectivity": {
+  "is_fully_connected": false,
+  "isolated_pages": 0,
+  "largest_component_percentage": 0,
+  "largest_component_size": 0,
+  "total_components": 0
+ },
+ "dead_ends": {
+  "count": 0,
+  "examples": [],
+  "percentage": 0
+ },
+ "depth_flow": {},
+ "entry_points": {
+  "count": 0,
+  "top_entry_points": []
+ },
+ "navigation_hubs": {
+  "count": 0,
+  "top_hubs": []
+ },
+ "page_importance": {
+  "top_important_pages": []
+ },
+ "pathways": {
+  "top_pathways": [],
+  "total_unique_pathways": 0
+ }
+}

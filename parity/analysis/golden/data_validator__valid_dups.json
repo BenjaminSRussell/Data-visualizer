@@ -1,0 +1,16 @@
+{
+ "errors": [],
+ "summary": {
+  "content_types_inspected": 1,
+  "duplicates": 2,
+  "records": 6,
+  "status_codes_inspected": 2,
+  "unique_urls": 3
+ },
+ "valid": true,
+ "warnings": [
+  "Pandera not available; skipped dataframe schema validation.",
+  "Detected 2 duplicate URL(s).",
+  "1 record(s) missing title."
+ ]
+}

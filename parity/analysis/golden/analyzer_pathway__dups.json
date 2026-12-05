@@ -1,0 +1,247 @@
+{
+ "architecture": {
+  "architecture_type": "balanced",
+  "avg_children_per_parent": 2.0,
+  "max_depth": 3,
+  "orphan_pages": 6,
+  "total_pages": 9,
+  "total_relationships": 2
+ },
+ "breadcrumb_analysis": {
+  "avg_breadcrumb_length": 1.222222222222,
+  "clear_hierarchy": 0,
+  "hierarchy_clarity_percentage": 0.0,
+  "unclear_hierarchy": 9
+ },
+ "connectivity": {
+  "is_fully_connected": false,
+  "isolated_pages": 6,
+  "largest_component_percentage": 33.333333333333,
+  "largest_component_size": 3,
+  "total_components": 7
+ },
+ "dead_ends": {
+  "count": 7,
+  "examples": [
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://example.com/p"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://example.com/p/"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "depth": 2,
+    "has_parent": false,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "depth": 2,
+    "has_parent": false,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "depth": 3,
+    "has_parent": false,
+    "url": "https://example.com/r"
+   }
+  ],
+  "percentage": 77.777777777778
+ },
+ "depth_flow": {
+  "1": {
+   "avg_children": 0.5,
+   "avg_links": 0.0,
+   "count": 4,
+   "max_children": 2,
+   "min_children": 0,
+   "total_children": 2,
+   "total_links": 0
+  },
+  "2": {
+   "avg_children": 0.0,
+   "avg_links": 0.5,
+   "count": 4,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "3": {
+   "avg_children": 0.0,
+   "avg_links": 0.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  }
+ },
+ "entry_points": {
+  "count": 8,
+  "top_entry_points": [
+   {
+    "children_count": 2,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://example.com/p"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 1,
+    "url": "https://example.com/q"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 1,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com/q?b=2&a=1"
+   }
+  ]
+ },
+ "navigation_hubs": {
+  "count": 0,
+  "top_hubs": []
+ },
+ "page_importance": {
+  "top_important_pages": [
+   {
+    "children_count": 2,
+    "depth": 1,
+    "importance_score": 101,
+    "inbound_links": 1,
+    "outbound_links": 0,
+    "url": "https://example.com/p"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/p#a"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/p/"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 82,
+    "inbound_links": 0,
+    "outbound_links": 1,
+    "url": "https://example.com/q"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 82,
+    "inbound_links": 0,
+    "outbound_links": 1,
+    "url": "https://example.com/q#x"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/q?a=1&b=2"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/q?b=2&a=1"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 70,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/r"
+   }
+  ]
+ },
+ "pathways": {
+  "top_pathways": [
+   {
+    "frequency": 4,
+    "pathway": "p"
+   },
+   {
+    "frequency": 2,
+    "pathway": "p -> q"
+   },
+   {
+    "frequency": 2,
+    "pathway": "q"
+   },
+   {
+    "frequency": 1,
+    "pathway": "r"
+   }
+  ],
+  "total_unique_pathways": 4
+ }
+}

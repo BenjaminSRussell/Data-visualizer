@@ -1,0 +1,28 @@
+{
+ "errors": [
+  "url: '' should be non-empty",
+  "<root>: 'depth' is a required property",
+  "<root>: 'status_code' is a required property",
+  "<root>: 'content_type' is a required property",
+  "<root>: 'links' is a required property",
+  "url: 1 is not of type 'string'",
+  "<root>: 'url' is a required property",
+  "depth: '1' is not of type 'number'",
+  "status_code: '200' is not of type 'number', 'null'",
+  "links: 'nope' is not of type 'array'",
+  "content_type: 5 is not of type 'string', 'null'",
+  "title: 5 is not of type 'string', 'null'"
+ ],
+ "summary": {
+  "content_types_inspected": 2,
+  "duplicates": 0,
+  "records": 2,
+  "status_codes_inspected": 2,
+  "unique_urls": 2
+ },
+ "valid": false,
+ "warnings": [
+  "Pandera not available; skipped dataframe schema validation.",
+  "1 record(s) missing title."
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "errors": [
+  "Line 2: invalid JSON (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))"
+ ],
+ "summary": {},
+ "valid": false,
+ "warnings": []
+}

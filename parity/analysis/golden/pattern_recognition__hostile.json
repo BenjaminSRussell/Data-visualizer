@@ -1,0 +1,9 @@
+{
+ "patterns": {
+  "__error__": "ValueError"
+ },
+ "template": {
+  "__error__": "ValueError"
+ },
+ "template_pair": "a.test/x/<NUM>/y"
+}

@@ -1,0 +1,89 @@
+{
+ "anomalies": {
+  "depth_outliers": {
+   "count": 0,
+   "examples": []
+  },
+  "link_count_outliers": {
+   "count": 0,
+   "examples": []
+  },
+  "path_length_outliers": {
+   "count": 0,
+   "examples": []
+  }
+ },
+ "content_analysis": {
+  "content_types": {},
+  "status_codes": {},
+  "success_rate": 0
+ },
+ "correlations": {},
+ "depth_analysis": {},
+ "distributions": {
+  "depth_distribution": {},
+  "depth_histogram": {
+   "bins": [],
+   "counts": []
+  },
+  "link_count_histogram": {
+   "bins": [],
+   "counts": []
+  },
+  "path_length_histogram": {
+   "bins": [],
+   "counts": []
+  }
+ },
+ "link_analysis": {
+  "dead_end_pages": {
+   "count": 0,
+   "percentage": 0
+  }
+ },
+ "summary_stats": {
+  "depth_count": 0,
+  "depth_max": 0,
+  "depth_mean": 0,
+  "depth_median": 0,
+  "depth_min": 0,
+  "depth_q25": 0,
+  "depth_q75": 0,
+  "depth_std": 0,
+  "outbound_links_count": 0,
+  "outbound_links_max": 0,
+  "outbound_links_mean": 0,
+  "outbound_links_median": 0,
+  "outbound_links_min": 0,
+  "outbound_links_q25": 0,
+  "outbound_links_q75": 0,
+  "outbound_links_std": 0,
+  "path_length_count": 0,
+  "path_length_max": 0,
+  "path_length_mean": 0,
+  "path_length_median": 0,
+  "path_length_min": 0,
+  "path_length_q25": 0,
+  "path_length_q75": 0,
+  "path_length_std": 0,
+  "query_params_count": 0,
+  "query_params_max": 0,
+  "query_params_mean": 0,
+  "query_params_median": 0,
+  "query_params_min": 0,
+  "query_params_q25": 0,
+  "query_params_q75": 0,
+  "query_params_std": 0,
+  "total_urls": 0
+ },
+ "temporal_patterns": {
+  "available": false
+ },
+ "url_health": {
+  "depth_score": 0,
+  "fragment_score": 100,
+  "health_grade": "F",
+  "overall_health": 30.0,
+  "url_length_score": 0
+ }
+}

@@ -1,0 +1,715 @@
+{
+ "architecture": {
+  "architecture_type": "deep",
+  "avg_children_per_parent": 1.290322580645,
+  "max_depth": 11,
+  "orphan_pages": 0,
+  "total_pages": 40,
+  "total_relationships": 40
+ },
+ "breadcrumb_analysis": {
+  "avg_breadcrumb_length": 2.0,
+  "clear_hierarchy": 4,
+  "hierarchy_clarity_percentage": 10.0,
+  "unclear_hierarchy": 36
+ },
+ "connectivity": {
+  "is_fully_connected": false,
+  "isolated_pages": 0,
+  "largest_component_percentage": 17.5,
+  "largest_component_size": 7,
+  "total_components": 30
+ },
+ "dead_ends": {
+  "count": 3,
+  "examples": [
+   {
+    "depth": 9,
+    "has_parent": true,
+    "url": "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx"
+   },
+   {
+    "depth": 8,
+    "has_parent": true,
+    "url": "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx"
+   },
+   {
+    "depth": 3,
+    "has_parent": true,
+    "url": "https://www.hartford.edu/news/unsubscribe-form.aspx"
+   }
+  ],
+  "percentage": 7.5
+ },
+ "depth_flow": {
+  "1": {
+   "avg_children": 0.0,
+   "avg_links": 89.25,
+   "count": 4,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "11": {
+   "avg_children": 0.0,
+   "avg_links": 79.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "2": {
+   "avg_children": 0.0,
+   "avg_links": 83.833333333333,
+   "count": 6,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "3": {
+   "avg_children": 0.0,
+   "avg_links": 71.333333333333,
+   "count": 9,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "4": {
+   "avg_children": 0.0,
+   "avg_links": 76.75,
+   "count": 8,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "5": {
+   "avg_children": 0.0,
+   "avg_links": 78.25,
+   "count": 4,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "6": {
+   "avg_children": 0.0,
+   "avg_links": 76.4,
+   "count": 5,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "7": {
+   "avg_children": 0.0,
+   "avg_links": 77.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "8": {
+   "avg_children": 0.0,
+   "avg_links": 0.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "9": {
+   "avg_children": 0.0,
+   "avg_links": 0.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  }
+ },
+ "entry_points": {
+  "count": 10,
+  "top_entry_points": [
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 101,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 90,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 88,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 86,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 85,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 84,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 82,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 82,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 81,
+    "url": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 81,
+    "url": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx"
+   }
+  ]
+ },
+ "navigation_hubs": {
+  "count": 37,
+  "top_hubs": [
+   {
+    "depth": 1,
+    "inbound_links": 37,
+    "outbound_links": 82,
+    "total_connectivity": 119,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "depth": 1,
+    "inbound_links": 0,
+    "outbound_links": 101,
+    "total_connectivity": 101,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx"
+   },
+   {
+    "depth": 1,
+    "inbound_links": 1,
+    "outbound_links": 90,
+    "total_connectivity": 91,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "depth": 3,
+    "inbound_links": 1,
+    "outbound_links": 89,
+    "total_connectivity": 90,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "depth": 2,
+    "inbound_links": 0,
+    "outbound_links": 88,
+    "total_connectivity": 88,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "depth": 2,
+    "inbound_links": 1,
+    "outbound_links": 86,
+    "total_connectivity": 87,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "depth": 2,
+    "inbound_links": 1,
+    "outbound_links": 85,
+    "total_connectivity": 86,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "depth": 1,
+    "inbound_links": 0,
+    "outbound_links": 84,
+    "total_connectivity": 84,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "depth": 2,
+    "inbound_links": 0,
+    "outbound_links": 82,
+    "total_connectivity": 82,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "depth": 5,
+    "inbound_links": 1,
+    "outbound_links": 80,
+    "total_connectivity": 81,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "depth": 4,
+    "inbound_links": 1,
+    "outbound_links": 80,
+    "total_connectivity": 81,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "depth": 2,
+    "inbound_links": 0,
+    "outbound_links": 81,
+    "total_connectivity": 81,
+    "url": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "depth": 2,
+    "inbound_links": 0,
+    "outbound_links": 81,
+    "total_connectivity": 81,
+    "url": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx"
+   },
+   {
+    "depth": 3,
+    "inbound_links": 0,
+    "outbound_links": 80,
+    "total_connectivity": 80,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "depth": 3,
+    "inbound_links": 0,
+    "outbound_links": 80,
+    "total_connectivity": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx"
+   },
+   {
+    "depth": 4,
+    "inbound_links": 0,
+    "outbound_links": 80,
+    "total_connectivity": 80,
+    "url": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx"
+   },
+   {
+    "depth": 3,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "total_connectivity": 79,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "depth": 11,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "total_connectivity": 79,
+    "url": "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "depth": 4,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "total_connectivity": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "depth": 3,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "total_connectivity": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   }
+  ]
+ },
+ "page_importance": {
+  "top_important_pages": [
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 290,
+    "inbound_links": 37,
+    "outbound_links": 82,
+    "url": "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 195,
+    "inbound_links": 1,
+    "outbound_links": 90,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 190,
+    "inbound_links": 0,
+    "outbound_links": 101,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 190,
+    "inbound_links": 0,
+    "outbound_links": 84,
+    "url": "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 185,
+    "inbound_links": 1,
+    "outbound_links": 85,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 185,
+    "inbound_links": 1,
+    "outbound_links": 86,
+    "url": "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 180,
+    "inbound_links": 0,
+    "outbound_links": 82,
+    "url": "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 180,
+    "inbound_links": 0,
+    "outbound_links": 88,
+    "url": "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 180,
+    "inbound_links": 0,
+    "outbound_links": 81,
+    "url": "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 180,
+    "inbound_links": 0,
+    "outbound_links": 81,
+    "url": "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 175,
+    "inbound_links": 1,
+    "outbound_links": 89,
+    "url": "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "url": "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 78,
+    "url": "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 78,
+    "url": "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 80,
+    "url": "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 170,
+    "inbound_links": 0,
+    "outbound_links": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 165,
+    "inbound_links": 1,
+    "outbound_links": 80,
+    "url": "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "url": "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 75,
+    "url": "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 75,
+    "url": "https://www.hartford.edu/directory/hartt/landy-rachel.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 75,
+    "url": "https://www.hartford.edu/directory/hartt/brasch-blake.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 75,
+    "url": "https://www.hartford.edu/directory/staff/hayes-maggie.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 75,
+    "url": "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 4,
+    "importance_score": 160,
+    "inbound_links": 0,
+    "outbound_links": 80,
+    "url": "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 5,
+    "importance_score": 155,
+    "inbound_links": 1,
+    "outbound_links": 80,
+    "url": "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 5,
+    "importance_score": 150,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "url": "https://www.hartford.edu/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 5,
+    "importance_score": 150,
+    "inbound_links": 0,
+    "outbound_links": 75,
+    "url": "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx"
+   },
+   {
+    "children_count": 0,
+    "depth": 5,
+    "importance_score": 150,
+    "inbound_links": 0,
+    "outbound_links": 79,
+    "url": "https://www.hartford.edu/success-stories/2020/ss-artsscience-James%20Pickney.aspx"
+   }
+  ]
+ },
+ "pathways": {
+  "top_pathways": [
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-stories-hartt.aspx -> 2023/ss-hartt-chris-ramos-23.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-stories.aspx -> 1996/jon-paul-venoit-96.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "academics/professional-certificates.aspx -> academics/departments.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "do-not-use-planned-giving-new/1default.aspx -> do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-stories.aspx -> 01/ss-ceta-afam%20chiagoro-18.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "faculty-staff/default.aspx -> faculty-development/default.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "ensembles/default.aspx -> music/chamber-music.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-stories.aspx -> career-ready/engaged-learning.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-stories.aspx -> 05/ss-barney-mullen-18.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "sociology-and-criminal-justice/default.aspx -> 11/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "department-of-mechanical-aerospace-and-acoustical-engineering/meng-in-mechanical-engineering.aspx -> admission/graduate-requirements.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> strategic-management/mba.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-stories.aspx -> 2025/ss-barney-kristen-citerella-m25.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "unotes/faculty-staff-news.aspx -> 10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "student-life/student-life.aspx -> student-life/student-ambassador-program.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "success-stories/ss-barney-yougheeta-kumari-m26.aspx -> graduate-media/online-grad-msba.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "planned-giving/contact-planned-giving.aspx -> planned-giving/contact-us-pg.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "title-ix/default.aspx -> title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> recreation/default.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "get-help/library-definitions.aspx -> dissertation-submission/thesis.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "faculty-and-staff/default.aspx -> hartt/landy-rachel.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "library/default.aspx -> open-educational-resources/default.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "news/subscribe-form.aspx -> news/unsubscribe-form.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-story.aspx -> 11/ss-hillyer-ebony-wright-campbell.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "departments/mathematics-and-science-ks.aspx -> hillyer/bullard-stephan.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "unotes/accolades.aspx -> 06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "career-ready/success-story-enhp-listing.aspx -> 09/ss-enhp-rubinstein.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "unotes/campus-news.aspx -> 09/hartford-art-school-hosts-national-portfolio-day.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "music-instrumental-performance/cello.aspx -> hartt/brasch-blake.aspx"
+   },
+   {
+    "frequency": 1,
+    "pathway": "about/default.aspx -> staff/hayes-maggie.aspx"
+   }
+  ],
+  "total_unique_pathways": 40
+ }
+}

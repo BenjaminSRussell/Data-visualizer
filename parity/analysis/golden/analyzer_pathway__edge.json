@@ -1,0 +1,674 @@
+{
+ "architecture": {
+  "architecture_type": "deep",
+  "avg_children_per_parent": 3.666666666667,
+  "max_depth": 9,
+  "orphan_pages": 10,
+  "total_pages": 33,
+  "total_relationships": 22
+ },
+ "breadcrumb_analysis": {
+  "avg_breadcrumb_length": 1.757575757576,
+  "clear_hierarchy": 8,
+  "hierarchy_clarity_percentage": 24.242424242424,
+  "unclear_hierarchy": 25
+ },
+ "connectivity": {
+  "is_fully_connected": false,
+  "isolated_pages": 10,
+  "largest_component_percentage": 60.606060606061,
+  "largest_component_size": 20,
+  "total_components": 13
+ },
+ "dead_ends": {
+  "count": 27,
+  "examples": [
+   {
+    "depth": 1,
+    "has_parent": true,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "depth": 3,
+    "has_parent": true,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "depth": 2,
+    "has_parent": false,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "depth": 1,
+    "has_parent": true,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "depth": 2,
+    "has_parent": true,
+    "url": "https://example.com/./a/../b//c/"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://localhost/dashboard/stats"
+   },
+   {
+    "depth": 3,
+    "has_parent": true,
+    "url": "https://www.example.com/products/shoes/12345/"
+   },
+   {
+    "depth": 3,
+    "has_parent": true,
+    "url": "https://www.example.com/products/shoes/67890/"
+   },
+   {
+    "depth": 3,
+    "has_parent": true,
+    "url": "https://www.example.com/products/hats/11111/"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://www.example.com/#!/spa/route"
+   },
+   {
+    "depth": 1,
+    "has_parent": false,
+    "url": "https://www.example.com/page#"
+   }
+  ],
+  "percentage": 81.818181818182
+ },
+ "depth_flow": {
+  "0": {
+   "avg_children": 17.0,
+   "avg_links": 3.0,
+   "count": 1,
+   "max_children": 17,
+   "min_children": 17,
+   "total_children": 17,
+   "total_links": 0
+  },
+  "1": {
+   "avg_children": 0.142857142857,
+   "avg_links": 0.214285714286,
+   "count": 14,
+   "max_children": 1,
+   "min_children": 0,
+   "total_children": 2,
+   "total_links": 0
+  },
+  "2": {
+   "avg_children": 0.2,
+   "avg_links": 0.2,
+   "count": 10,
+   "max_children": 1,
+   "min_children": 0,
+   "total_children": 2,
+   "total_links": 0
+  },
+  "3": {
+   "avg_children": 0.0,
+   "avg_links": 0.142857142857,
+   "count": 7,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  },
+  "9": {
+   "avg_children": 0.0,
+   "avg_links": 0.0,
+   "count": 1,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0,
+   "total_links": 0
+  }
+ },
+ "entry_points": {
+  "count": 25,
+  "top_entry_points": [
+   {
+    "children_count": 17,
+    "depth": 0,
+    "links_count": 3,
+    "url": "https://example.com/"
+   },
+   {
+    "children_count": 1,
+    "depth": 1,
+    "links_count": 2,
+    "url": "https://example.com/a"
+   },
+   {
+    "children_count": 1,
+    "depth": 2,
+    "links_count": 1,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "children_count": 1,
+    "depth": 1,
+    "links_count": 1,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "children_count": 1,
+    "depth": 2,
+    "links_count": 1,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "links_count": 0,
+    "url": "https://example.com/./a/../b//c/"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://localhost/dashboard/stats"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "links_count": 0,
+    "url": "https://www.example.com/#!/spa/route"
+   }
+  ]
+ },
+ "navigation_hubs": {
+  "count": 0,
+  "top_hubs": []
+ },
+ "page_importance": {
+  "top_important_pages": [
+   {
+    "children_count": 17,
+    "depth": 0,
+    "importance_score": 162,
+    "inbound_links": 1,
+    "outbound_links": 3,
+    "url": "https://example.com/"
+   },
+   {
+    "children_count": 1,
+    "depth": 1,
+    "importance_score": 102,
+    "inbound_links": 1,
+    "outbound_links": 2,
+    "url": "https://example.com/a"
+   },
+   {
+    "children_count": 1,
+    "depth": 1,
+    "importance_score": 100,
+    "inbound_links": 1,
+    "outbound_links": 1,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://localhost/dashboard/stats"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://www.example.com/#!/spa/route"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://www.example.com/page#"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "ftp://files.example.com/pub/data.tar.gz"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/missing-everything"
+   },
+   {
+    "children_count": 0,
+    "depth": 1,
+    "importance_score": 90,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/isolated"
+   },
+   {
+    "children_count": 1,
+    "depth": 2,
+    "importance_score": 90,
+    "inbound_links": 1,
+    "outbound_links": 1,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "children_count": 1,
+    "depth": 2,
+    "importance_score": 85,
+    "inbound_links": 0,
+    "outbound_links": 1,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "children_count": 0,
+    "depth": 2,
+    "importance_score": 80,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://example.com/./a/../b//c/"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 72,
+    "inbound_links": 0,
+    "outbound_links": 1,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 70,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 70,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://www.example.com/products/shoes/12345/"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 70,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://www.example.com/products/shoes/67890/"
+   },
+   {
+    "children_count": 0,
+    "depth": 3,
+    "importance_score": 70,
+    "inbound_links": 0,
+    "outbound_links": 0,
+    "url": "https://www.example.com/products/hats/11111/"
+   }
+  ]
+ },
+ "pathways": {
+  "top_pathways": [
+   {
+    "frequency": 2,
+    "pathway": "root"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> a"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> a -> a/b"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> a -> a/b -> b/c.html"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> Path/Index.PHP"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> users/123"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> users/456"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> users/789"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> 05/hello-world"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> 01/second-post"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> guide/intro.pdf"
+   },
+   {
+    "frequency": 1,
+    "pathway": "admin/login"
+   },
+   {
+    "frequency": 1,
+    "pathway": "index.html"
+   },
+   {
+    "frequency": 1,
+    "pathway": "pfad/seite"
+   },
+   {
+    "frequency": 1,
+    "pathway": "straße/café"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> search"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> %7Euser/%E2%9C%93"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> /c"
+   },
+   {
+    "frequency": 1,
+    "pathway": "dashboard/stats"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> shoes/12345"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> shoes/67890"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> hats/11111"
+   },
+   {
+    "frequency": 1,
+    "pathway": "page"
+   },
+   {
+    "frequency": 1,
+    "pathway": "pub/data.tar.gz"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> on/file.json"
+   },
+   {
+    "frequency": 1,
+    "pathway": "a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> 12/31"
+   },
+   {
+    "frequency": 1,
+    "pathway": "root -> 123e4567-e89b-12d3-a456-426614174000/view"
+   },
+   {
+    "frequency": 1,
+    "pathway": "missing-everything"
+   },
+   {
+    "frequency": 1,
+    "pathway": "p -> isolated"
+   }
+  ],
+  "total_unique_pathways": 32
+ }
+}

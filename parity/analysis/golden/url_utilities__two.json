@@ -1,0 +1,105 @@
+{
+ "count_fragments": {
+  "fragment_distribution": {},
+  "fragment_percentage": 0.0,
+  "total_urls": 2,
+  "unique_fragments": 0,
+  "urls_with_fragments": 0
+ },
+ "depth_distribution": {
+  "average": 0.5,
+  "distribution": {
+   "0": 1,
+   "1": 1
+  },
+  "max": 1,
+  "min": 0,
+  "total_urls": 2
+ },
+ "pairs": [
+  {
+   "a": "https://example.com/",
+   "b": "https://example.com/x",
+   "internal": true,
+   "resolved": "https://example.com/x",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/x",
+   "b": "https://example.com/",
+   "internal": true,
+   "resolved": "https://example.com/",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  }
+ ],
+ "per_url": {
+  "https://example.com/": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/",
+    "path_depth": 0,
+    "path_segments": [],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 0,
+   "path_length": 1,
+   "path_segments": [],
+   "query_param_count": 0
+  },
+  "https://example.com/x": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/x",
+    "path_depth": 1,
+    "path_segments": [
+     "x"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "x"
+   ],
+   "query_param_count": 0
+  }
+ }
+}
