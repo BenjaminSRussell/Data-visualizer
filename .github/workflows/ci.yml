@@ -36,7 +36,7 @@ jobs:
           test -s out/SUMMARY/summary.json
       - name: E2E - web app on SQLite (seed, serve, query)
         run: |
-          export DATABASE_URL=sqlite://$PWD/dv.db PORT=8765
+          export DATABASE_URL=sqlite:///$PWD/dv.db PORT=8765
           ./target/release/dv-app seed --file parity/app/seed.sql
           ./target/release/dv-app serve & sleep 3
           curl -sf localhost:8765/api/health | grep -q healthy
