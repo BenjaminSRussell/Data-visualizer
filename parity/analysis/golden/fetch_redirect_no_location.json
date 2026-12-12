@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "redirect_no_location",
+ "hits": 1,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "text/html",
+  "error": null,
+  "final_url": "{BASE}/redir_nolocation",
+  "status_code": 302
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "execute": [
+  {
+   "url": "https://example.com"
+  },
+  {
+   "url": "https://example.org"
+  },
+  {
+   "url": 5
+  },
+  {
+   "depth": 2,
+   "url": "https://a.test/x"
+  }
+ ],
+ "validate": {
+  "errors": [
+   "Line 4: Invalid JSON"
+  ],
+  "total_lines": 9,
+  "valid": true,
+  "valid_urls": 4
+ }
+}

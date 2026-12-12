@@ -1,0 +1,13 @@
+{
+ "errors": [
+  "url: '' should be non-empty",
+  "<root>: 'depth' is a required property",
+  "<root>: 'status_code' is a required property",
+  "<root>: 'content_type' is a required property",
+  "<root>: 'links' is a required property",
+  "No valid records were found."
+ ],
+ "summary": {},
+ "valid": false,
+ "warnings": []
+}

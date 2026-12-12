@@ -1,0 +1,189 @@
+{
+ "batch_default": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000100,
+   "depth": 0,
+   "discovered_at": 1700000000,
+   "fragments": [],
+   "links": [
+    "https://example.com/x"
+   ],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/",
+   "url_hash": "0f115db062b7c0dd030b16878c99dea5c354b49dc37b38eb8846179c7783e9d7",
+   "url_normalized": "https://example.com/"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": "https://example.com/",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/x",
+   "url_hash": "54cef8f42f3f31ad349075022cd36ce1a378d039c1df7af45d61d693d9a35c6a",
+   "url_normalized": "https://example.com/x"
+  }
+ ],
+ "batch_default_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 2,
+  "total_output": 2,
+  "urls_cleaned": 2
+ },
+ "batch_keep_fragments": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000100,
+   "depth": 0,
+   "discovered_at": 1700000000,
+   "fragments": [],
+   "links": [
+    "https://example.com/x"
+   ],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/",
+   "url_hash": "0f115db062b7c0dd030b16878c99dea5c354b49dc37b38eb8846179c7783e9d7",
+   "url_normalized": "https://example.com/"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": "https://example.com/",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/x",
+   "url_hash": "54cef8f42f3f31ad349075022cd36ce1a378d039c1df7af45d61d693d9a35c6a",
+   "url_normalized": "https://example.com/x"
+  }
+ ],
+ "batch_keep_fragments_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 2,
+  "total_output": 2,
+  "urls_cleaned": 2
+ },
+ "batch_no_merge": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000100,
+   "depth": 0,
+   "discovered_at": 1700000000,
+   "fragments": [],
+   "links": [
+    "https://example.com/x"
+   ],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/",
+   "url_hash": "0f115db062b7c0dd030b16878c99dea5c354b49dc37b38eb8846179c7783e9d7",
+   "url_normalized": "https://example.com/"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": "https://example.com/",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/x",
+   "url_hash": "54cef8f42f3f31ad349075022cd36ce1a378d039c1df7af45d61d693d9a35c6a",
+   "url_normalized": "https://example.com/x"
+  }
+ ],
+ "batch_no_merge_stats": {
+  "duplicates_merged": 0,
+  "fragments_removed": 0,
+  "total_input": 2,
+  "total_output": 2,
+  "urls_cleaned": 2
+ },
+ "per_url": {
+  "https://example.com/": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": null,
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/",
+    "path_depth": 0,
+    "path_segments": [],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/",
+   "hash": "0f115db062b7c0dd030b16878c99dea5c354b49dc37b38eb8846179c7783e9d7",
+   "keep_fragment": "https://example.com/",
+   "remove_query": "https://example.com/"
+  },
+  "https://example.com/x": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "x",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/x",
+    "path_depth": 1,
+    "path_segments": [
+     "x"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/x",
+   "hash": "54cef8f42f3f31ad349075022cd36ce1a378d039c1df7af45d61d693d9a35c6a",
+   "keep_fragment": "https://example.com/x",
+   "remove_query": "https://example.com/x"
+  }
+ }
+}

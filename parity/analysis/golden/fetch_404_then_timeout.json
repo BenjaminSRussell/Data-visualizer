@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 2,
+  "timeout": 0.3
+ },
+ "case": "404_then_timeout",
+ "hits": 2,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "text/plain",
+  "error": "Timeout after 0.3s",
+  "final_url": "{BASE}/gone_then_slow",
+  "status_code": 404
+ }
+}

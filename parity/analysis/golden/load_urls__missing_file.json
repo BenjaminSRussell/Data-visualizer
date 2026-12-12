@@ -1,0 +1,11 @@
+{
+ "execute": [],
+ "validate": {
+  "errors": [
+   "File not found: does/not/exist.jsonl"
+  ],
+  "total_lines": 0,
+  "valid": false,
+  "valid_urls": 0
+ }
+}

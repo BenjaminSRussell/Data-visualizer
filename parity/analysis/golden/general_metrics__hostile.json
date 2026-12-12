@@ -1,0 +1,51 @@
+{
+ "classify": [
+  "shallow",
+  "shallow",
+  "optimal",
+  "optimal",
+  "optimal",
+  "deep",
+  "deep",
+  "deep",
+  "very_deep",
+  "very_deep",
+  "very_deep",
+  "very_deep"
+ ],
+ "depth_distribution": {
+  "__error__": "ValueError"
+ },
+ "depth_flow": {
+  "1": {
+   "avg_children": 0.0,
+   "count": 5,
+   "max_children": 0,
+   "min_children": 0,
+   "total_children": 0
+  }
+ },
+ "depth_patterns": {
+  "1": {
+   "avg_links": 0.0,
+   "avg_path_length": 2.4,
+   "count": 5,
+   "fragment_percentage": 0.0,
+   "query_percentage": 0.0,
+   "sample_urls": [
+    "http://[::1/bad",
+    "https://example.com/ok",
+    "http://host:99999/p",
+    "not a url",
+    "http://host:abc/p"
+   ]
+  }
+ },
+ "health_default": {
+  "__error__": "ValueError"
+ },
+ "health_range": {
+  "__error__": "ValueError"
+ },
+ "max_depth": 1
+}

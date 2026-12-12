@@ -1,0 +1,42 @@
+{
+ "classify": [
+  "shallow",
+  "shallow",
+  "optimal",
+  "optimal",
+  "optimal",
+  "deep",
+  "deep",
+  "deep",
+  "very_deep",
+  "very_deep",
+  "very_deep",
+  "very_deep"
+ ],
+ "depth_distribution": {
+  "average": 0,
+  "distribution": {},
+  "histogram": {},
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "total_urls": 0
+ },
+ "depth_flow": {},
+ "depth_patterns": {},
+ "health_default": {
+  "depth_score": 0,
+  "optimal_count": 0,
+  "optimal_percentage": 0,
+  "too_deep": 0,
+  "too_shallow": 0
+ },
+ "health_range": {
+  "depth_score": 0,
+  "optimal_count": 0,
+  "optimal_percentage": 0,
+  "too_deep": 0,
+  "too_shallow": 0
+ },
+ "max_depth": 0
+}

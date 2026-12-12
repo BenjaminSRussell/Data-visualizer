@@ -1,0 +1,45 @@
+{
+ "patterns": {
+  "file_patterns": {
+   "extension_distribution": {},
+   "unique_extensions": 0,
+   "urls_with_extensions": 0
+  },
+  "id_patterns": {
+   "id_range": [
+    null,
+    null
+   ],
+   "total_numeric_ids": 0,
+   "unique_numeric_ids": 0,
+   "urls_with_numeric_ids": 0,
+   "urls_with_uuids": 0
+  },
+  "naming_conventions": {
+   "common_prefixes": {},
+   "kebab_case_urls": 0,
+   "separator_usage": {
+    "-": 1,
+    ".": 1,
+    "_": 1
+   },
+   "snake_case_urls": 0
+  },
+  "structure_patterns": {
+   "depth_structure_variety": {},
+   "most_common_structures": {},
+   "unique_structures": 0
+  },
+  "temporal_patterns": {
+   "has_temporal_patterns": false,
+   "month_distribution": {},
+   "most_common_months": {},
+   "unique_years": 0,
+   "year_distribution": {},
+   "year_month_patterns": 0,
+   "years_found": 0
+  }
+ },
+ "template": "",
+ "template_pair": "a.test/x/<NUM>/y"
+}

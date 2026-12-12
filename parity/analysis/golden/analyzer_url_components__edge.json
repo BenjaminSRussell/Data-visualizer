@@ -1,0 +1,395 @@
+{
+ "authentication": {
+  "security_concern": true,
+  "unique_usernames": 1,
+  "urls_with_auth": 1,
+  "usernames": {
+   "user": 1
+  }
+ },
+ "data_extraction": {
+  "date_count": 1,
+  "numeric_id_count": 1,
+  "top_dates": {
+   "2023/12/31": 1
+  },
+  "top_ids": {
+   "426614174000": 1
+  },
+  "unique_dates": 1,
+  "unique_uuids": 1,
+  "uuid_count": 1
+ },
+ "encoding_analysis": {
+  "encoding_counts": {
+   "base64_candidate": 11,
+   "percent": 6,
+   "punycode": 1
+  },
+  "encoding_types_found": [
+   "base64_candidate",
+   "punycode",
+   "percent"
+  ],
+  "examples": {
+   "base64_candidate": [
+    "8443/api/v1/users/123",
+    "com/api/v1/users/456",
+    "com/api/v1/users/789",
+    "uk/blog/2023/05/hello",
+    "uk/blog/2024/01/second",
+    "org/docs/guide/intro",
+    "//localhost/dashboard/stats",
+    "com/products/shoes/12345/",
+    "com/products/shoes/67890/",
+    "com/products/hats/11111/",
+    "com/very/deep/path/with/many/segments/that/go/on/and/on/file"
+   ],
+   "percent": [
+    "%20",
+    "%2F",
+    "%7E",
+    "%E2"
+   ]
+  }
+ },
+ "extension_analysis": {
+  "categorized_extensions": {
+   "archive": [
+    {
+     "count": 1,
+     "extension": "gz"
+    }
+   ],
+   "data": [
+    {
+     "count": 1,
+     "extension": "json"
+    }
+   ],
+   "document": [
+    {
+     "count": 1,
+     "extension": "pdf"
+    }
+   ],
+   "web": [
+    {
+     "count": 2,
+     "extension": "html"
+    },
+    {
+     "count": 1,
+     "extension": "php"
+    }
+   ]
+  },
+  "extension_distribution": {
+   "gz": 1,
+   "html": 2,
+   "json": 1,
+   "pdf": 1,
+   "php": 1
+  },
+  "most_common": [
+   "html",
+   2
+  ],
+  "total_with_extension": 6,
+  "unique_extensions": 5
+ },
+ "fragment_analysis": {
+  "anchor_links": 2,
+  "client_side_routes": 0,
+  "fragment_distribution": {
+   "!/spa/route": 1,
+   "frag": 1,
+   "section-1": 1
+  },
+  "other_fragments": 1,
+  "top_fragments": [
+   "section-1",
+   "frag",
+   "!/spa/route"
+  ],
+  "total_urls_with_fragments": 3,
+  "unique_fragments": 3
+ },
+ "host_analysis": {
+  "domain_count": 10,
+  "host_distribution": {
+   "192.168.0.1": 1,
+   "2001:db8::1": 1,
+   "a.b.c.example.org": 1,
+   "blog.sub.example.co.uk": 1,
+   "bücher.example": 1,
+   "cycle.example.com": 2,
+   "example.com": 16,
+   "files.example.com": 1,
+   "localhost": 1,
+   "sub.example.co.uk": 1,
+   "www.example.com": 6,
+   "xn--bcher-kva.example": 1
+  },
+  "ip_addresses": [
+   "192.168.0.1"
+  ],
+  "localhost_count": 1,
+  "most_common_host": [
+   "example.com",
+   16
+  ],
+  "total_unique_hosts": 12
+ },
+ "parameter_analysis": {
+  "parameter_statistics": {
+   "a": {
+    "most_common_value": [
+     "1",
+     1
+    ],
+    "occurrences": 1,
+    "sample_values": [
+     "1"
+    ],
+    "unique_values": 1
+   },
+   "b": {
+    "most_common_value": [
+     "2",
+     1
+    ],
+    "occurrences": 1,
+    "sample_values": [
+     "2"
+    ],
+    "unique_values": 1
+   },
+   "empty": {
+    "most_common_value": [
+     "",
+     1
+    ],
+    "occurrences": 1,
+    "sample_values": [
+     ""
+    ],
+    "unique_values": 1
+   },
+   "page": {
+    "most_common_value": [
+     "2",
+     1
+    ],
+    "occurrences": 2,
+    "sample_values": [
+     "2",
+     "3"
+    ],
+    "unique_values": 2
+   },
+   "q": {
+    "most_common_value": [
+     "a b",
+     1
+    ],
+    "occurrences": 2,
+    "sample_values": [
+     "a b",
+     "c"
+    ],
+    "unique_values": 2
+   },
+   "sort": {
+    "most_common_value": [
+     "asc",
+     1
+    ],
+    "occurrences": 2,
+    "sample_values": [
+     "asc",
+     "desc"
+    ],
+    "unique_values": 2
+   },
+   "utm_source": {
+    "most_common_value": [
+     "x",
+     1
+    ],
+    "occurrences": 1,
+    "sample_values": [
+     "x"
+    ],
+    "unique_values": 1
+   },
+   "x": {
+    "most_common_value": [
+     "",
+     1
+    ],
+    "occurrences": 2,
+    "sample_values": [
+     "",
+     "1"
+    ],
+    "unique_values": 2
+   }
+  },
+  "parameters_by_frequency": [
+   "page",
+   "sort",
+   "q",
+   "x",
+   "utm_source",
+   "b",
+   "a",
+   "empty"
+  ],
+  "total_unique_parameters": 8
+ },
+ "path_analysis": {
+  "avg_depth": 2.545454545455,
+  "avg_path_length": 17.545454545455,
+  "depth_distribution": {
+   "0": 2,
+   "1": 9,
+   "12": 1,
+   "2": 7,
+   "3": 8,
+   "4": 5,
+   "5": 1
+  },
+  "empty_paths": 2,
+  "max_depth": 12,
+  "top_path_segments": {
+   "01": 1,
+   "05": 1,
+   "123": 1,
+   "2023": 2,
+   "2024": 1,
+   "456": 1,
+   "789": 1,
+   "Index.PHP": 1,
+   "Path": 1,
+   "a": 4,
+   "admin": 1,
+   "api": 3,
+   "b": 3,
+   "blog": 2,
+   "c.html": 1,
+   "docs": 1,
+   "guide": 1,
+   "hello-world": 1,
+   "index.html": 1,
+   "intro.pdf": 1,
+   "login": 1,
+   "on": 2,
+   "pfad": 1,
+   "products": 3,
+   "second-post": 1,
+   "seite": 1,
+   "shoes": 2,
+   "straße": 1,
+   "users": 3,
+   "v1": 3
+  },
+  "total_paths": 33,
+  "trailing_slash_count": 8,
+  "trailing_slash_percent": 24.242424242424,
+  "unique_segments": 67
+ },
+ "port_analysis": {
+  "non_standard_ports": [
+   8443,
+   3000,
+   8080
+  ],
+  "port_distribution": {
+   "3000": 1,
+   "80": 1,
+   "8080": 1,
+   "8443": 1
+  },
+  "port_purposes": {
+   "3000": {
+    "count": 1,
+    "purpose": "Development Server"
+   },
+   "80": {
+    "count": 1,
+    "purpose": "HTTP"
+   },
+   "8080": {
+    "count": 1,
+    "purpose": "HTTP Alternate"
+   },
+   "8443": {
+    "count": 1,
+    "purpose": "HTTPS Alternate"
+   }
+  },
+  "unique_ports": 4,
+  "urls_with_explicit_port": 4
+ },
+ "scheme_analysis": {
+  "insecure_count": 3,
+  "most_common": [
+   "https",
+   29
+  ],
+  "scheme_distribution": {
+   "ftp": 1,
+   "http": 3,
+   "https": 29
+  },
+  "secure_count": 29,
+  "security_ratio": 0.878787878788,
+  "total_schemes": 3
+ },
+ "special_character_analysis": {
+  "character_distribution": {
+   "!": 1,
+   "#": 4,
+   "%": 6,
+   "&": 7,
+   ":": 41,
+   "?": 5,
+   "@": 1,
+   "[": 1,
+   "]": 1
+  },
+  "total_special_chars": 67,
+  "unique_special_chars": 9,
+  "unusual_chars": [
+   "[",
+   "]"
+  ]
+ },
+ "url_structure_patterns": {
+  "top_structures": {
+   "ftp://HOST/PATH[2]": 1,
+   "http://HOST/PORT/PATH[1]": 1,
+   "http://HOST/PORT/PATH[2]": 1,
+   "http://HOST/PORT/PATH[2]/QUERY/FRAGMENT": 1,
+   "https://AUTH/HOST/PATH[4]": 1,
+   "https://HOST/PATH[0]": 1,
+   "https://HOST/PATH[0]/FRAGMENT": 1,
+   "https://HOST/PATH[12]/QUERY": 1,
+   "https://HOST/PATH[1]": 7,
+   "https://HOST/PATH[1]/QUERY": 1,
+   "https://HOST/PATH[2]": 4,
+   "https://HOST/PATH[3]": 7,
+   "https://HOST/PATH[3]/FRAGMENT": 1,
+   "https://HOST/PATH[4]": 2,
+   "https://HOST/PATH[4]/QUERY": 1,
+   "https://HOST/PATH[5]": 1,
+   "https://HOST/PORT/PATH[4]/QUERY": 1
+  },
+  "total_structure_patterns": 17,
+  "urls_with_auth": 1,
+  "urls_with_fragment": 3,
+  "urls_with_port": 4,
+  "urls_with_query": 5
+ }
+}

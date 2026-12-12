@@ -1,0 +1,426 @@
+{
+ "action_analysis": {
+  "create": {
+   "count": 3,
+   "percentage": 60.0
+  },
+  "crud_distribution": {
+   "create": 3,
+   "delete": 0,
+   "read": 1,
+   "update": 0
+  },
+  "read": {
+   "count": 1,
+   "percentage": 20.0
+  },
+  "search": {
+   "count": 1,
+   "percentage": 20.0
+  }
+ },
+ "content_type_prediction": {
+  "Blog/Article": {
+   "count": 2,
+   "percentage": 5.0
+  },
+  "General Content": {
+   "count": 33,
+   "percentage": 82.5
+  },
+  "Information Page": {
+   "count": 5,
+   "percentage": 12.5
+  }
+ },
+ "ngram_analysis": {
+  "bigram_diversity": 180,
+  "top_bigrams": [
+   {
+    "success stories": 10
+   },
+   {
+    "stories ss": 9
+   },
+   {
+    "academics schools": 6
+   },
+   {
+    "schools colleges": 6
+   },
+   {
+    "colleges ceta": 3
+   },
+   {
+    "planned giving": 3
+   },
+   {
+    "directory hartt": 3
+   },
+   {
+    "ceta academics": 2
+   },
+   {
+    "ss ceta": 2
+   },
+   {
+    "ss barney": 2
+   },
+   {
+    "barney academics": 2
+   },
+   {
+    "academics strategic": 2
+   },
+   {
+    "strategic management": 2
+   },
+   {
+    "student life": 2
+   },
+   {
+    "academics library": 2
+   },
+   {
+    "academics department": 2
+   },
+   {
+    "ss hartt": 1
+   },
+   {
+    "hartt chris": 1
+   },
+   {
+    "chris ramos": 1
+   },
+   {
+    "stories jon": 1
+   }
+  ],
+  "top_trigrams": [
+   {
+    "success stories ss": 9
+   },
+   {
+    "academics schools colleges": 6
+   },
+   {
+    "schools colleges ceta": 3
+   },
+   {
+    "colleges ceta academics": 2
+   },
+   {
+    "stories ss ceta": 2
+   },
+   {
+    "stories ss barney": 2
+   },
+   {
+    "barney academics strategic": 2
+   },
+   {
+    "academics strategic management": 2
+   },
+   {
+    "stories ss hartt": 1
+   },
+   {
+    "ss hartt chris": 1
+   },
+   {
+    "hartt chris ramos": 1
+   },
+   {
+    "success stories jon": 1
+   },
+   {
+    "stories jon paul": 1
+   },
+   {
+    "jon paul venoit": 1
+   },
+   {
+    "ceta academics departments": 1
+   }
+  ],
+  "trigram_diversity": 162
+ },
+ "parameter_analysis": {
+  "common_parameters": {},
+  "top_parameter_names": {},
+  "total_parameterized_urls": 0
+ },
+ "semantic_categories": {
+  "administrative": {
+   "count": 2,
+   "percentage": 5.0
+  },
+  "community": {
+   "count": 2,
+   "percentage": 5.0
+  },
+  "content": {
+   "count": 2,
+   "percentage": 5.0
+  },
+  "dominant_category": {
+   "count": 18,
+   "name": "educational"
+  },
+  "educational": {
+   "count": 18,
+   "percentage": 45.0
+  },
+  "information": {
+   "count": 6,
+   "percentage": 15.0
+  },
+  "media": {
+   "count": 1,
+   "percentage": 2.5
+  },
+  "search": {
+   "count": 1,
+   "percentage": 2.5
+  }
+ },
+ "seo_insights": {
+  "issues": [],
+  "recommendations": [],
+  "strengths": [
+   "Top keyword: 'academics' appears 14 times",
+   "Good URL diversity"
+  ]
+ },
+ "template_extraction": {
+  "diversity_level": "high",
+  "template_diversity": 1.0,
+  "top_templates": [
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/ss-hartt-chris-ramos-{num}.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/jon-paul-venoit-{num}.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/academics/schools-colleges/ceta/academics/departments.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/{num}/ss-ceta-afam chiagoro-{num}.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/about/campus-leadership/office-provost/faculty-development/default.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/hartt-community-division/classes-lessons/music/chamber-music.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/{num}/ss-barney-mullen-{num}.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/news/press-releases/{num}/{num}/ns-as-center-social-research-opioid-problem.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/academics/schools-colleges/ceta/admission/graduate-requirements.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/barney/academics/strategic-management/mba.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/ss-barney-kristen-citerella-m{num}.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/unotes/{num}/{num}/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/barney/student-life/student-ambassador-program.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/about/policies/title-ix/on-off-campus-resources.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/student-life/clubs-activities/recreation/default.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/academics/library/services/dissertation-submission/thesis.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/directory/hartt/landy-rachel.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/academics/library/open-educational-resources/default.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/news/unsubscribe-form.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/{num}/ss-hillyer-ebony-wright-campbell.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/directory/hillyer/bullard-stephan.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/unotes/{num}/{num}/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/success-stories/{num}/{num}/ss-enhp-rubinstein.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/unotes/{num}/{num}/hartford-art-school-hosts-national-portfolio-day.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/directory/hartt/brasch-blake.aspx"
+   },
+   {
+    "count": 1,
+    "percentage": 2.5,
+    "template": "/directory/staff/hayes-maggie.aspx"
+   }
+  ],
+  "total_unique_templates": 40
+ },
+ "url_quality": {
+  "metrics": {
+   "has_numbers": 15,
+   "has_underscores": 0,
+   "has_uppercase": 1,
+   "keyword_rich": 40,
+   "optimal_depth": 29,
+   "optimal_length": 32,
+   "too_deep": 2,
+   "too_long": 8,
+   "too_short": 0
+  },
+  "quality_grade": "B",
+  "quality_score": 85.75
+ },
+ "vocabulary": {
+  "top_tokens": {
+   "about": 4,
+   "academics": 14,
+   "afam": 1,
+   "art": 2,
+   "barney": 5,
+   "campus": 2,
+   "ceta": 7,
+   "chiagoro": 1,
+   "chris": 1,
+   "colleges": 6,
+   "contact": 2,
+   "department": 2,
+   "departments": 1,
+   "directory": 6,
+   "do": 1,
+   "electrical": 2,
+   "engineering": 2,
+   "enhp": 2,
+   "faculty": 2,
+   "giving": 4,
+   "graduate": 3,
+   "hartt": 5,
+   "health": 2,
+   "hillyer": 2,
+   "jon": 1,
+   "leadership": 1,
+   "library": 2,
+   "life": 2,
+   "management": 2,
+   "mba": 2,
+   "music": 2,
+   "new": 1,
+   "news": 2,
+   "not": 1,
+   "office": 1,
+   "paul": 1,
+   "planned": 3,
+   "provost": 1,
+   "ramos": 1,
+   "resources": 2,
+   "schools": 6,
+   "sciences": 2,
+   "ss": 9,
+   "stories": 10,
+   "strategic": 2,
+   "student": 3,
+   "success": 10,
+   "unotes": 4,
+   "use": 1,
+   "venoit": 1
+  },
+  "total_tokens": 262,
+  "type_token_ratio": 0.610687022901,
+  "unique_tokens": 160,
+  "vocabulary_diversity": "high"
+ }
+}

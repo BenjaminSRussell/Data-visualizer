@@ -1,0 +1,45 @@
+{
+ "bulk_stats": {
+  "cache_hits": 1,
+  "cache_size": 1,
+  "hit_rate_percent": 50.0,
+  "parse_count": 1,
+  "total_requests": 2
+ },
+ "per_url": {
+  "https://example.com/only": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/only",
+    "path_normalized": "/only",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "only"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/only",
+    "url_length": 24
+   },
+   "norm_default": "https://example.com/only",
+   "norm_keep_all": "https://example.com/only",
+   "norm_keep_fragment": "https://example.com/only",
+   "norm_keep_tracking": "https://example.com/only"
+  }
+ }
+}

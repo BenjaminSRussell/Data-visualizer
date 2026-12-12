@@ -1,0 +1,28 @@
+{
+ "execute": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/ok",
+   "url_normalized": "https://example.com/ok"
+  }
+ ],
+ "validate": {
+  "errors": [
+   "Line 2: Invalid JSON"
+  ],
+  "total_lines": 3,
+  "valid": true,
+  "valid_urls": 1
+ }
+}

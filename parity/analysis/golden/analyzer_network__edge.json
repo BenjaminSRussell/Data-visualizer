@@ -1,0 +1,641 @@
+{
+ "authority_hub_analysis": {
+  "top_authorities": [
+   {
+    "authority_score": 1.0,
+    "url": "https://example.com/"
+   },
+   {
+    "authority_score": 1.0,
+    "url": "https://example.com/a"
+   },
+   {
+    "authority_score": 1.0,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "authority_score": 1.0,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "authority_score": 0.0,
+    "url": "https://example.com/./a/../b//c/"
+   }
+  ],
+  "top_hubs": [
+   {
+    "hub_score": 1.0,
+    "url": "https://example.com/"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://example.com/a"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "hub_score": 1.0,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "hub_score": 0.0,
+    "url": "https://example.com/./a/../b//c/"
+   }
+  ]
+ },
+ "bottlenecks": {
+  "count": 0,
+  "examples": []
+ },
+ "centrality": {
+  "top_by_betweenness": [
+   {
+    "betweenness": 1.0,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.example.com/products/shoes/12345/"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.example.com/products/shoes/67890/"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://www.example.com/products/hats/11111/"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://example.com/2023/12/31/"
+   },
+   {
+    "betweenness": 1.0,
+    "url": "https://example.com/uuid/123e4567-e89b-12d3-a456-426614174000/view"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://example.com/./a/../b//c/"
+   },
+   {
+    "betweenness": 0.5,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "https://example.com/a"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "betweenness": 0.333333333333,
+    "url": "http://192.168.0.1:3000/admin/login"
+   }
+  ],
+  "top_by_degree": [
+   {
+    "degree": 4,
+    "url": "https://example.com/"
+   },
+   {
+    "degree": 3,
+    "url": "https://example.com/a"
+   },
+   {
+    "degree": 2,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "degree": 2,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "degree": 1,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "degree": 1,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "degree": 0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "degree": 0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "degree": 0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "degree": 0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "degree": 0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "degree": 0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "degree": 0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "degree": 0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "degree": 0,
+    "url": "https://example.com/./a/../b//c/"
+   }
+  ],
+  "top_by_in_degree": [
+   {
+    "in_degree": 1,
+    "url": "https://example.com/"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://example.com/a"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "in_degree": 1,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "in_degree": 0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "in_degree": 0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "in_degree": 0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "in_degree": 0,
+    "url": "https://example.com/./a/../b//c/"
+   }
+  ],
+  "top_by_out_degree": [
+   {
+    "out_degree": 3,
+    "url": "https://example.com/"
+   },
+   {
+    "out_degree": 2,
+    "url": "https://example.com/a"
+   },
+   {
+    "out_degree": 1,
+    "url": "https://example.com/a/b/"
+   },
+   {
+    "out_degree": 1,
+    "url": "https://example.com/a/b/c.html#section-1"
+   },
+   {
+    "out_degree": 1,
+    "url": "https://cycle.example.com/x"
+   },
+   {
+    "out_degree": 1,
+    "url": "https://cycle.example.com/y"
+   },
+   {
+    "out_degree": 0,
+    "url": "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com:8443/api/v1/users/123?page=2&sort=asc"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/api/v1/users/456?page=3&sort=desc"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/api/v1/users/789"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://a.b.c.example.org/docs/guide/intro.pdf"
+   },
+   {
+    "out_degree": 0,
+    "url": "http://192.168.0.1:3000/admin/login"
+   },
+   {
+    "out_degree": 0,
+    "url": "http://[2001:db8::1]:8080/index.html"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://xn--bcher-kva.example/pfad/seite"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://bücher.example/straße/café"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/search?q=a%20b&q=c&empty=&x"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/a%2Fb/%7Euser/%E2%9C%93"
+   },
+   {
+    "out_degree": 0,
+    "url": "https://example.com/./a/../b//c/"
+   }
+  ]
+ },
+ "clustering": {
+  "global_clustering_coefficient": 0.0,
+  "highly_clustered_pages": []
+ },
+ "community_detection": {
+  "top_communities": [
+   {
+    "community": "a",
+    "percentage": 9.090909090909,
+    "size": 3
+   },
+   {
+    "community": "api",
+    "percentage": 9.090909090909,
+    "size": 3
+   },
+   {
+    "community": "products",
+    "percentage": 9.090909090909,
+    "size": 3
+   },
+   {
+    "community": "root",
+    "percentage": 6.060606060606,
+    "size": 2
+   },
+   {
+    "community": "blog",
+    "percentage": 6.060606060606,
+    "size": 2
+   },
+   {
+    "community": "Path",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "docs",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "admin",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "index.html",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "pfad",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "straße",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "search",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "a%2Fb",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": ".",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "dashboard",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "page",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "pub",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "very",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug",
+    "percentage": 3.030303030303,
+    "size": 1
+   },
+   {
+    "community": "2023",
+    "percentage": 3.030303030303,
+    "size": 1
+   }
+  ],
+  "total_communities": 25
+ },
+ "domain_analysis": {
+  "domain_diversity_score": 0.090909090909,
+  "top_linked_domains": {
+   "cycle.example.com": 2,
+   "example.com": 6,
+   "other.org": 1
+  },
+  "unique_domains_linked": 3
+ },
+ "link_patterns": {
+  "cross_depth_distribution": {
+   "-1": 2,
+   "1": 2
+  },
+  "external_links": 3,
+  "fragment_links": 1,
+  "self_links": 1,
+  "sibling_links": 0
+ },
+ "network_metrics": {
+  "average_degree": 0.19696969697,
+  "average_in_degree": 0.121212121212,
+  "average_out_degree": 0.272727272727,
+  "density": 0.008522727273,
+  "edges": 9,
+  "max_in_degree": 1,
+  "max_out_degree": 3,
+  "nodes": 33,
+  "reciprocity": 0.444444444444
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "args": {
+  "headers": {
+   "User-Agent": "CustomBot/2.0",
+   "X-Custom": "abc 123"
+  },
+  "max_retries": 1,
+  "timeout": 5.0
+ },
+ "case": "echo_custom_headers",
+ "hits": 1,
+ "result": {
+  "content": "{\"accept\":\"*/*\",\"user-agent\":\"CustomBot/2.0\",\"x-custom\":\"abc 123\"}",
+  "content_type": "application/json",
+  "error": null,
+  "final_url": "{BASE}/echo?c=custom",
+  "status_code": 200
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 0,
+  "timeout": 5.0
+ },
+ "case": "zero_retries",
+ "hits": 0,
+ "result": {
+  "content": null,
+  "content_type": null,
+  "error": null,
+  "final_url": "{BASE}/page?c=zero",
+  "status_code": null
+ }
+}

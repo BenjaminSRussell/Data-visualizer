@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "ascii_declared",
+ "hits": 1,
+ "result": {
+  "content": "<html><body>caf� na�ve</body></html>\n",
+  "content_type": "text/html; charset=us-ascii",
+  "error": null,
+  "final_url": "{BASE}/ascii",
+  "status_code": 200
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "action_analysis": {
+  "crud_distribution": {
+   "create": 0,
+   "delete": 0,
+   "read": 0,
+   "update": 0
+  }
+ },
+ "content_type_prediction": {
+  "General Content": {
+   "count": 2,
+   "percentage": 100.0
+  }
+ },
+ "ngram_analysis": {
+  "bigram_diversity": 0,
+  "top_bigrams": [],
+  "top_trigrams": [],
+  "trigram_diversity": 0
+ },
+ "parameter_analysis": {
+  "common_parameters": {},
+  "top_parameter_names": {},
+  "total_parameterized_urls": 0
+ },
+ "semantic_categories": {},
+ "seo_insights": {
+  "issues": [],
+  "recommendations": [],
+  "strengths": [
+   "Good URL diversity"
+  ]
+ },
+ "template_extraction": {
+  "diversity_level": "high",
+  "template_diversity": 1.0,
+  "top_templates": [
+   {
+    "count": 1,
+    "percentage": 50.0,
+    "template": "/"
+   },
+   {
+    "count": 1,
+    "percentage": 50.0,
+    "template": "/x"
+   }
+  ],
+  "total_unique_templates": 2
+ },
+ "url_quality": {
+  "metrics": {
+   "has_numbers": 0,
+   "has_underscores": 0,
+   "has_uppercase": 0,
+   "keyword_rich": 0,
+   "optimal_depth": 0,
+   "optimal_length": 2,
+   "too_deep": 0,
+   "too_long": 0,
+   "too_short": 0
+  },
+  "quality_grade": "F",
+  "quality_score": 30.0
+ },
+ "vocabulary": {
+  "top_tokens": {},
+  "total_tokens": 0,
+  "type_token_ratio": 0,
+  "unique_tokens": 0,
+  "vocabulary_diversity": "low"
+ }
+}

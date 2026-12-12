@@ -1,0 +1,116 @@
+{
+ "cross_domain_patterns": {
+  "domain_pairs": {},
+  "link_types": {
+   "different_tld": 0,
+   "same_org_different_tld": 0,
+   "same_tld": 0
+  },
+  "top_domain_pairs": {},
+  "top_external_targets": {},
+  "total_cross_domain_links": 0,
+  "unique_external_domains": 0
+ },
+ "domain_authority_estimate": {
+  "example.com": {
+   "estimated_authority": 2.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  }
+ },
+ "domain_clustering": {
+  "by_complexity": {
+   "simple": [
+    {
+     "domain": "example.com",
+     "subdomain_count": 1
+    }
+   ]
+  },
+  "by_external_ratio": {
+   "mostly_internal": [
+    {
+     "domain": "example.com",
+     "external_ratio": 0
+    }
+   ]
+  },
+  "by_size": {
+   "tiny": [
+    {
+     "domain": "example.com",
+     "url_count": 1
+    }
+   ]
+  }
+ },
+ "domain_health": {
+  "example.com": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  }
+ },
+ "domain_overview": {
+  "domains": {
+   "example.com": {
+    "avg_depth": 0.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "root"
+    ],
+    "top_paths": {
+     "only": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   }
+  },
+  "top_domains": [
+   {
+    "domain": "example.com",
+    "subdomain_count": 1,
+    "url_count": 1
+   }
+  ],
+  "total_domains": 1,
+  "total_subdomains": 1,
+  "total_urls": 1
+ },
+ "external_dependencies": {
+  "by_category": {},
+  "critical_dependencies": [],
+  "third_party_services": {}
+ },
+ "subdomain_analysis": {
+  "multi_subdomain_urls": 1,
+  "subdomain_distribution": {
+   "root.example.com": 1
+  },
+  "subdomain_purposes": {},
+  "total_unique_subdomains": 1
+ },
+ "subdomain_hierarchy": {
+  "example.com": {
+   "root": [
+    "https://example.com/only"
+   ]
+  }
+ },
+ "tld_analysis": {
+  "domain_distribution": {
+   "example": 1
+  },
+  "tld_distribution": {
+   "com": 1
+  },
+  "tld_insights": {
+   "com": "generic"
+  }
+ }
+}

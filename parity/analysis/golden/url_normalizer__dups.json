@@ -1,0 +1,656 @@
+{
+ "batch_default": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [
+    "a"
+   ],
+   "links": [],
+   "merged_count": 3,
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "source_urls": [
+    "https://example.com/p",
+    "https://example.com/p#a",
+    "https://example.com/p/"
+   ],
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p",
+   "url_hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "url_normalized": "https://example.com/p"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p?utm_campaign=z",
+   "url_hash": "637ee6db51fb4a4f995a1987f5bbb490974f31da4c138b12046bbbab508b2af1",
+   "url_normalized": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [
+    "x"
+   ],
+   "links": [
+    "https://example.com/p",
+    "https://example.com/p#y"
+   ],
+   "merged_count": 2,
+   "parent_url": "https://example.com/p",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "source_urls": [
+    "https://example.com/q",
+    "https://example.com/q#x"
+   ],
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q",
+   "url_hash": "4e33e27ca021508112791ab672b631e5ae0acdc106c04bc441d67cb18a18af25",
+   "url_normalized": "https://example.com/q"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q?a=1&b=2",
+   "url_hash": "02a4f18f2e86aced04b99e8aa9da2213abaebe7d8e3796e50f664abc2e5dc16b",
+   "url_normalized": "https://example.com/q?a=1&b=2"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q?b=2&a=1",
+   "url_hash": "287aa698ccec9bffb4bf481dbe042a924e02df3f84186b6238e8a1799d56c46f",
+   "url_normalized": "https://example.com/q?b=2&a=1"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000103,
+   "depth": 3,
+   "discovered_at": 1700000003,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/r",
+   "url_hash": "d7f63505f1e2226ba1ecdc92750515fcab57c9a187d743901afa5d899b34acd7",
+   "url_normalized": "https://example.com/r"
+  }
+ ],
+ "batch_default_stats": {
+  "duplicates_merged": 3,
+  "fragments_removed": 0,
+  "total_input": 9,
+  "total_output": 6,
+  "urls_cleaned": 6
+ },
+ "batch_keep_fragments": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "merged_count": 2,
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "source_urls": [
+    "https://example.com/p",
+    "https://example.com/p/"
+   ],
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p",
+   "url_hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "url_normalized": "https://example.com/p"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [
+    "a"
+   ],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p#a",
+   "url_hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "url_normalized": "https://example.com/p#a"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p?utm_campaign=z",
+   "url_hash": "637ee6db51fb4a4f995a1987f5bbb490974f31da4c138b12046bbbab508b2af1",
+   "url_normalized": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [
+    "https://example.com/p"
+   ],
+   "parent_url": "https://example.com/p",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q",
+   "url_hash": "4e33e27ca021508112791ab672b631e5ae0acdc106c04bc441d67cb18a18af25",
+   "url_normalized": "https://example.com/q"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [
+    "x"
+   ],
+   "links": [
+    "https://example.com/p#y"
+   ],
+   "parent_url": "https://example.com/p",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q#x",
+   "url_hash": "4e33e27ca021508112791ab672b631e5ae0acdc106c04bc441d67cb18a18af25",
+   "url_normalized": "https://example.com/q#x"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q?a=1&b=2",
+   "url_hash": "02a4f18f2e86aced04b99e8aa9da2213abaebe7d8e3796e50f664abc2e5dc16b",
+   "url_normalized": "https://example.com/q?a=1&b=2"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q?b=2&a=1",
+   "url_hash": "287aa698ccec9bffb4bf481dbe042a924e02df3f84186b6238e8a1799d56c46f",
+   "url_normalized": "https://example.com/q?b=2&a=1"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000103,
+   "depth": 3,
+   "discovered_at": 1700000003,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/r",
+   "url_hash": "d7f63505f1e2226ba1ecdc92750515fcab57c9a187d743901afa5d899b34acd7",
+   "url_normalized": "https://example.com/r"
+  }
+ ],
+ "batch_keep_fragments_stats": {
+  "duplicates_merged": 1,
+  "fragments_removed": 0,
+  "total_input": 9,
+  "total_output": 8,
+  "urls_cleaned": 8
+ },
+ "batch_no_merge": [
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p",
+   "url_hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "url_normalized": "https://example.com/p"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000101,
+   "depth": 1,
+   "discovered_at": 1700000001,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/p?utm_campaign=z",
+   "url_hash": "637ee6db51fb4a4f995a1987f5bbb490974f31da4c138b12046bbbab508b2af1",
+   "url_normalized": "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [
+    "https://example.com/p"
+   ],
+   "parent_url": "https://example.com/p",
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q",
+   "url_hash": "4e33e27ca021508112791ab672b631e5ae0acdc106c04bc441d67cb18a18af25",
+   "url_normalized": "https://example.com/q"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q?a=1&b=2",
+   "url_hash": "02a4f18f2e86aced04b99e8aa9da2213abaebe7d8e3796e50f664abc2e5dc16b",
+   "url_normalized": "https://example.com/q?a=1&b=2"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000102,
+   "depth": 2,
+   "discovered_at": 1700000002,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/q?b=2&a=1",
+   "url_hash": "287aa698ccec9bffb4bf481dbe042a924e02df3f84186b6238e8a1799d56c46f",
+   "url_normalized": "https://example.com/q?b=2&a=1"
+  },
+  {
+   "content_length": 1000,
+   "content_type": "text/html",
+   "crawled_at": 1700000103,
+   "depth": 3,
+   "discovered_at": 1700000003,
+   "fragments": [],
+   "links": [],
+   "parent_url": null,
+   "queued_at": 1700000001,
+   "response_time_ms": 100,
+   "status_code": 200,
+   "title": "T",
+   "url": "https://example.com/r",
+   "url_hash": "d7f63505f1e2226ba1ecdc92750515fcab57c9a187d743901afa5d899b34acd7",
+   "url_normalized": "https://example.com/r"
+  }
+ ],
+ "batch_no_merge_stats": {
+  "duplicates_merged": 3,
+  "fragments_removed": 0,
+  "total_input": 9,
+  "total_output": 6,
+  "urls_cleaned": 6
+ },
+ "per_url": {
+  "HTTPS://EXAMPLE.COM/p?utm_campaign=z": {
+   "components": {
+    "domain": "EXAMPLE",
+    "file_extension": null,
+    "filename": "p",
+    "fqdn": "EXAMPLE.COM",
+    "fragment": "",
+    "netloc": "EXAMPLE.COM",
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "query": "utm_campaign=z",
+    "query_param_count": 1,
+    "query_params": {
+     "utm_campaign": [
+      "z"
+     ]
+    },
+    "registered_domain": "EXAMPLE.COM",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "COM"
+   },
+   "default": "https://example.com/p?utm_campaign=z",
+   "hash": "637ee6db51fb4a4f995a1987f5bbb490974f31da4c138b12046bbbab508b2af1",
+   "keep_fragment": "https://example.com/p?utm_campaign=z",
+   "remove_query": "https://example.com/p"
+  },
+  "https://example.com/p": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "p",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/p",
+   "hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "keep_fragment": "https://example.com/p",
+   "remove_query": "https://example.com/p"
+  },
+  "https://example.com/p#a": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "p",
+    "fqdn": "example.com",
+    "fragment": "a",
+    "netloc": "example.com",
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/p",
+   "hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "keep_fragment": "https://example.com/p#a",
+   "remove_query": "https://example.com/p"
+  },
+  "https://example.com/p/": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": null,
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/p/",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/p",
+   "hash": "9678caa8b05c2fadb331b103bcd348c79b5e85bd2bef1aa827c72670174b8890",
+   "keep_fragment": "https://example.com/p",
+   "remove_query": "https://example.com/p"
+  },
+  "https://example.com/q": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "q",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/q",
+   "hash": "4e33e27ca021508112791ab672b631e5ae0acdc106c04bc441d67cb18a18af25",
+   "keep_fragment": "https://example.com/q",
+   "remove_query": "https://example.com/q"
+  },
+  "https://example.com/q#x": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "q",
+    "fqdn": "example.com",
+    "fragment": "x",
+    "netloc": "example.com",
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/q",
+   "hash": "4e33e27ca021508112791ab672b631e5ae0acdc106c04bc441d67cb18a18af25",
+   "keep_fragment": "https://example.com/q#x",
+   "remove_query": "https://example.com/q"
+  },
+  "https://example.com/q?a=1&b=2": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "q",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "query": "a=1&b=2",
+    "query_param_count": 2,
+    "query_params": {
+     "a": [
+      "1"
+     ],
+     "b": [
+      "2"
+     ]
+    },
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/q?a=1&b=2",
+   "hash": "02a4f18f2e86aced04b99e8aa9da2213abaebe7d8e3796e50f664abc2e5dc16b",
+   "keep_fragment": "https://example.com/q?a=1&b=2",
+   "remove_query": "https://example.com/q"
+  },
+  "https://example.com/q?b=2&a=1": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "q",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "query": "b=2&a=1",
+    "query_param_count": 2,
+    "query_params": {
+     "a": [
+      "1"
+     ],
+     "b": [
+      "2"
+     ]
+    },
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/q?b=2&a=1",
+   "hash": "287aa698ccec9bffb4bf481dbe042a924e02df3f84186b6238e8a1799d56c46f",
+   "keep_fragment": "https://example.com/q?b=2&a=1",
+   "remove_query": "https://example.com/q"
+  },
+  "https://example.com/r": {
+   "components": {
+    "domain": "example",
+    "file_extension": null,
+    "filename": "r",
+    "fqdn": "example.com",
+    "fragment": "",
+    "netloc": "example.com",
+    "path": "/r",
+    "path_depth": 1,
+    "path_segments": [
+     "r"
+    ],
+    "query": "",
+    "query_param_count": 0,
+    "query_params": {},
+    "registered_domain": "example.com",
+    "scheme": "https",
+    "subdomain": "",
+    "suffix": "com"
+   },
+   "default": "https://example.com/r",
+   "hash": "d7f63505f1e2226ba1ecdc92750515fcab57c9a187d743901afa5d899b34acd7",
+   "keep_fragment": "https://example.com/r",
+   "remove_query": "https://example.com/r"
+  }
+ }
+}

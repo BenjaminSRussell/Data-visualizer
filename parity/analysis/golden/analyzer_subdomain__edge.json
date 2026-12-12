@@ -1,0 +1,575 @@
+{
+ "cross_domain_patterns": {
+  "domain_pairs": {
+   "user:pw@sub.example.co.uk -> other.org": 1
+  },
+  "link_types": {
+   "different_tld": 1,
+   "same_org_different_tld": 0,
+   "same_tld": 0
+  },
+  "top_domain_pairs": {
+   "user:pw@sub.example.co.uk -> other.org": 1
+  },
+  "top_external_targets": {
+   "other.org": 1
+  },
+  "total_cross_domain_links": 1,
+  "unique_external_domains": 1
+ },
+ "domain_authority_estimate": {
+  "192.168.0.1": {
+   "estimated_authority": 2.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  },
+  "Example.COM": {
+   "estimated_authority": 2.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  },
+  "[2001:db8::1]": {
+   "estimated_authority": 2.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  },
+  "example": {
+   "estimated_authority": 4.2,
+   "internal_links": 0,
+   "subdomains": 2,
+   "url_count": 2
+  },
+  "example.co.uk": {
+   "estimated_authority": 14.2,
+   "internal_links": 0,
+   "subdomains": 2,
+   "url_count": 2
+  },
+  "example.com": {
+   "estimated_authority": 23.733333333333,
+   "internal_links": 8,
+   "subdomains": 4,
+   "url_count": 24
+  },
+  "example.org": {
+   "estimated_authority": 12.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  },
+  "localhost": {
+   "estimated_authority": 2.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  }
+ },
+ "domain_clustering": {
+  "by_complexity": {
+   "moderate": [
+    {
+     "domain": "example.com",
+     "subdomain_count": 4
+    },
+    {
+     "domain": "example.co.uk",
+     "subdomain_count": 2
+    },
+    {
+     "domain": "example",
+     "subdomain_count": 2
+    }
+   ],
+   "simple": [
+    {
+     "domain": "Example.COM",
+     "subdomain_count": 1
+    },
+    {
+     "domain": "example.org",
+     "subdomain_count": 1
+    },
+    {
+     "domain": "192.168.0.1",
+     "subdomain_count": 1
+    },
+    {
+     "domain": "[2001:db8::1]",
+     "subdomain_count": 1
+    },
+    {
+     "domain": "localhost",
+     "subdomain_count": 1
+    }
+   ]
+  },
+  "by_external_ratio": {
+   "mostly_external": [
+    {
+     "domain": "example.co.uk",
+     "external_ratio": 1.0
+    }
+   ],
+   "mostly_internal": [
+    {
+     "domain": "example.com",
+     "external_ratio": 0.0
+    },
+    {
+     "domain": "Example.COM",
+     "external_ratio": 0
+    },
+    {
+     "domain": "example.org",
+     "external_ratio": 0
+    },
+    {
+     "domain": "192.168.0.1",
+     "external_ratio": 0
+    },
+    {
+     "domain": "[2001:db8::1]",
+     "external_ratio": 0
+    },
+    {
+     "domain": "example",
+     "external_ratio": 0
+    },
+    {
+     "domain": "localhost",
+     "external_ratio": 0
+    }
+   ]
+  },
+  "by_size": {
+   "small": [
+    {
+     "domain": "example.com",
+     "url_count": 24
+    }
+   ],
+   "tiny": [
+    {
+     "domain": "Example.COM",
+     "url_count": 1
+    },
+    {
+     "domain": "example.co.uk",
+     "url_count": 2
+    },
+    {
+     "domain": "example.org",
+     "url_count": 1
+    },
+    {
+     "domain": "192.168.0.1",
+     "url_count": 1
+    },
+    {
+     "domain": "[2001:db8::1]",
+     "url_count": 1
+    },
+    {
+     "domain": "example",
+     "url_count": 2
+    },
+    {
+     "domain": "localhost",
+     "url_count": 1
+    }
+   ]
+  }
+ },
+ "domain_health": {
+  "192.168.0.1": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  },
+  "Example.COM": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  },
+  "[2001:db8::1]": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  },
+  "example": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 2
+  },
+  "example.co.uk": {
+   "health_score": 65,
+   "issues": [
+    "High external dependency ratio",
+    "Low internal linking"
+   ],
+   "url_count": 2
+  },
+  "example.com": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 24
+  },
+  "example.org": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  },
+  "localhost": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  }
+ },
+ "domain_overview": {
+  "domains": {
+   "192.168.0.1": {
+    "avg_depth": 1.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "root"
+    ],
+    "top_paths": {
+     "admin": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   },
+   "Example.COM": {
+    "avg_depth": 1.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "WWW"
+    ],
+    "top_paths": {
+     "Path": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   },
+   "[2001:db8::1]": {
+    "avg_depth": 1.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "root"
+    ],
+    "top_paths": {
+     "index.html": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   },
+   "example": {
+    "avg_depth": 1.5,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 2,
+    "subdomains": [
+     "bücher",
+     "xn--bcher-kva"
+    ],
+    "top_paths": {
+     "pfad": 1,
+     "straße": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 2
+   },
+   "example.co.uk": {
+    "avg_depth": 2.0,
+    "external_links_count": 1,
+    "internal_links": 0,
+    "subdomain_count": 2,
+    "subdomains": [
+     "blog.sub",
+     "sub"
+    ],
+    "top_paths": {
+     "blog": 2
+    },
+    "unique_external_domains": 1,
+    "url_count": 2
+   },
+   "example.com": {
+    "avg_depth": 2.083333333333,
+    "external_links_count": 0,
+    "internal_links": 8,
+    "subdomain_count": 4,
+    "subdomains": [
+     "cycle",
+     "files",
+     "root",
+     "www"
+    ],
+    "top_paths": {
+     ".": 1,
+     "a": 3,
+     "a%2Fb": 1,
+     "a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug": 1,
+     "api": 3,
+     "page": 1,
+     "products": 3,
+     "pub": 1,
+     "search": 1,
+     "very": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 24
+   },
+   "example.org": {
+    "avg_depth": 3.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "a.b.c"
+    ],
+    "top_paths": {
+     "docs": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   },
+   "localhost": {
+    "avg_depth": 1.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "root"
+    ],
+    "top_paths": {
+     "dashboard": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   }
+  },
+  "top_domains": [
+   {
+    "domain": "example.com",
+    "subdomain_count": 4,
+    "url_count": 24
+   },
+   {
+    "domain": "example.co.uk",
+    "subdomain_count": 2,
+    "url_count": 2
+   },
+   {
+    "domain": "example",
+    "subdomain_count": 2,
+    "url_count": 2
+   },
+   {
+    "domain": "Example.COM",
+    "subdomain_count": 1,
+    "url_count": 1
+   },
+   {
+    "domain": "example.org",
+    "subdomain_count": 1,
+    "url_count": 1
+   },
+   {
+    "domain": "192.168.0.1",
+    "subdomain_count": 1,
+    "url_count": 1
+   },
+   {
+    "domain": "[2001:db8::1]",
+    "subdomain_count": 1,
+    "url_count": 1
+   },
+   {
+    "domain": "localhost",
+    "subdomain_count": 1,
+    "url_count": 1
+   }
+  ],
+  "total_domains": 8,
+  "total_subdomains": 13,
+  "total_urls": 33
+ },
+ "external_dependencies": {
+  "by_category": {
+   "other": [
+    {
+     "domain": "other.org",
+     "link_count": 1
+    }
+   ]
+  },
+  "critical_dependencies": [
+   {
+    "criticality": "low",
+    "domain": "other.org",
+    "total_links": 1
+   }
+  ],
+  "third_party_services": {
+   "other.org": 1
+  }
+ },
+ "subdomain_analysis": {
+  "multi_subdomain_urls": 29,
+  "subdomain_distribution": {
+   "WWW.Example.COM": 1,
+   "a.b.c.example.org": 1,
+   "blog.sub.example.co.uk": 1,
+   "bücher.example": 1,
+   "cycle.example.com": 2,
+   "files.example.com": 1,
+   "root.192.168.0.1": 1,
+   "root.[2001:db8::1]": 1,
+   "root.example.com": 16,
+   "root.localhost": 1,
+   "sub.example.co.uk": 1,
+   "www.example.com": 5,
+   "xn--bcher-kva.example": 1
+  },
+  "subdomain_purposes": {
+   "content": [
+    "WWW.Example.COM",
+    "blog.sub.example.co.uk",
+    "www.example.com"
+   ],
+   "other": [
+    "sub.example.co.uk",
+    "a.b.c.example.org",
+    "xn--bcher-kva.example",
+    "bücher.example",
+    "files.example.com",
+    "cycle.example.com"
+   ]
+  },
+  "total_unique_subdomains": 13
+ },
+ "subdomain_hierarchy": {
+  "0.1": {
+   "root.192.168": [
+    "http://192.168.0.1:3000/admin/login"
+   ]
+  },
+  "Example.COM": {
+   "WWW": [
+    "HTTP://WWW.Example.COM:80/Path/Index.PHP?utm_source=x&b=2&a=1#frag"
+   ]
+  },
+  "bücher.example": {
+   "root": [
+    "https://bücher.example/straße/café"
+   ]
+  },
+  "co.uk": {
+   "blog.sub.example": [
+    "https://blog.sub.example.co.uk/blog/2024/01/second-post"
+   ],
+   "sub.example": [
+    "https://user:pw@sub.example.co.uk/blog/2023/05/hello-world"
+   ]
+  },
+  "example.com": {
+   "cycle": [
+    "https://cycle.example.com/x",
+    "https://cycle.example.com/y"
+   ],
+   "files": [
+    "ftp://files.example.com/pub/data.tar.gz"
+   ],
+   "root": [
+    "https://example.com/",
+    "https://example.com/a",
+    "https://example.com/a/b/",
+    "https://example.com/a/b/c.html#section-1",
+    "https://example.com:8443/api/v1/users/123?page=2&sort=asc",
+    "https://example.com/api/v1/users/456?page=3&sort=desc",
+    "https://example.com/api/v1/users/789",
+    "https://example.com/search?q=a%20b&q=c&empty=&x",
+    "https://example.com/a%2Fb/%7Euser/%E2%9C%93",
+    "https://example.com/./a/../b//c/",
+    "https://example.com/very/deep/path/with/many/segments/that/go/on/and/on/file.json?x=1",
+    "https://example.com/a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug",
+    "https://example.com/2023/12/31/",
+    "https://example.com/uuid/123e4567-e89b-12d3-a456-426614174000/view",
+    "https://example.com/missing-everything",
+    "https://example.com/isolated"
+   ],
+   "www": [
+    "https://www.example.com/products/shoes/12345/",
+    "https://www.example.com/products/shoes/67890/",
+    "https://www.example.com/products/hats/11111/",
+    "https://www.example.com/#!/spa/route",
+    "https://www.example.com/page#"
+   ]
+  },
+  "example.org": {
+   "a.b.c": [
+    "https://a.b.c.example.org/docs/guide/intro.pdf"
+   ]
+  },
+  "root.[2001:db8::1]": {
+   "root": [
+    "http://[2001:db8::1]:8080/index.html"
+   ]
+  },
+  "root.localhost": {
+   "root": [
+    "https://localhost/dashboard/stats"
+   ]
+  },
+  "xn--bcher-kva.example": {
+   "root": [
+    "https://xn--bcher-kva.example/pfad/seite"
+   ]
+  }
+ },
+ "tld_analysis": {
+  "domain_distribution": {
+   "192.168.0.1": 1,
+   "Example": 1,
+   "[2001:db8::1]": 1,
+   "example": 29,
+   "localhost": 1
+  },
+  "tld_distribution": {
+   "COM": 1,
+   "co.uk": 2,
+   "com": 24,
+   "org": 1
+  },
+  "tld_insights": {
+   "COM": "new_gtld",
+   "co.uk": "new_gtld",
+   "com": "generic",
+   "org": "generic"
+  }
+ }
+}

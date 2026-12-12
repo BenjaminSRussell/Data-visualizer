@@ -1,0 +1,15 @@
+{
+ "args": {
+  "max_retries": 3,
+  "timeout": 5.0
+ },
+ "case": "no_content_type",
+ "hits": 1,
+ "result": {
+  "content": "plain text\nline two\n",
+  "content_type": "",
+  "error": null,
+  "final_url": "{BASE}/notype",
+  "status_code": 200
+ }
+}

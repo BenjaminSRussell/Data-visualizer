@@ -1,0 +1,482 @@
+{
+ "cross_domain_patterns": {
+  "domain_pairs": {
+   "www.hartford.edu -> app.smartsheet.com": 3,
+   "www.hartford.edu -> blackboard.hartford.edu": 74,
+   "www.hartford.edu -> catalog.hartford.edu": 10,
+   "www.hartford.edu -> endsexualviolencect.org": 1,
+   "www.hartford.edu -> engage.hartford.edu": 74,
+   "www.hartford.edu -> englishtest.duolingo.com": 2,
+   "www.hartford.edu -> experience.elluciancloud.com": 148,
+   "www.hartford.edu -> go.hartford.edu": 6,
+   "www.hartford.edu -> hartford.joinhandshake.com": 1,
+   "www.hartford.edu -> hartford.meritpages.com": 37,
+   "www.hartford.edu -> hartford.presence.io": 148,
+   "www.hartford.edu -> hartford.starfishsolutions.com": 74,
+   "www.hartford.edu -> hawkmail.hartford.edu": 74,
+   "www.hartford.edu -> malesurvivor.org": 1,
+   "www.hartford.edu -> myiee.org": 1,
+   "www.hartford.edu -> nam12.safelinks.protection.outlook.com": 1,
+   "www.hartford.edu -> nationalportfolioday.heydays.io": 1,
+   "www.hartford.edu -> pearsonpte.com": 2,
+   "www.hartford.edu -> secure-01.hartford.edu": 7,
+   "www.hartford.edu -> securelb.imodules.com": 2,
+   "www.hartford.edu -> spanside.my.salesforce-sites.com": 1,
+   "www.hartford.edu -> www.abet.org": 1,
+   "www.hartford.edu -> www.amazon.com": 1,
+   "www.hartford.edu -> www.bkstr.com": 74,
+   "www.hartford.edu -> www.ctcadv.org": 1,
+   "www.hartford.edu -> www.ets.org": 2,
+   "www.hartford.edu -> www.facebook.com": 37,
+   "www.hartford.edu -> www.hartfordhawks.com": 148,
+   "www.hartford.edu -> www.ielts.org": 2,
+   "www.hartford.edu -> www.instagram.com": 39,
+   "www.hartford.edu -> www.linkedin.com": 37,
+   "www.hartford.edu -> www.naces.org": 1,
+   "www.hartford.edu -> www.tiktok.com": 37,
+   "www.hartford.edu -> www.wes.org": 1,
+   "www.hartford.edu -> www.youtube.com": 111,
+   "www.hartford.edu -> x.com": 37,
+   "www.hartford.edu -> ywcanb.org": 1
+  },
+  "link_types": {
+   "different_tld": 953,
+   "same_org_different_tld": 0,
+   "same_tld": 245
+  },
+  "top_domain_pairs": {
+   "www.hartford.edu -> blackboard.hartford.edu": 74,
+   "www.hartford.edu -> engage.hartford.edu": 74,
+   "www.hartford.edu -> experience.elluciancloud.com": 148,
+   "www.hartford.edu -> hartford.presence.io": 148,
+   "www.hartford.edu -> hartford.starfishsolutions.com": 74,
+   "www.hartford.edu -> hawkmail.hartford.edu": 74,
+   "www.hartford.edu -> www.bkstr.com": 74,
+   "www.hartford.edu -> www.hartfordhawks.com": 148,
+   "www.hartford.edu -> www.instagram.com": 39,
+   "www.hartford.edu -> www.youtube.com": 111
+  },
+  "top_external_targets": {
+   "app.smartsheet.com": 3,
+   "blackboard.hartford.edu": 74,
+   "catalog.hartford.edu": 10,
+   "engage.hartford.edu": 74,
+   "experience.elluciancloud.com": 148,
+   "go.hartford.edu": 6,
+   "hartford.meritpages.com": 37,
+   "hartford.presence.io": 148,
+   "hartford.starfishsolutions.com": 74,
+   "hawkmail.hartford.edu": 74,
+   "secure-01.hartford.edu": 7,
+   "securelb.imodules.com": 2,
+   "www.bkstr.com": 74,
+   "www.facebook.com": 37,
+   "www.hartfordhawks.com": 148,
+   "www.instagram.com": 39,
+   "www.linkedin.com": 37,
+   "www.tiktok.com": 37,
+   "www.youtube.com": 111,
+   "x.com": 37
+  },
+  "total_cross_domain_links": 1198,
+  "unique_external_domains": 37
+ },
+ "domain_authority_estimate": {
+  "hartford.edu": {
+   "estimated_authority": 36.0,
+   "internal_links": 80,
+   "subdomains": 1,
+   "url_count": 40
+  }
+ },
+ "domain_clustering": {
+  "by_complexity": {
+   "simple": [
+    {
+     "domain": "hartford.edu",
+     "subdomain_count": 1
+    }
+   ]
+  },
+  "by_external_ratio": {
+   "mostly_external": [
+    {
+     "domain": "hartford.edu",
+     "external_ratio": 0.937402190923
+    }
+   ]
+  },
+  "by_size": {
+   "small": [
+    {
+     "domain": "hartford.edu",
+     "url_count": 40
+    }
+   ]
+  }
+ },
+ "domain_health": {
+  "hartford.edu": {
+   "health_score": 80,
+   "issues": [
+    "High external dependency ratio"
+   ],
+   "url_count": 40
+  }
+ },
+ "domain_overview": {
+  "domains": {
+   "hartford.edu": {
+    "avg_depth": 4.0,
+    "external_links_count": 1198,
+    "internal_links": 80,
+    "subdomain_count": 1,
+    "subdomains": [
+     "www"
+    ],
+    "top_paths": {
+     "about": 3,
+     "academics": 9,
+     "barney": 3,
+     "directory": 6,
+     "giving": 1,
+     "hartt-community-division": 1,
+     "news": 2,
+     "student-life": 1,
+     "success-stories": 10,
+     "unotes": 4
+    },
+    "unique_external_domains": 37,
+    "url_count": 40
+   }
+  },
+  "top_domains": [
+   {
+    "domain": "hartford.edu",
+    "subdomain_count": 1,
+    "url_count": 40
+   }
+  ],
+  "total_domains": 1,
+  "total_subdomains": 1,
+  "total_urls": 40
+ },
+ "external_dependencies": {
+  "by_category": {
+   "analytics": [
+    {
+     "domain": "engage.hartford.edu",
+     "link_count": 74
+    }
+   ],
+   "other": [
+    {
+     "domain": "experience.elluciancloud.com",
+     "link_count": 148
+    },
+    {
+     "domain": "blackboard.hartford.edu",
+     "link_count": 74
+    },
+    {
+     "domain": "hawkmail.hartford.edu",
+     "link_count": 74
+    },
+    {
+     "domain": "hartford.starfishsolutions.com",
+     "link_count": 74
+    },
+    {
+     "domain": "hartford.presence.io",
+     "link_count": 148
+    },
+    {
+     "domain": "www.hartfordhawks.com",
+     "link_count": 148
+    },
+    {
+     "domain": "www.bkstr.com",
+     "link_count": 74
+    },
+    {
+     "domain": "x.com",
+     "link_count": 37
+    },
+    {
+     "domain": "hartford.meritpages.com",
+     "link_count": 37
+    },
+    {
+     "domain": "www.tiktok.com",
+     "link_count": 37
+    },
+    {
+     "domain": "securelb.imodules.com",
+     "link_count": 2
+    },
+    {
+     "domain": "secure-01.hartford.edu",
+     "link_count": 7
+    },
+    {
+     "domain": "app.smartsheet.com",
+     "link_count": 3
+    },
+    {
+     "domain": "nam12.safelinks.protection.outlook.com",
+     "link_count": 1
+    },
+    {
+     "domain": "www.ets.org",
+     "link_count": 2
+    },
+    {
+     "domain": "pearsonpte.com",
+     "link_count": 2
+    },
+    {
+     "domain": "www.ielts.org",
+     "link_count": 2
+    },
+    {
+     "domain": "englishtest.duolingo.com",
+     "link_count": 2
+    },
+    {
+     "domain": "www.naces.org",
+     "link_count": 1
+    },
+    {
+     "domain": "www.wes.org",
+     "link_count": 1
+    },
+    {
+     "domain": "myiee.org",
+     "link_count": 1
+    },
+    {
+     "domain": "spanside.my.salesforce-sites.com",
+     "link_count": 1
+    },
+    {
+     "domain": "go.hartford.edu",
+     "link_count": 6
+    },
+    {
+     "domain": "catalog.hartford.edu",
+     "link_count": 10
+    },
+    {
+     "domain": "ywcanb.org",
+     "link_count": 1
+    },
+    {
+     "domain": "www.ctcadv.org",
+     "link_count": 1
+    },
+    {
+     "domain": "endsexualviolencect.org",
+     "link_count": 1
+    },
+    {
+     "domain": "malesurvivor.org",
+     "link_count": 1
+    },
+    {
+     "domain": "hartford.joinhandshake.com",
+     "link_count": 1
+    },
+    {
+     "domain": "www.amazon.com",
+     "link_count": 1
+    },
+    {
+     "domain": "nationalportfolioday.heydays.io",
+     "link_count": 1
+    },
+    {
+     "domain": "www.abet.org",
+     "link_count": 1
+    }
+   ],
+   "social": [
+    {
+     "domain": "www.youtube.com",
+     "link_count": 111
+    },
+    {
+     "domain": "www.facebook.com",
+     "link_count": 37
+    },
+    {
+     "domain": "www.instagram.com",
+     "link_count": 39
+    },
+    {
+     "domain": "www.linkedin.com",
+     "link_count": 37
+    }
+   ]
+  },
+  "critical_dependencies": [
+   {
+    "criticality": "high",
+    "domain": "experience.elluciancloud.com",
+    "total_links": 148
+   },
+   {
+    "criticality": "high",
+    "domain": "hartford.presence.io",
+    "total_links": 148
+   },
+   {
+    "criticality": "high",
+    "domain": "www.hartfordhawks.com",
+    "total_links": 148
+   },
+   {
+    "criticality": "high",
+    "domain": "www.youtube.com",
+    "total_links": 111
+   },
+   {
+    "criticality": "medium",
+    "domain": "blackboard.hartford.edu",
+    "total_links": 74
+   },
+   {
+    "criticality": "medium",
+    "domain": "hawkmail.hartford.edu",
+    "total_links": 74
+   },
+   {
+    "criticality": "medium",
+    "domain": "hartford.starfishsolutions.com",
+    "total_links": 74
+   },
+   {
+    "criticality": "medium",
+    "domain": "engage.hartford.edu",
+    "total_links": 74
+   },
+   {
+    "criticality": "medium",
+    "domain": "www.bkstr.com",
+    "total_links": 74
+   },
+   {
+    "criticality": "medium",
+    "domain": "www.instagram.com",
+    "total_links": 39
+   }
+  ],
+  "third_party_services": {
+   "app.smartsheet.com": 3,
+   "blackboard.hartford.edu": 74,
+   "catalog.hartford.edu": 10,
+   "endsexualviolencect.org": 1,
+   "engage.hartford.edu": 74,
+   "englishtest.duolingo.com": 2,
+   "experience.elluciancloud.com": 148,
+   "go.hartford.edu": 6,
+   "hartford.joinhandshake.com": 1,
+   "hartford.meritpages.com": 37,
+   "hartford.presence.io": 148,
+   "hartford.starfishsolutions.com": 74,
+   "hawkmail.hartford.edu": 74,
+   "malesurvivor.org": 1,
+   "myiee.org": 1,
+   "nam12.safelinks.protection.outlook.com": 1,
+   "nationalportfolioday.heydays.io": 1,
+   "pearsonpte.com": 2,
+   "secure-01.hartford.edu": 7,
+   "securelb.imodules.com": 2,
+   "spanside.my.salesforce-sites.com": 1,
+   "www.abet.org": 1,
+   "www.amazon.com": 1,
+   "www.bkstr.com": 74,
+   "www.ctcadv.org": 1,
+   "www.ets.org": 2,
+   "www.facebook.com": 37,
+   "www.hartfordhawks.com": 148,
+   "www.ielts.org": 2,
+   "www.instagram.com": 39,
+   "www.linkedin.com": 37,
+   "www.naces.org": 1,
+   "www.tiktok.com": 37,
+   "www.wes.org": 1,
+   "www.youtube.com": 111,
+   "x.com": 37,
+   "ywcanb.org": 1
+  }
+ },
+ "subdomain_analysis": {
+  "multi_subdomain_urls": 40,
+  "subdomain_distribution": {
+   "www.hartford.edu": 40
+  },
+  "subdomain_purposes": {
+   "content": [
+    "www.hartford.edu"
+   ]
+  },
+  "total_unique_subdomains": 1
+ },
+ "subdomain_hierarchy": {
+  "hartford.edu": {
+   "www": [
+    "https://www.hartford.edu/success-stories/2023/ss-hartt-chris-ramos-23.aspx",
+    "https://www.hartford.edu/success-stories/1996/jon-paul-venoit-96.aspx",
+    "https://www.hartford.edu/academics/schools-colleges/ceta/academics/departments.aspx",
+    "https://www.hartford.edu/giving/do-not-use-planned-giving-new/contact-planned-giving.aspx",
+    "https://www.hartford.edu/success-stories/2018/01/ss-ceta-afam%20chiagoro-18.aspx",
+    "https://www.hartford.edu/about/campus-leadership/office-provost/faculty-development/default.aspx",
+    "https://www.hartford.edu/hartt-community-division/classes-lessons/music/chamber-music.aspx",
+    "https://www.hartford.edu/academics/schools-colleges/arts-sciences/career-ready/engaged-learning.aspx",
+    "https://www.hartford.edu/success-stories/2018/05/ss-barney-mullen-18.aspx",
+    "https://www.hartford.edu/news/press-releases/2019/11/ns-as-center-social-research-opioid-problem.aspx",
+    "https://www.hartford.edu/academics/schools-colleges/ceta/admission/graduate-requirements.aspx",
+    "https://www.hartford.edu/barney/academics/strategic-management/mba.aspx",
+    "https://www.hartford.edu/success-stories/2025/ss-barney-kristen-citerella-m25.aspx",
+    "https://www.hartford.edu/unotes/2025/10/call-for-nominations-for-the-belle-k-ribicoff-junior-faculty-prize.aspx",
+    "https://www.hartford.edu/barney/student-life/student-ambassador-program.aspx",
+    "https://www.hartford.edu/academics/graduate-professional-studies/graduate-media/online-grad-msba.aspx",
+    "https://www.hartford.edu/about/offices-divisions/institutional-advancement/planned-giving/contact-us-pg.aspx",
+    "https://www.hartford.edu/about/policies/title-ix/on-off-campus-resources.aspx",
+    "https://www.hartford.edu/student-life/clubs-activities/recreation/default.aspx",
+    "https://www.hartford.edu/academics/library/services/dissertation-submission/thesis.aspx",
+    "https://www.hartford.edu/directory/hartt/landy-rachel.aspx",
+    "https://www.hartford.edu/academics/library/open-educational-resources/default.aspx",
+    "https://www.hartford.edu/news/unsubscribe-form.aspx",
+    "https://www.hartford.edu/success-stories/2004/11/ss-hillyer-ebony-wright-campbell.aspx",
+    "https://www.hartford.edu/directory/hillyer/bullard-stephan.aspx",
+    "https://www.hartford.edu/unotes/2025/06/ceta-professor-publishes-comprehensive-guide-on-hvdc-power-electronics.aspx",
+    "https://www.hartford.edu/success-stories/2018/09/ss-enhp-rubinstein.aspx",
+    "https://www.hartford.edu/unotes/2025/09/hartford-art-school-hosts-national-portfolio-day.aspx",
+    "https://www.hartford.edu/directory/hartt/brasch-blake.aspx",
+    "https://www.hartford.edu/directory/staff/hayes-maggie.aspx",
+    "https://www.hartford.edu/academics/schools-colleges/ceta/academics/department-of-electrical-and-computer-engineering/bs-in-electrical-engineering.aspx",
+    "https://www.hartford.edu/academics/schools-colleges/art/about/facilities.aspx",
+    "https://www.hartford.edu/academics/schools-colleges/enhp/academics/department-of-health-sciences/health-exploratory.aspx",
+    "https://www.hartford.edu/directory/ceta/bravo-julio.aspx",
+    "https://www.hartford.edu/unotes/2025/06/exercise-physiology-study-seeking-participants.aspx",
+    "https://www.hartford.edu/success-stories/2020/ss-artsscience-James%20Pickney.aspx",
+    "https://www.hartford.edu/barney/academics/strategic-management/business-administration/dual-msat-mba.aspx",
+    "https://www.hartford.edu/success-stories/2019/ss-as-kaylah-miller-19.aspx",
+    "https://www.hartford.edu/directory/hartt/kelly-sondra.aspx",
+    "https://www.hartford.edu/success-stories/2020/ss-ceta-keshawn-smith-20-m-22.aspx"
+   ]
+  }
+ },
+ "tld_analysis": {
+  "domain_distribution": {
+   "hartford": 40
+  },
+  "tld_distribution": {
+   "edu": 40
+  },
+  "tld_insights": {
+   "edu": "sponsored"
+  }
+ }
+}

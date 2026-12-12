@@ -1,0 +1,414 @@
+{
+ "count_fragments": {
+  "fragment_distribution": {
+   "a": 1,
+   "x": 1
+  },
+  "fragment_percentage": 22.222222222222,
+  "total_urls": 9,
+  "unique_fragments": 2,
+  "urls_with_fragments": 2
+ },
+ "depth_distribution": {
+  "average": 1.0,
+  "distribution": {
+   "1": 9
+  },
+  "max": 1,
+  "min": 1,
+  "total_urls": 9
+ },
+ "pairs": [
+  {
+   "a": "https://example.com/p",
+   "b": "https://example.com/p#a",
+   "internal": true,
+   "resolved": "https://example.com/p#a",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/p#a",
+   "b": "https://example.com/p/",
+   "internal": true,
+   "resolved": "https://example.com/p/",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/p/",
+   "b": "HTTPS://EXAMPLE.COM/p?utm_campaign=z",
+   "internal": true,
+   "resolved": "https://EXAMPLE.COM/p?utm_campaign=z",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/p/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "HTTPS://EXAMPLE.COM/p?utm_campaign=z",
+   "b": "https://example.com/q",
+   "internal": true,
+   "resolved": "https://example.com/q",
+   "resolved_abs": "https://EXAMPLE.COM/root",
+   "resolved_base": "https://EXAMPLE.COM/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://EXAMPLE.COM/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/q",
+   "b": "https://example.com/q#x",
+   "internal": true,
+   "resolved": "https://example.com/q#x",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/q#x",
+   "b": "https://example.com/q?a=1&b=2",
+   "internal": true,
+   "resolved": "https://example.com/q?a=1&b=2",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/q?a=1&b=2",
+   "b": "https://example.com/q?b=2&a=1",
+   "internal": true,
+   "resolved": "https://example.com/q?b=2&a=1",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/q?b=2&a=1",
+   "b": "https://example.com/r",
+   "internal": true,
+   "resolved": "https://example.com/r",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  },
+  {
+   "a": "https://example.com/r",
+   "b": "https://example.com/p",
+   "internal": true,
+   "resolved": "https://example.com/p",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  }
+ ],
+ "per_url": {
+  "HTTPS://EXAMPLE.COM/p?utm_campaign=z": {
+   "base_url": "https://EXAMPLE.COM",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": true,
+    "hostname": "example.com",
+    "netloc": "EXAMPLE.COM",
+    "password": null,
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "port": null,
+    "query": "utm_campaign=z",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "p"
+   ],
+   "query_param_count": 1
+  },
+  "https://example.com/p": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "p"
+   ],
+   "query_param_count": 0
+  },
+  "https://example.com/p#a": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "a",
+    "has_auth": false,
+    "has_fragment": true,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/p",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": "a",
+   "fragment_class": "anchor",
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "p"
+   ],
+   "query_param_count": 0
+  },
+  "https://example.com/p/": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/p/",
+    "path_depth": 1,
+    "path_segments": [
+     "p"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 3,
+   "path_segments": [
+    "p"
+   ],
+   "query_param_count": 0
+  },
+  "https://example.com/q": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "q"
+   ],
+   "query_param_count": 0
+  },
+  "https://example.com/q#x": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "x",
+    "has_auth": false,
+    "has_fragment": true,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": "x",
+   "fragment_class": "anchor",
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "q"
+   ],
+   "query_param_count": 0
+  },
+  "https://example.com/q?a=1&b=2": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": true,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "port": null,
+    "query": "a=1&b=2",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "q"
+   ],
+   "query_param_count": 2
+  },
+  "https://example.com/q?b=2&a=1": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": true,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/q",
+    "path_depth": 1,
+    "path_segments": [
+     "q"
+    ],
+    "port": null,
+    "query": "b=2&a=1",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "q"
+   ],
+   "query_param_count": 2
+  },
+  "https://example.com/r": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/r",
+    "path_depth": 1,
+    "path_segments": [
+     "r"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 2,
+   "path_segments": [
+    "r"
+   ],
+   "query_param_count": 0
+  }
+ }
+}

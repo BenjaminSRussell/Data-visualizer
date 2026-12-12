@@ -1,0 +1,178 @@
+{
+ "cross_domain_patterns": {
+  "domain_pairs": {},
+  "link_types": {
+   "different_tld": 0,
+   "same_org_different_tld": 0,
+   "same_tld": 0
+  },
+  "top_domain_pairs": {},
+  "top_external_targets": {},
+  "total_cross_domain_links": 0,
+  "unique_external_domains": 0
+ },
+ "domain_authority_estimate": {
+  "EXAMPLE.COM": {
+   "estimated_authority": 2.1,
+   "internal_links": 0,
+   "subdomains": 1,
+   "url_count": 1
+  },
+  "example.com": {
+   "estimated_authority": 5.3,
+   "internal_links": 2,
+   "subdomains": 1,
+   "url_count": 8
+  }
+ },
+ "domain_clustering": {
+  "by_complexity": {
+   "simple": [
+    {
+     "domain": "example.com",
+     "subdomain_count": 1
+    },
+    {
+     "domain": "EXAMPLE.COM",
+     "subdomain_count": 1
+    }
+   ]
+  },
+  "by_external_ratio": {
+   "mostly_internal": [
+    {
+     "domain": "example.com",
+     "external_ratio": 0.0
+    },
+    {
+     "domain": "EXAMPLE.COM",
+     "external_ratio": 0
+    }
+   ]
+  },
+  "by_size": {
+   "tiny": [
+    {
+     "domain": "example.com",
+     "url_count": 8
+    },
+    {
+     "domain": "EXAMPLE.COM",
+     "url_count": 1
+    }
+   ]
+  }
+ },
+ "domain_health": {
+  "EXAMPLE.COM": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 1
+  },
+  "example.com": {
+   "health_score": 85,
+   "issues": [
+    "Low internal linking"
+   ],
+   "url_count": 8
+  }
+ },
+ "domain_overview": {
+  "domains": {
+   "EXAMPLE.COM": {
+    "avg_depth": 1.0,
+    "external_links_count": 0,
+    "internal_links": 0,
+    "subdomain_count": 1,
+    "subdomains": [
+     "root"
+    ],
+    "top_paths": {
+     "p": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 1
+   },
+   "example.com": {
+    "avg_depth": 1.75,
+    "external_links_count": 0,
+    "internal_links": 2,
+    "subdomain_count": 1,
+    "subdomains": [
+     "root"
+    ],
+    "top_paths": {
+     "p": 3,
+     "q": 4,
+     "r": 1
+    },
+    "unique_external_domains": 0,
+    "url_count": 8
+   }
+  },
+  "top_domains": [
+   {
+    "domain": "example.com",
+    "subdomain_count": 1,
+    "url_count": 8
+   },
+   {
+    "domain": "EXAMPLE.COM",
+    "subdomain_count": 1,
+    "url_count": 1
+   }
+  ],
+  "total_domains": 2,
+  "total_subdomains": 2,
+  "total_urls": 9
+ },
+ "external_dependencies": {
+  "by_category": {},
+  "critical_dependencies": [],
+  "third_party_services": {}
+ },
+ "subdomain_analysis": {
+  "multi_subdomain_urls": 9,
+  "subdomain_distribution": {
+   "root.EXAMPLE.COM": 1,
+   "root.example.com": 8
+  },
+  "subdomain_purposes": {},
+  "total_unique_subdomains": 2
+ },
+ "subdomain_hierarchy": {
+  "EXAMPLE.COM": {
+   "root": [
+    "HTTPS://EXAMPLE.COM/p?utm_campaign=z"
+   ]
+  },
+  "example.com": {
+   "root": [
+    "https://example.com/p",
+    "https://example.com/p#a",
+    "https://example.com/p/",
+    "https://example.com/q",
+    "https://example.com/q#x",
+    "https://example.com/q?a=1&b=2",
+    "https://example.com/q?b=2&a=1",
+    "https://example.com/r"
+   ]
+  }
+ },
+ "tld_analysis": {
+  "domain_distribution": {
+   "EXAMPLE": 1,
+   "example": 8
+  },
+  "tld_distribution": {
+   "COM": 1,
+   "com": 8
+  },
+  "tld_insights": {
+   "COM": "new_gtld",
+   "com": "generic"
+  }
+ }
+}

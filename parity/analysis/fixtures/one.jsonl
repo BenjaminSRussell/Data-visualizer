@@ -1,0 +1,1 @@
+{"url": "https://example.com/only", "url_normalized": "https://example.com/only", "depth": 0, "parent_url": null, "fragments": [], "discovered_at": 1700000000, "queued_at": 1700000001, "crawled_at": 1700000100, "response_time_ms": 100, "status_code": 200, "content_type": "text/html", "content_length": 1000, "title": "T", "links": []}

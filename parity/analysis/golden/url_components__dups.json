@@ -1,0 +1,335 @@
+{
+ "bulk_stats": {
+  "cache_hits": 5,
+  "cache_size": 9,
+  "hit_rate_percent": 35.714285714286,
+  "parse_count": 9,
+  "total_requests": 14
+ },
+ "per_url": {
+  "HTTPS://EXAMPLE.COM/p?utm_campaign=z": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": true,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "EXAMPLE.COM",
+    "path": "/p",
+    "path_normalized": "/p",
+    "port": null,
+    "query": "utm_campaign=z",
+    "query_normalized": "utm_campaign=z",
+    "query_params": {
+     "utm_campaign": [
+      "z"
+     ]
+    },
+    "scheme": "https",
+    "segments": [
+     "p"
+    ],
+    "subdomain": "",
+    "url": "HTTPS://EXAMPLE.COM/p?utm_campaign=z",
+    "url_length": 36
+   },
+   "norm_default": "https://EXAMPLE.COM/p",
+   "norm_keep_all": "https://EXAMPLE.COM/p?utm_campaign=z",
+   "norm_keep_fragment": "https://EXAMPLE.COM/p",
+   "norm_keep_tracking": "https://EXAMPLE.COM/p?utm_campaign=z"
+  },
+  "https://example.com/p": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/p",
+    "path_normalized": "/p",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "p"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/p",
+    "url_length": 21
+   },
+   "norm_default": "https://example.com/p",
+   "norm_keep_all": "https://example.com/p",
+   "norm_keep_fragment": "https://example.com/p",
+   "norm_keep_tracking": "https://example.com/p"
+  },
+  "https://example.com/p#a": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "a",
+    "fragment_decoded": "a",
+    "has_auth": false,
+    "has_fragment": true,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/p",
+    "path_normalized": "/p",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "p"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/p#a",
+    "url_length": 23
+   },
+   "norm_default": "https://example.com/p",
+   "norm_keep_all": "https://example.com/p#a",
+   "norm_keep_fragment": "https://example.com/p#a",
+   "norm_keep_tracking": "https://example.com/p"
+  },
+  "https://example.com/p/": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/p/",
+    "path_normalized": "/p",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "p"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/p/",
+    "url_length": 22
+   },
+   "norm_default": "https://example.com/p",
+   "norm_keep_all": "https://example.com/p",
+   "norm_keep_fragment": "https://example.com/p",
+   "norm_keep_tracking": "https://example.com/p"
+  },
+  "https://example.com/q": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/q",
+    "path_normalized": "/q",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "q"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/q",
+    "url_length": 21
+   },
+   "norm_default": "https://example.com/q",
+   "norm_keep_all": "https://example.com/q",
+   "norm_keep_fragment": "https://example.com/q",
+   "norm_keep_tracking": "https://example.com/q"
+  },
+  "https://example.com/q#x": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "x",
+    "fragment_decoded": "x",
+    "has_auth": false,
+    "has_fragment": true,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/q",
+    "path_normalized": "/q",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "q"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/q#x",
+    "url_length": 23
+   },
+   "norm_default": "https://example.com/q",
+   "norm_keep_all": "https://example.com/q#x",
+   "norm_keep_fragment": "https://example.com/q#x",
+   "norm_keep_tracking": "https://example.com/q"
+  },
+  "https://example.com/q?a=1&b=2": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": true,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/q",
+    "path_normalized": "/q",
+    "port": null,
+    "query": "a=1&b=2",
+    "query_normalized": "a=1&b=2",
+    "query_params": {
+     "a": [
+      "1"
+     ],
+     "b": [
+      "2"
+     ]
+    },
+    "scheme": "https",
+    "segments": [
+     "q"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/q?a=1&b=2",
+    "url_length": 29
+   },
+   "norm_default": "https://example.com/q?a=1&b=2",
+   "norm_keep_all": "https://example.com/q?a=1&b=2",
+   "norm_keep_fragment": "https://example.com/q?a=1&b=2",
+   "norm_keep_tracking": "https://example.com/q?a=1&b=2"
+  },
+  "https://example.com/q?b=2&a=1": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": true,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/q",
+    "path_normalized": "/q",
+    "port": null,
+    "query": "b=2&a=1",
+    "query_normalized": "a=1&b=2",
+    "query_params": {
+     "a": [
+      "1"
+     ],
+     "b": [
+      "2"
+     ]
+    },
+    "scheme": "https",
+    "segments": [
+     "q"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/q?b=2&a=1",
+    "url_length": 29
+   },
+   "norm_default": "https://example.com/q?a=1&b=2",
+   "norm_keep_all": "https://example.com/q?a=1&b=2",
+   "norm_keep_fragment": "https://example.com/q?a=1&b=2",
+   "norm_keep_tracking": "https://example.com/q?a=1&b=2"
+  },
+  "https://example.com/r": {
+   "components": {
+    "depth": 1,
+    "domain": "example.com",
+    "extension": null,
+    "fragment": "",
+    "fragment_decoded": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "is_file": false,
+    "is_root": false,
+    "netloc": "example.com",
+    "path": "/r",
+    "path_normalized": "/r",
+    "port": null,
+    "query": "",
+    "query_normalized": "",
+    "query_params": {},
+    "scheme": "https",
+    "segments": [
+     "r"
+    ],
+    "subdomain": "",
+    "url": "https://example.com/r",
+    "url_length": 21
+   },
+   "norm_default": "https://example.com/r",
+   "norm_keep_all": "https://example.com/r",
+   "norm_keep_fragment": "https://example.com/r",
+   "norm_keep_tracking": "https://example.com/r"
+  }
+ }
+}

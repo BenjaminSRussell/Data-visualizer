@@ -1,0 +1,3063 @@
+[
+ {
+  "id": "ui_index",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Dashboard - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"active\" aria-current=\"page\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n  <h2>Saved dashboards</h2>\n  <div id=\"saved-dashboards\">Loading…</div>\n  <h2 style=\"margin-top:1rem\">Saved queries</h2>\n  <div id=\"saved-queries\">Loading…</div>\n</div>\n<script>\nasync function loadSaved() {\n  try {\n    const d = await (await fetch('/api/dashboards')).json();\n    const el = document.getElementById('saved-dashboards');\n    if (d.empty || !(d.dashboards||[]).length) el.textContent = 'No saved dashboards yet.';\n    else el.innerHTML = '<ul>' + d.dashboards.map(x => `<li>${x.name}</li>`).join('') + '</ul>';\n  } catch { document.getElementById('saved-dashboards').textContent = 'Dashboards API unavailable until migrations run.'; }\n  try {\n    const q = await (await fetch('/api/saved-queries')).json();\n    const el = document.getElementById('saved-queries');\n    const rows = q.queries || [];\n    if (!rows.length) el.textContent = 'No saved queries yet.';\n    else el.innerHTML = '<ul>' + rows.map(x => `<li>${x.name}</li>`).join('') + '</ul>';\n  } catch { document.getElementById('saved-queries').textContent = 'Queries API unavailable until migrations run.'; }\n}\nwindow.addEventListener('DOMContentLoaded', loadSaved);\n</script>\n\n<div class=\"card\">\n    <h2>Database Statistics</h2>\n    <div id=\"stats-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div id=\"loading\" class=\"loading\">Loading statistics...</div>\n    <div id=\"stats\" style=\"display: none;\">\n        <div class=\"stats-grid\">\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-urls\">0</div>\n                <div class=\"label\">Total URLs</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"domains-count\">0</div>\n                <div class=\"label\">Unique Domains</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-classifications\">0</div>\n                <div class=\"label\">Classifications</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-patterns\">0</div>\n                <div class=\"label\">Patterns Discovered</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-sessions\">0</div>\n                <div class=\"label\">Crawl Sessions</div>\n            </div>\n        </div>\n    </div>\n    <div id=\"error\" class=\"error\" style=\"display: none;\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Available Datasets</h2>\n    <div id=\"datasets-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div id=\"datasets-loading\" class=\"loading\">Loading datasets...</div>\n    <div id=\"datasets-list\" style=\"display: none;\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Quick Actions</h2>\n    <div style=\"display: flex; gap: 1rem; flex-wrap: wrap;\">\n        <a class=\"btn\" href=\"/datasets-explorer\">Explore Datasets</a>\n        <a class=\"btn\" href=\"/url-explorer\">Browse URLs</a>\n        <a class=\"btn\" href=\"/patterns\">View Patterns</a>\n        <a class=\"btn\" href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Documentation (opens in new tab)\">API Documentation<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n    </div>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    // Load statistics\n    async function loadStats() {\n        try {\n            const response = await fetch('/api/stats');\n            const data = await response.json();\n\n            document.getElementById('total-urls').textContent = formatNumber(data.total_urls);\n            document.getElementById('domains-count').textContent = formatNumber(data.domains_count);\n            document.getElementById('total-classifications').textContent = formatNumber(data.total_classifications);\n            document.getElementById('total-patterns').textContent = formatNumber(data.total_patterns);\n            document.getElementById('total-sessions').textContent = formatNumber(data.total_sessions);\n\n            document.getElementById('loading').style.display = 'none';\n            document.getElementById('stats').style.display = 'block';\n            document.getElementById('stats-status').textContent = 'Statistics loaded.';\n        } catch (error) {\n            document.getElementById('loading').style.display = 'none';\n            document.getElementById('error').textContent = 'Failed to load statistics: ' + error.message;\n            document.getElementById('error').style.display = 'block';\n            document.getElementById('stats-status').textContent = 'Error: Failed to load statistics: ' + error.message;\n        }\n    }\n\n    // Load datasets\n    async function loadDatasets() {\n        try {\n            const response = await fetch('/api/datasets');\n            const datasets = await response.json();\n\n            const container = document.getElementById('datasets-list');\n            container.innerHTML = '<div style=\"display: grid; gap: 1rem;\">';\n\n            datasets.forEach(dataset => {\n                container.innerHTML += `\n                    <div style=\"padding: 1rem; background: #f8f9fa; border-radius: 5px;\">\n                        <h3 style=\"color: #667eea; margin-bottom: 0.5rem;\">${dataset.name}</h3>\n                        <p style=\"color: #666; margin-bottom: 0.5rem;\">${dataset.description}</p>\n                        <p style=\"font-size: 0.9rem; color: #999;\">Table: ${dataset.table_name}</p>\n                    </div>\n                `;\n            });\n\n            container.innerHTML += '</div>';\n\n            document.getElementById('datasets-loading').style.display = 'none';\n            container.style.display = 'block';\n            document.getElementById('datasets-status').textContent = datasets.length + ' dataset' + (datasets.length !== 1 ? 's' : '') + ' loaded.';\n        } catch (error) {\n            document.getElementById('datasets-loading').textContent = 'Failed to load datasets: ' + error.message;\n            document.getElementById('datasets-status').textContent = 'Error: Failed to load datasets: ' + error.message;\n        }\n    }\n\n    // Load data on page load\n    window.addEventListener('DOMContentLoaded', () => {\n        loadStats();\n        loadDatasets();\n    });\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "ui_datasets_explorer",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Dataset Explorer - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"active\" aria-current=\"page\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\" id=\"registry-card\">\n  <h2>Dataset registry</h2>\n  <p>Provenance and freshness (#28).</p>\n  <div id=\"registry-badges\" class=\"filter-group\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Dataset Explorer</h2>\n    <p>Select a dataset to explore and visualize the data.</p>\n\n    <div class=\"filter-group\">\n        <label for=\"dataset-select\" style=\"flex: 1; min-width: 300px;\">Dataset\n            <select id=\"dataset-select\" style=\"width: 100%;\">\n                <option value=\"\">Loading datasets...</option>\n            </select>\n        </label>\n        <button class=\"btn\" type=\"button\" onclick=\"loadDatasetData()\">Load Data</button>\n        <a id=\"download-csv\" class=\"btn\" href=\"#\" style=\"display:none; text-decoration:none;\" download>Download CSV</a>\n    </div>\n</div>\n\n<div id=\"dataset-info\" class=\"card\" style=\"display: none;\">\n    <h2 id=\"dataset-title\"></h2>\n    <p id=\"dataset-description\"></p>\n    <p><strong>Total Records:</strong> <span id=\"total-records\">0</span></p>\n</div>\n\n<div id=\"data-container\" class=\"card\" style=\"display: none;\">\n    <div id=\"data-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div style=\"overflow-x: auto;\">\n        <table id=\"data-table\">\n            <thead id=\"table-head\"></thead>\n            <tbody id=\"table-body\"></tbody>\n        </table>\n    </div>\n\n    <nav aria-label=\"Pagination\">\n        <div class=\"pagination\">\n            <button id=\"prev-btn\" onclick=\"prevPage()\" disabled>Previous</button>\n            <span id=\"page-info\" style=\"padding: 0.5rem 1rem;\">Page 1</span>\n            <button id=\"next-btn\" onclick=\"nextPage()\">Next</button>\n        </div>\n    </nav>\n</div>\n\n<div id=\"loading\" class=\"loading\" style=\"display: none;\">Loading data...</div>\n<div id=\"error\" class=\"error\" style=\"display: none;\" role=\"alert\" aria-live=\"polite\"></div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\nasync function loadRegistry() {\n  try {\n    const r = await fetch('/api/registry');\n    const data = await r.json();\n    const el = document.getElementById('registry-badges');\n    if (!el) return;\n    const rows = data.datasets || [];\n    if (!rows.length) { el.textContent = 'No registry rows yet — POST /api/registry/register on ingest.'; return; }\n    el.innerHTML = rows.map(d => `<span class=\"btn\" style=\"background:${d.freshness==='stale'?'#c0392b':'#27ae60'}\">${d.name}: ${d.freshness}</span>`).join(' ');\n  } catch (e) { console.warn(e); }\n}\nwindow.addEventListener('DOMContentLoaded', loadRegistry);\n</script>\n\n<script>\n    let currentDataset = '';\n    let currentPage = 0;\n    let pageSize = 50;\n    let totalRecords = 0;\n    let datasets = [];\n\n    // Load available datasets\n    async function loadDatasets() {\n        try {\n            const response = await fetch('/api/datasets');\n            datasets = await response.json();\n\n            const select = document.getElementById('dataset-select');\n            select.innerHTML = '<option value=\"\">-- Select a dataset --</option>';\n\n            datasets.forEach(dataset => {\n                const option = document.createElement('option');\n                option.value = dataset.name.toLowerCase().replace(/\\s+/g, '_');\n                option.textContent = dataset.name;\n                select.appendChild(option);\n            });\n        } catch (error) {\n            console.error('Failed to load datasets:', error);\n        }\n    }\n\n    // Load dataset data\n    async function loadDatasetData() {\n        const selectElement = document.getElementById('dataset-select');\n        const datasetKey = selectElement.value;\n\n        if (!datasetKey) {\n            document.getElementById('error').textContent = 'Please select a dataset first';\n            document.getElementById('error').style.display = 'block';\n            selectElement.focus();\n            return;\n        }\n\n        currentDataset = datasetKey;\n        currentPage = 0;\n        await fetchData();\n    }\n\n    // Fetch data from API\n    async function fetchData() {\n        document.getElementById('loading').style.display = 'block';\n        document.getElementById('error').style.display = 'none';\n        document.getElementById('data-container').style.display = 'none';\n\n        try {\n            const offset = currentPage * pageSize;\n            const response = await fetch(`/api/datasets/${currentDataset}?limit=${pageSize}&offset=${offset}`);\n            const result = await response.json();\n\n            totalRecords = result.total_count;\n            displayData(result.data);\n            updatePagination();\n\n            // Show dataset info\n            const dataset = datasets.find(d => d.name.toLowerCase().replace(/\\s+/g, '_') === currentDataset);\n            if (dataset) {\n                document.getElementById('dataset-title').textContent = dataset.name;\n                document.getElementById('dataset-description').textContent = dataset.description;\n                document.getElementById('total-records').textContent = formatNumber(totalRecords);\n                document.getElementById('dataset-info').style.display = 'block';\n                const dl = document.getElementById('download-csv');\n                dl.href = `/api/datasets/${currentDataset}.csv`;\n                dl.style.display = 'inline-block';\n            }\n\n            // Announce to assistive tech\n            const itemCount = result.data ? result.data.length : 0;\n            document.getElementById('data-status').textContent = itemCount + ' record' + (itemCount !== 1 ? 's' : '') + ' loaded. Page ' + (currentPage + 1) + '.';\n\n        } catch (error) {\n            document.getElementById('error').textContent = 'Failed to load data: ' + error.message;\n            document.getElementById('error').style.display = 'block';\n            document.getElementById('data-status').textContent = 'Error: Failed to load data: ' + error.message;\n        } finally {\n            document.getElementById('loading').style.display = 'none';\n        }\n    }\n\n    // Display data in table\n    function displayData(data) {\n        if (!data || data.length === 0) {\n            document.getElementById('data-container').innerHTML = '<p>No data available.</p>';\n            document.getElementById('data-container').style.display = 'block';\n            return;\n        }\n\n        // Get columns from first row\n        const columns = Object.keys(data[0]);\n\n        // Build table header\n        const thead = document.getElementById('table-head');\n        thead.innerHTML = '<tr>' + columns.map(col => `<th>${col}</th>`).join('') + '</tr>';\n\n        // Build table body\n        const tbody = document.getElementById('table-body');\n        tbody.innerHTML = data.map(row => {\n            return '<tr>' + columns.map(col => {\n                let value = row[col];\n\n                // Format values\n                if (value === null || value === undefined) {\n                    value = 'N/A';\n                } else if (typeof value === 'number') {\n                    value = formatNumber(value);\n                } else if (typeof value === 'boolean') {\n                    value = value ? 'Yes' : 'No';\n                } else if (col.includes('_at') || col.includes('date')) {\n                    value = formatDate(value);\n                } else {\n                    value = truncate(String(value), 100);\n                }\n\n                return `<td>${value}</td>`;\n            }).join('') + '</tr>';\n        }).join('');\n\n        document.getElementById('data-container').style.display = 'block';\n    }\n\n    // Update pagination controls\n    function updatePagination() {\n        const totalPages = Math.ceil(totalRecords / pageSize);\n        const prevBtn = document.getElementById('prev-btn');\n        const nextBtn = document.getElementById('next-btn');\n        const pageInfo = document.getElementById('page-info');\n\n        prevBtn.disabled = currentPage === 0;\n        nextBtn.disabled = currentPage >= totalPages - 1;\n\n        pageInfo.textContent = `Page ${currentPage + 1} of ${totalPages}`;\n    }\n\n    // Navigation functions\n    async function prevPage() {\n        if (currentPage > 0) {\n            currentPage--;\n            await fetchData();\n        }\n    }\n\n    async function nextPage() {\n        const totalPages = Math.ceil(totalRecords / pageSize);\n        if (currentPage < totalPages - 1) {\n            currentPage++;\n            await fetchData();\n        }\n    }\n\n    // Load datasets on page load\n    window.addEventListener('DOMContentLoaded', loadDatasets);\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "ui_url_explorer",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>URL Explorer - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n<style>\n.url-cell { max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }\n.url-cell a { cursor: pointer; }\n</style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"active\" aria-current=\"page\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n    <h2>URL Explorer</h2>\n    <p>Browse and filter URLs from the database.</p>\n\n    <div class=\"filter-group\">\n        <label for=\"domain-filter\">Domain\n            <input type=\"text\" id=\"domain-filter\" placeholder=\"e.g. example.com\" onkeydown=\"handleDomainFilterKeydown(event)\">\n        </label>\n        <label for=\"status-filter\">Status\n            <select id=\"status-filter\">\n                <option value=\"\">All Status Codes</option>\n                <option value=\"200\">200 OK</option>\n                <option value=\"301\">301 Moved</option>\n                <option value=\"302\">302 Found</option>\n                <option value=\"404\">404 Not Found</option>\n                <option value=\"500\">500 Server Error</option>\n            </select>\n        </label>\n        <button class=\"btn\" type=\"button\" onclick=\"applyFilters()\">Apply Filters</button>\n        <button class=\"btn\" type=\"button\" onclick=\"clearFilters()\" style=\"background: #6c757d;\">Clear</button>\n    </div>\n</div>\n\n<div class=\"card\">\n    <div id=\"urls-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div style=\"overflow-x: auto;\">\n        <table>\n            <thead>\n                <tr>\n                    <th>ID</th>\n                    <th>URL</th>\n                    <th>Domain</th>\n                    <th>Status</th>\n                    <th>Content Type</th>\n                    <th>Last Crawled</th>\n                </tr>\n            </thead>\n            <tbody id=\"urls-body\">\n                <tr><td colspan=\"6\" class=\"loading\">Loading URLs...</td></tr>\n            </tbody>\n        </table>\n    </div>\n\n    <nav aria-label=\"Pagination\">\n        <div class=\"pagination\">\n            <button id=\"prev-btn\" onclick=\"prevPage()\" disabled>Previous</button>\n            <span id=\"page-info\">Page 1</span>\n            <button id=\"next-btn\" onclick=\"nextPage()\">Next</button>\n        </div>\n    </nav>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    let currentPage = 0;\n    let pageSize = 50;\n    let totalUrls = 0;\n    let currentFilters = {};\n\n    // Load URLs\n    async function loadUrls() {\n        try {\n            const offset = currentPage * pageSize;\n            let url = `/api/urls?limit=${pageSize}&offset=${offset}`;\n\n            // Add filters\n            if (currentFilters.domain) {\n                url += `&domain=${encodeURIComponent(currentFilters.domain)}`;\n            }\n            if (currentFilters.status_code) {\n                url += `&status_code=${currentFilters.status_code}`;\n            }\n\n            const response = await fetch(url);\n            const result = await response.json();\n\n            totalUrls = result.total;\n            displayUrls(result.data);\n            updatePagination();\n\n            // Announce to assistive tech\n            const itemCount = result.data ? result.data.length : 0;\n            document.getElementById('urls-status').textContent = itemCount + ' URL' + (itemCount !== 1 ? 's' : '') + ' loaded. Page ' + (currentPage + 1) + '.';\n        } catch (error) {\n            document.getElementById('urls-body').innerHTML =\n                `<tr><td colspan=\"6\" class=\"error\">Failed to load URLs: ${error.message}</td></tr>`;\n            document.getElementById('urls-status').textContent = 'Error: Failed to load URLs: ' + error.message;\n        }\n    }\n\n    // Display URLs\n    function displayUrls(urls) {\n        const tbody = document.getElementById('urls-body');\n\n        if (!urls || urls.length === 0) {\n            tbody.innerHTML = '<tr><td colspan=\"6\" style=\"text-align: center;\">No URLs found</td></tr>';\n            return;\n        }\n\n        tbody.innerHTML = urls.map(url => `\n            <tr>\n                <td>${url.id}</td>\n                <td class=\"url-cell\" title=\"${url.url}\"><a href=\"${url.url}\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"url-link\">${truncate(url.url, 80)}</a></td>\n                <td>${url.domain || 'N/A'}</td>\n                <td>${url.status_code || 'N/A'}</td>\n                <td>${truncate(url.content_type || 'N/A', 30)}</td>\n                <td>${formatDate(url.last_crawled)}</td>\n            </tr>\n        `).join('');\n    }\n\n    // Apply filters\n    function handleDomainFilterKeydown(event) {\n        if (event.key === 'Enter' || event.keyCode === 13) {\n            event.preventDefault();\n            applyFilters();\n        }\n    }\n\n    function copyToClipboard(text) {\n        if (navigator.clipboard) navigator.clipboard.writeText(text);\n    }\n\n    function applyFilters() {\n        const domain = document.getElementById('domain-filter').value.trim();\n        const statusCode = document.getElementById('status-filter').value;\n\n        currentFilters = {};\n        if (domain) currentFilters.domain = domain;\n        if (statusCode) currentFilters.status_code = statusCode;\n\n        currentPage = 0;\n        loadUrls();\n    }\n\n    // Clear filters\n    function clearFilters() {\n        document.getElementById('domain-filter').value = '';\n        document.getElementById('status-filter').value = '';\n        currentFilters = {};\n        currentPage = 0;\n        loadUrls();\n    }\n\n    // Update pagination\n    function updatePagination() {\n        const totalPages = Math.ceil(totalUrls / pageSize);\n        document.getElementById('prev-btn').disabled = currentPage === 0;\n        document.getElementById('next-btn').disabled = currentPage >= totalPages - 1;\n        document.getElementById('page-info').textContent = `Page ${currentPage + 1} of ${totalPages}`;\n    }\n\n    // Navigation\n    function prevPage() {\n        if (currentPage > 0) {\n            currentPage--;\n            loadUrls();\n        }\n    }\n\n    function nextPage() {\n        const totalPages = Math.ceil(totalUrls / pageSize);\n        if (currentPage < totalPages - 1) {\n            currentPage++;\n            loadUrls();\n        }\n    }\n\n    // Load on page load\n    window.addEventListener('DOMContentLoaded', loadUrls);\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "ui_patterns",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Patterns - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"active\" aria-current=\"page\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n    <h2>Discovered Patterns</h2>\n    <p>Explore patterns discovered in the data.</p>\n\n    <div class=\"filter-group\">\n        <label for=\"pattern-type-filter\">Pattern type\n            <select id=\"pattern-type-filter\">\n                <option value=\"\">All Pattern Types</option>\n            </select>\n        </label>\n        <button class=\"btn\" type=\"button\" onclick=\"applyFilter()\">Apply Filter</button>\n        <button class=\"btn\" type=\"button\" onclick=\"clearFilter()\" style=\"background: #6c757d;\">Clear</button>\n    </div>\n</div>\n\n<div class=\"card\">\n    <div id=\"patterns-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div style=\"overflow-x: auto;\">\n        <table>\n            <thead>\n                <tr>\n                    <th>ID</th>\n                    <th>Pattern Type</th>\n                    <th>Pattern Value</th>\n                    <th>Frequency</th>\n                    <th>Confidence</th>\n                    <th>Discovered At</th>\n                </tr>\n            </thead>\n            <tbody id=\"patterns-body\">\n                <tr><td colspan=\"6\" class=\"loading\">Loading patterns...</td></tr>\n            </tbody>\n        </table>\n    </div>\n\n    <nav aria-label=\"Pagination\">\n        <div class=\"pagination\">\n            <button id=\"prev-btn\" onclick=\"prevPage()\" disabled>Previous</button>\n            <span id=\"page-info\">Page 1</span>\n            <button id=\"next-btn\" onclick=\"nextPage()\">Next</button>\n        </div>\n    </nav>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    let currentPage = 0;\n    let pageSize = 50;\n    let totalPatterns = 0;\n    let currentPatternType = '';\n    let patternTypes = new Set();\n\n    // Load patterns\n    async function loadPatterns() {\n        try {\n            const offset = currentPage * pageSize;\n            let url = `/api/patterns?limit=${pageSize}&offset=${offset}`;\n\n            if (currentPatternType) {\n                url += `&pattern_type=${encodeURIComponent(currentPatternType)}`;\n            }\n\n            const response = await fetch(url);\n            const result = await response.json();\n\n            totalPatterns = result.total;\n            displayPatterns(result.data);\n            updatePagination();\n\n            // Announce to assistive tech\n            const itemCount = result.data ? result.data.length : 0;\n            document.getElementById('patterns-status').textContent = itemCount + ' pattern' + (itemCount !== 1 ? 's' : '') + ' loaded. Page ' + (currentPage + 1) + '.';\n        } catch (error) {\n            document.getElementById('patterns-body').innerHTML =\n                `<tr><td colspan=\"6\" class=\"error\">Failed to load patterns: ${error.message}</td></tr>`;\n            document.getElementById('patterns-status').textContent = 'Error: Failed to load patterns: ' + error.message;\n        }\n    }\n\n    // Display patterns\n    function displayPatterns(patterns) {\n        const tbody = document.getElementById('patterns-body');\n\n        if (!patterns || patterns.length === 0) {\n            tbody.innerHTML = '<tr><td colspan=\"6\" class=\"empty-state\" style=\"text-align: center; padding: 2rem; color: #666;\">No patterns found matching current criteria</td></tr>';\n            return;\n        }\n\n        tbody.innerHTML = patterns.map(pattern => `\n            <tr>\n                <td>${pattern.id}</td>\n                <td><strong>${pattern.pattern_type || 'N/A'}</strong></td>\n                <td>${truncate(pattern.pattern_value || 'N/A', 80)}</td>\n                <td>${formatNumber(pattern.frequency || 0)}</td>\n                <td>${pattern.confidence ? (pattern.confidence * 100).toFixed(1) + '%' : 'N/A'}</td>\n                <td>${formatDate(pattern.discovered_at)}</td>\n            </tr>\n        `).join('');\n    }\n\n    async function loadPatternTypes() {\n        const select = document.getElementById('pattern-type-filter');\n        const currentValue = select.value;\n        try {\n            const response = await fetch('/api/pattern-types');\n            const result = await response.json();\n            const types = result.types || [];\n            select.innerHTML = '<option value=\"\">All Pattern Types</option>';\n            types.forEach(type => {\n                const option = document.createElement('option');\n                option.value = type;\n                option.textContent = type;\n                if (type === currentValue) option.selected = true;\n                select.appendChild(option);\n            });\n        } catch (error) {\n            console.warn('Failed to load pattern types', error);\n        }\n    }\n\n    // Apply filter\n    function applyFilter() {\n        currentPatternType = document.getElementById('pattern-type-filter').value;\n        currentPage = 0;\n        loadPatterns();\n    }\n\n    // Clear filter\n    function clearFilter() {\n        document.getElementById('pattern-type-filter').value = '';\n        currentPatternType = '';\n        currentPage = 0;\n        loadPatterns();\n    }\n\n    // Update pagination\n    function updatePagination() {\n        const totalPages = Math.ceil(totalPatterns / pageSize);\n        document.getElementById('prev-btn').disabled = currentPage === 0;\n        document.getElementById('next-btn').disabled = currentPage >= totalPages - 1;\n        document.getElementById('page-info').textContent = `Page ${currentPage + 1} of ${totalPages}`;\n    }\n\n    // Navigation\n    function prevPage() {\n        if (currentPage > 0) {\n            currentPage--;\n            loadPatterns();\n        }\n    }\n\n    function nextPage() {\n        const totalPages = Math.ceil(totalPatterns / pageSize);\n        if (currentPage < totalPages - 1) {\n            currentPage++;\n            loadPatterns();\n        }\n    }\n\n    // Load on page load\n    window.addEventListener('DOMContentLoaded', () => { loadPatternTypes(); loadPatterns(); });\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "ui_domains",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Domains - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"active\" aria-current=\"page\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n    <h2>Domains</h2>\n    <p>Hosts ranked by URL count from <code>GET /api/domains</code>.</p>\n</div>\n\n<div class=\"card\">\n    <div id=\"domains-status\" role=\"status\" aria-live=\"polite\" style=\"position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;\"></div>\n    <div id=\"domains-error\" class=\"error\" style=\"display:none;\" role=\"alert\"></div>\n    <div id=\"domains-empty\" class=\"empty\" style=\"display:none;\">No domains found.</div>\n    <div style=\"overflow-x: auto;\">\n        <table>\n            <thead>\n                <tr>\n                    <th>Domain</th>\n                    <th>URL count</th>\n                </tr>\n            </thead>\n            <tbody id=\"domains-body\">\n                <tr><td colspan=\"2\" class=\"loading\">Loading domains...</td></tr>\n            </tbody>\n        </table>\n    </div>\n    <nav aria-label=\"Pagination\">\n        <div class=\"pagination\">\n            <button id=\"prev-btn\" onclick=\"prevPage()\" disabled>Previous</button>\n            <span id=\"page-info\" style=\"padding: 0.5rem 1rem;\">Page 1</span>\n            <button id=\"next-btn\" onclick=\"nextPage()\">Next</button>\n        </div>\n    </nav>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    let page = 0;\n    const pageSize = 50;\n    let hasMore = false;\n\n    async function loadDomains() {\n        const body = document.getElementById('domains-body');\n        const err = document.getElementById('domains-error');\n        const empty = document.getElementById('domains-empty');\n        err.style.display = 'none';\n        empty.style.display = 'none';\n        body.innerHTML = '<tr><td colspan=\"2\" class=\"loading\">Loading domains...</td></tr>';\n        try {\n            const resp = await fetch(`/api/domains?limit=${pageSize}&offset=${page * pageSize}`);\n            if (resp.status === 503) {\n                throw new Error('Service unavailable (503). Database may be down.');\n            }\n            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);\n            const payload = await resp.json();\n            const rows = payload.data || payload.domains || payload || [];\n            const list = Array.isArray(rows) ? rows : [];\n            hasMore = list.length >= pageSize;\n            if (!list.length) {\n                body.innerHTML = '';\n                empty.style.display = 'block';\n            } else {\n                body.innerHTML = list.map(r => {\n                    const domain = r.domain || r.name || r[0] || '';\n                    const count = r.url_count ?? r.count ?? r[1] ?? 0;\n                    return `<tr><td>${domain}</td><td>${count}</td></tr>`;\n                }).join('');\n            }\n            document.getElementById('page-info').textContent = `Page ${page + 1}`;\n            document.getElementById('prev-btn').disabled = page === 0;\n            document.getElementById('next-btn').disabled = !hasMore;\n            document.getElementById('domains-status').textContent = `Loaded ${list.length} domains`;\n        } catch (e) {\n            body.innerHTML = '';\n            err.style.display = 'block';\n            err.textContent = e.message || String(e);\n        }\n    }\n    function prevPage() { if (page > 0) { page--; loadDomains(); } }\n    function nextPage() { if (hasMore) { page++; loadDomains(); } }\n    loadDomains();\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "ui_sessions",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Sessions - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"active\" aria-current=\"page\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n    <h2>Crawl Sessions</h2>\n    <p>Session status from <code>GET /api/sessions</code>.</p>\n    <div class=\"filter-group\">\n        <label for=\"status-filter\">Status\n            <select id=\"status-filter\">\n                <option value=\"\">All statuses</option>\n                <option value=\"running\">running</option>\n                <option value=\"completed\">completed</option>\n                <option value=\"failed\">failed</option>\n            </select>\n        </label>\n        <button class=\"btn\" type=\"button\" onclick=\"page=0; loadSessions()\">Apply</button>\n    </div>\n</div>\n\n<div class=\"card\">\n    <div id=\"sessions-error\" class=\"error\" style=\"display:none;\" role=\"alert\"></div>\n    <div id=\"sessions-empty\" class=\"empty\" style=\"display:none;\">No sessions found.</div>\n    <div style=\"overflow-x: auto;\">\n        <table>\n            <thead>\n                <tr>\n                    <th>ID</th>\n                    <th>Status</th>\n                    <th>Processed</th>\n                    <th>Failed</th>\n                    <th>Started</th>\n                </tr>\n            </thead>\n            <tbody id=\"sessions-body\">\n                <tr><td colspan=\"5\" class=\"loading\">Loading sessions...</td></tr>\n            </tbody>\n        </table>\n    </div>\n    <nav aria-label=\"Pagination\">\n        <div class=\"pagination\">\n            <button id=\"prev-btn\" onclick=\"prevPage()\" disabled>Previous</button>\n            <span id=\"page-info\" style=\"padding: 0.5rem 1rem;\">Page 1</span>\n            <button id=\"next-btn\" onclick=\"nextPage()\">Next</button>\n        </div>\n    </nav>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    let page = 0;\n    const pageSize = 50;\n    let hasMore = false;\n\n    async function loadSessions() {\n        const body = document.getElementById('sessions-body');\n        const err = document.getElementById('sessions-error');\n        const empty = document.getElementById('sessions-empty');\n        const status = document.getElementById('status-filter').value;\n        err.style.display = 'none';\n        empty.style.display = 'none';\n        body.innerHTML = '<tr><td colspan=\"5\" class=\"loading\">Loading sessions...</td></tr>';\n        try {\n            let url = `/api/sessions?limit=${pageSize}&offset=${page * pageSize}`;\n            if (status) url += `&status=${encodeURIComponent(status)}`;\n            const resp = await fetch(url);\n            if (resp.status === 503) {\n                throw new Error('Service unavailable (503). Database may be down.');\n            }\n            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);\n            const payload = await resp.json();\n            const list = payload.data || payload.sessions || payload || [];\n            const rows = Array.isArray(list) ? list : [];\n            hasMore = rows.length >= pageSize;\n            if (!rows.length) {\n                body.innerHTML = '';\n                empty.style.display = 'block';\n            } else {\n                body.innerHTML = rows.map(r => `<tr>\n                    <td>${r.id ?? ''}</td>\n                    <td>${r.status ?? ''}</td>\n                    <td>${r.processed_count ?? r.processed ?? ''}</td>\n                    <td>${r.failed_count ?? r.failed ?? ''}</td>\n                    <td>${r.started_at ?? r.start_time ?? ''}</td>\n                </tr>`).join('');\n            }\n            document.getElementById('page-info').textContent = `Page ${page + 1}`;\n            document.getElementById('prev-btn').disabled = page === 0;\n            document.getElementById('next-btn').disabled = !hasMore;\n        } catch (e) {\n            body.innerHTML = '';\n            err.style.display = 'block';\n            err.textContent = e.message || String(e);\n        }\n    }\n    function prevPage() { if (page > 0) { page--; loadSessions(); } }\n    function nextPage() { if (hasMore) { page++; loadSessions(); } }\n    loadSessions();\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "ui_404_page",
+  "status": 404,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Dashboard - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"active\" aria-current=\"page\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n  <h2>Saved dashboards</h2>\n  <div id=\"saved-dashboards\">Loading…</div>\n  <h2 style=\"margin-top:1rem\">Saved queries</h2>\n  <div id=\"saved-queries\">Loading…</div>\n</div>\n<script>\nasync function loadSaved() {\n  try {\n    const d = await (await fetch('/api/dashboards')).json();\n    const el = document.getElementById('saved-dashboards');\n    if (d.empty || !(d.dashboards||[]).length) el.textContent = 'No saved dashboards yet.';\n    else el.innerHTML = '<ul>' + d.dashboards.map(x => `<li>${x.name}</li>`).join('') + '</ul>';\n  } catch { document.getElementById('saved-dashboards').textContent = 'Dashboards API unavailable until migrations run.'; }\n  try {\n    const q = await (await fetch('/api/saved-queries')).json();\n    const el = document.getElementById('saved-queries');\n    const rows = q.queries || [];\n    if (!rows.length) el.textContent = 'No saved queries yet.';\n    else el.innerHTML = '<ul>' + rows.map(x => `<li>${x.name}</li>`).join('') + '</ul>';\n  } catch { document.getElementById('saved-queries').textContent = 'Queries API unavailable until migrations run.'; }\n}\nwindow.addEventListener('DOMContentLoaded', loadSaved);\n</script>\n\n<div class=\"card\">\n    <h2>Database Statistics</h2>\n    <div id=\"stats-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div id=\"loading\" class=\"loading\">Loading statistics...</div>\n    <div id=\"stats\" style=\"display: none;\">\n        <div class=\"stats-grid\">\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-urls\">0</div>\n                <div class=\"label\">Total URLs</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"domains-count\">0</div>\n                <div class=\"label\">Unique Domains</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-classifications\">0</div>\n                <div class=\"label\">Classifications</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-patterns\">0</div>\n                <div class=\"label\">Patterns Discovered</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-sessions\">0</div>\n                <div class=\"label\">Crawl Sessions</div>\n            </div>\n        </div>\n    </div>\n    <div id=\"error\" class=\"error\" style=\"display: none;\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Available Datasets</h2>\n    <div id=\"datasets-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div id=\"datasets-loading\" class=\"loading\">Loading datasets...</div>\n    <div id=\"datasets-list\" style=\"display: none;\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Quick Actions</h2>\n    <div style=\"display: flex; gap: 1rem; flex-wrap: wrap;\">\n        <a class=\"btn\" href=\"/datasets-explorer\">Explore Datasets</a>\n        <a class=\"btn\" href=\"/url-explorer\">Browse URLs</a>\n        <a class=\"btn\" href=\"/patterns\">View Patterns</a>\n        <a class=\"btn\" href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Documentation (opens in new tab)\">API Documentation<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n    </div>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    // Load statistics\n    async function loadStats() {\n        try {\n            const response = await fetch('/api/stats');\n            const data = await response.json();\n\n            document.getElementById('total-urls').textContent = formatNumber(data.total_urls);\n            document.getElementById('domains-count').textContent = formatNumber(data.domains_count);\n            document.getElementById('total-classifications').textContent = formatNumber(data.total_classifications);\n            document.getElementById('total-patterns').textContent = formatNumber(data.total_patterns);\n            document.getElementById('total-sessions').textContent = formatNumber(data.total_sessions);\n\n            document.getElementById('loading').style.display = 'none';\n            document.getElementById('stats').style.display = 'block';\n            document.getElementById('stats-status').textContent = 'Statistics loaded.';\n        } catch (error) {\n            document.getElementById('loading').style.display = 'none';\n            document.getElementById('error').textContent = 'Failed to load statistics: ' + error.message;\n            document.getElementById('error').style.display = 'block';\n            document.getElementById('stats-status').textContent = 'Error: Failed to load statistics: ' + error.message;\n        }\n    }\n\n    // Load datasets\n    async function loadDatasets() {\n        try {\n            const response = await fetch('/api/datasets');\n            const datasets = await response.json();\n\n            const container = document.getElementById('datasets-list');\n            container.innerHTML = '<div style=\"display: grid; gap: 1rem;\">';\n\n            datasets.forEach(dataset => {\n                container.innerHTML += `\n                    <div style=\"padding: 1rem; background: #f8f9fa; border-radius: 5px;\">\n                        <h3 style=\"color: #667eea; margin-bottom: 0.5rem;\">${dataset.name}</h3>\n                        <p style=\"color: #666; margin-bottom: 0.5rem;\">${dataset.description}</p>\n                        <p style=\"font-size: 0.9rem; color: #999;\">Table: ${dataset.table_name}</p>\n                    </div>\n                `;\n            });\n\n            container.innerHTML += '</div>';\n\n            document.getElementById('datasets-loading').style.display = 'none';\n            container.style.display = 'block';\n            document.getElementById('datasets-status').textContent = datasets.length + ' dataset' + (datasets.length !== 1 ? 's' : '') + ' loaded.';\n        } catch (error) {\n            document.getElementById('datasets-loading').textContent = 'Failed to load datasets: ' + error.message;\n            document.getElementById('datasets-status').textContent = 'Error: Failed to load datasets: ' + error.message;\n        }\n    }\n\n    // Load data on page load\n    window.addEventListener('DOMContentLoaded', () => {\n        loadStats();\n        loadDatasets();\n    });\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "static_missing",
+  "status": 404,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Dashboard - Data Visualizer</title>\n    <style>\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: #f5f7fa;\n        }\n\n        .navbar {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1rem 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n\n        .navbar h1 {\n            font-size: 1.5rem;\n            margin-bottom: 0.5rem;\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 1.5rem;\n            margin-top: 1rem;\n        }\n\n        .nav-links a {\n            color: white;\n            text-decoration: none;\n            padding: 0.5rem 1rem;\n            border-radius: 5px;\n            transition: background 0.3s;\n        }\n\n        .nav-links a:hover {\n            background: rgba(255,255,255,0.2);\n        }\n\n        .nav-links a.active {\n            background: rgba(255,255,255,0.3);\n            font-weight: 600;\n        }\n\n        .container {\n            max-width: 1400px;\n            margin: 2rem auto;\n            padding: 0 2rem;\n        }\n\n        .card {\n            background: white;\n            border-radius: 10px;\n            padding: 2rem;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.05);\n            margin-bottom: 2rem;\n        }\n\n        .card h2 {\n            color: #667eea;\n            margin-bottom: 1rem;\n            font-size: 1.5rem;\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n            gap: 1.5rem;\n            margin-bottom: 2rem;\n        }\n\n        .stat-card {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 1.5rem;\n            border-radius: 10px;\n            text-align: center;\n        }\n\n        .stat-card .number {\n            font-size: 2rem;\n            font-weight: bold;\n            margin-bottom: 0.5rem;\n        }\n\n        .stat-card .label {\n            opacity: 0.9;\n            font-size: 0.9rem;\n        }\n\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-top: 1rem;\n        }\n\n        th {\n            background: #f8f9fa;\n            padding: 1rem;\n            text-align: left;\n            font-weight: 600;\n            color: #667eea;\n            border-bottom: 2px solid #e9ecef;\n        }\n\n        td {\n            padding: 0.75rem 1rem;\n            border-bottom: 1px solid #e9ecef;\n        }\n\n        tr:hover {\n            background: #f8f9fa;\n        }\n\n        .pagination {\n            display: flex;\n            gap: 0.5rem;\n            justify-content: center;\n            margin-top: 2rem;\n        }\n\n        .pagination button {\n            padding: 0.5rem 1rem;\n            border: 1px solid #667eea;\n            background: white;\n            color: #667eea;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: all 0.3s;\n        }\n\n        .pagination button:hover:not(:disabled) {\n            background: #667eea;\n            color: white;\n        }\n\n        .pagination button:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n        }\n\n        .loading {\n            text-align: center;\n            padding: 2rem;\n            color: #667eea;\n        }\n\n        .error {\n            background: #f8d7da;\n            color: #721c24;\n            padding: 1rem;\n            border-radius: 5px;\n            margin-bottom: 1rem;\n        }\n\n        .filter-group {\n            display: flex;\n            gap: 1rem;\n            margin-bottom: 1rem;\n            flex-wrap: wrap;\n        }\n\n        .filter-group input,\n        .filter-group select {\n            padding: 0.5rem;\n            border: 1px solid #ddd;\n            border-radius: 5px;\n            font-size: 1rem;\n        }\n\n        .btn {\n            padding: 0.5rem 1rem;\n            background: #667eea;\n            color: white;\n            border: none;\n            border-radius: 5px;\n            cursor: pointer;\n            transition: background 0.3s;\n        }\n\n        .btn:hover {\n            background: #5568d3;\n        }\n\n        .url-link {\n            color: #667eea;\n            text-decoration: none;\n        }\n\n        .url-link:hover {\n            text-decoration: underline;\n        }\n\n        .skip-link {\n            position: absolute;\n            left: -9999px;\n            top: 0;\n            z-index: 1000;\n            padding: 0.75rem 1rem;\n            background: #1a1a2e;\n            color: #fff;\n            text-decoration: none;\n            border-radius: 0 0 6px 0;\n        }\n        .skip-link:focus {\n            left: 0;\n        }\n        .visually-hidden {\n            position: absolute;\n            width: 1px;\n            height: 1px;\n            padding: 0;\n            margin: -1px;\n            overflow: hidden;\n            clip: rect(0, 0, 0, 0);\n            white-space: nowrap;\n            border: 0;\n        }\n        :focus-visible {\n            outline: 2px solid #ffd166;\n            outline-offset: 2px;\n        }\n        .navbar :focus-visible {\n            outline-color: #ffffff;\n        }\n        .filter-group label {\n            display: flex;\n            flex-direction: column;\n            gap: 0.25rem;\n            font-size: 0.85rem;\n            color: #555;\n        }\n        a.btn {\n            display: inline-block;\n            text-decoration: none;\n            line-height: 1.4;\n        }\n    </style>\n\n</head>\n<body>\n    <a class=\"skip-link\" href=\"#main\">Skip to content</a>\n    <nav class=\"navbar\" aria-label=\"Primary\">\n        <h1> Data Visualizer</h1>\n        <div class=\"nav-links\">\n            <a href=\"/\" class=\"active\" aria-current=\"page\">Dashboard</a>\n            <a href=\"/datasets-explorer\" class=\"\">Datasets</a>\n            <a href=\"/url-explorer\" class=\"\">URLs</a>\n            <a href=\"/patterns\" class=\"\">Patterns</a>\n            <a href=\"/domains\" class=\"\">Domains</a>\n            <a href=\"/sessions\" class=\"\">Sessions</a>\n            <a href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Docs (opens in new tab)\">API Docs<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n        </div>\n    </nav>\n\n    <main id=\"main\" class=\"container\" tabindex=\"-1\">\n\n<div class=\"card\">\n  <h2>Saved dashboards</h2>\n  <div id=\"saved-dashboards\">Loading…</div>\n  <h2 style=\"margin-top:1rem\">Saved queries</h2>\n  <div id=\"saved-queries\">Loading…</div>\n</div>\n<script>\nasync function loadSaved() {\n  try {\n    const d = await (await fetch('/api/dashboards')).json();\n    const el = document.getElementById('saved-dashboards');\n    if (d.empty || !(d.dashboards||[]).length) el.textContent = 'No saved dashboards yet.';\n    else el.innerHTML = '<ul>' + d.dashboards.map(x => `<li>${x.name}</li>`).join('') + '</ul>';\n  } catch { document.getElementById('saved-dashboards').textContent = 'Dashboards API unavailable until migrations run.'; }\n  try {\n    const q = await (await fetch('/api/saved-queries')).json();\n    const el = document.getElementById('saved-queries');\n    const rows = q.queries || [];\n    if (!rows.length) el.textContent = 'No saved queries yet.';\n    else el.innerHTML = '<ul>' + rows.map(x => `<li>${x.name}</li>`).join('') + '</ul>';\n  } catch { document.getElementById('saved-queries').textContent = 'Queries API unavailable until migrations run.'; }\n}\nwindow.addEventListener('DOMContentLoaded', loadSaved);\n</script>\n\n<div class=\"card\">\n    <h2>Database Statistics</h2>\n    <div id=\"stats-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div id=\"loading\" class=\"loading\">Loading statistics...</div>\n    <div id=\"stats\" style=\"display: none;\">\n        <div class=\"stats-grid\">\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-urls\">0</div>\n                <div class=\"label\">Total URLs</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"domains-count\">0</div>\n                <div class=\"label\">Unique Domains</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-classifications\">0</div>\n                <div class=\"label\">Classifications</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-patterns\">0</div>\n                <div class=\"label\">Patterns Discovered</div>\n            </div>\n            <div class=\"stat-card\">\n                <div class=\"number\" id=\"total-sessions\">0</div>\n                <div class=\"label\">Crawl Sessions</div>\n            </div>\n        </div>\n    </div>\n    <div id=\"error\" class=\"error\" style=\"display: none;\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Available Datasets</h2>\n    <div id=\"datasets-status\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\" style=\"position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;\"></div>\n    <div id=\"datasets-loading\" class=\"loading\">Loading datasets...</div>\n    <div id=\"datasets-list\" style=\"display: none;\"></div>\n</div>\n\n<div class=\"card\">\n    <h2>Quick Actions</h2>\n    <div style=\"display: flex; gap: 1rem; flex-wrap: wrap;\">\n        <a class=\"btn\" href=\"/datasets-explorer\">Explore Datasets</a>\n        <a class=\"btn\" href=\"/url-explorer\">Browse URLs</a>\n        <a class=\"btn\" href=\"/patterns\">View Patterns</a>\n        <a class=\"btn\" href=\"/api/docs\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"API Documentation (opens in new tab)\">API Documentation<span class=\"visually-hidden\"> (opens in new tab)</span></a>\n    </div>\n</div>\n\n    </main>\n\n    <script>\n        // Utility functions\n        function formatNumber(num) {\n            return new Intl.NumberFormat().format(num);\n        }\n\n        function formatDate(dateString) {\n            if (!dateString) return 'N/A';\n            return new Date(dateString).toLocaleString();\n        }\n\n        function truncate(str, maxLength = 80) {\n            if (!str) return '';\n            return str.length > maxLength ? str.substring(0, maxLength) + '...' : str;\n        }\n    </script>\n\n<script>\n    // Load statistics\n    async function loadStats() {\n        try {\n            const response = await fetch('/api/stats');\n            const data = await response.json();\n\n            document.getElementById('total-urls').textContent = formatNumber(data.total_urls);\n            document.getElementById('domains-count').textContent = formatNumber(data.domains_count);\n            document.getElementById('total-classifications').textContent = formatNumber(data.total_classifications);\n            document.getElementById('total-patterns').textContent = formatNumber(data.total_patterns);\n            document.getElementById('total-sessions').textContent = formatNumber(data.total_sessions);\n\n            document.getElementById('loading').style.display = 'none';\n            document.getElementById('stats').style.display = 'block';\n            document.getElementById('stats-status').textContent = 'Statistics loaded.';\n        } catch (error) {\n            document.getElementById('loading').style.display = 'none';\n            document.getElementById('error').textContent = 'Failed to load statistics: ' + error.message;\n            document.getElementById('error').style.display = 'block';\n            document.getElementById('stats-status').textContent = 'Error: Failed to load statistics: ' + error.message;\n        }\n    }\n\n    // Load datasets\n    async function loadDatasets() {\n        try {\n            const response = await fetch('/api/datasets');\n            const datasets = await response.json();\n\n            const container = document.getElementById('datasets-list');\n            container.innerHTML = '<div style=\"display: grid; gap: 1rem;\">';\n\n            datasets.forEach(dataset => {\n                container.innerHTML += `\n                    <div style=\"padding: 1rem; background: #f8f9fa; border-radius: 5px;\">\n                        <h3 style=\"color: #667eea; margin-bottom: 0.5rem;\">${dataset.name}</h3>\n                        <p style=\"color: #666; margin-bottom: 0.5rem;\">${dataset.description}</p>\n                        <p style=\"font-size: 0.9rem; color: #999;\">Table: ${dataset.table_name}</p>\n                    </div>\n                `;\n            });\n\n            container.innerHTML += '</div>';\n\n            document.getElementById('datasets-loading').style.display = 'none';\n            container.style.display = 'block';\n            document.getElementById('datasets-status').textContent = datasets.length + ' dataset' + (datasets.length !== 1 ? 's' : '') + ' loaded.';\n        } catch (error) {\n            document.getElementById('datasets-loading').textContent = 'Failed to load datasets: ' + error.message;\n            document.getElementById('datasets-status').textContent = 'Error: Failed to load datasets: ' + error.message;\n        }\n    }\n\n    // Load data on page load\n    window.addEventListener('DOMContentLoaded', () => {\n        loadStats();\n        loadDatasets();\n    });\n</script>\n\n</body>\n</html>"
+ },
+ {
+  "id": "docs",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": null
+ },
+ {
+  "id": "redoc",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html;charset=utf-8"
+  },
+  "body": null
+ },
+ {
+  "id": "openapi",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": null
+ },
+ {
+  "id": "api_root",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "name": "Data Visualizer API",
+   "version": "2.0.0",
+   "description": "PostgreSQL-backed data visualization and exploration platform",
+   "endpoints": {
+    "health": "/api/health",
+    "datasets": "/api/datasets",
+    "stats": "/api/stats",
+    "docs": "/api/docs"
+   }
+  }
+ },
+ {
+  "id": "api_root_noslash",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "name": "Data Visualizer API",
+   "version": "2.0.0",
+   "description": "PostgreSQL-backed data visualization and exploration platform",
+   "endpoints": {
+    "health": "/api/health",
+    "datasets": "/api/datasets",
+    "stats": "/api/stats",
+    "docs": "/api/docs"
+   }
+  }
+ },
+ {
+  "id": "ds_list_slash",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": [
+   {
+    "name": "Categories",
+    "description": "All data from categories table",
+    "table_name": "categories",
+    "is_custom": false
+   },
+   {
+    "name": "Classifications",
+    "description": "All data from classifications table",
+    "table_name": "classifications",
+    "is_custom": false
+   },
+   {
+    "name": "Crawl Sessions",
+    "description": "All data from crawl_sessions table",
+    "table_name": "crawl_sessions",
+    "is_custom": false
+   },
+   {
+    "name": "Dashboards",
+    "description": "All data from dashboards table",
+    "table_name": "dashboards",
+    "is_custom": false
+   },
+   {
+    "name": "Dataset Registry",
+    "description": "All data from dataset_registry table",
+    "table_name": "dataset_registry",
+    "is_custom": false
+   },
+   {
+    "name": "Freshness Alerts",
+    "description": "All data from freshness_alerts table",
+    "table_name": "freshness_alerts",
+    "is_custom": false
+   },
+   {
+    "name": "Page Metadata",
+    "description": "All data from page_metadata table",
+    "table_name": "page_metadata",
+    "is_custom": false
+   },
+   {
+    "name": "Patterns",
+    "description": "All data from patterns table",
+    "table_name": "patterns",
+    "is_custom": false
+   },
+   {
+    "name": "Saved Queries",
+    "description": "All data from saved_queries table",
+    "table_name": "saved_queries",
+    "is_custom": false
+   },
+   {
+    "name": "Schema Migrations",
+    "description": "All data from schema_migrations table",
+    "table_name": "schema_migrations",
+    "is_custom": false
+   },
+   {
+    "name": "Sitemap Sources",
+    "description": "All data from sitemap_sources table",
+    "table_name": "sitemap_sources",
+    "is_custom": false
+   },
+   {
+    "name": "Url Analyses",
+    "description": "All data from url_analyses table",
+    "table_name": "url_analyses",
+    "is_custom": false
+   },
+   {
+    "name": "Urls",
+    "description": "All data from urls table",
+    "table_name": "urls",
+    "is_custom": false
+   },
+   {
+    "name": "URLs by Domain",
+    "description": "URLs grouped by domain with counts",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "URL Classifications",
+    "description": "Classified URLs with categories and confidence scores",
+    "table_name": "classifications",
+    "is_custom": true
+   },
+   {
+    "name": "Page Metadata",
+    "description": "Detailed page metadata including content analysis",
+    "table_name": "page_metadata",
+    "is_custom": true
+   },
+   {
+    "name": "Domain Statistics",
+    "description": "Comprehensive domain-level statistics",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "Content Types Distribution",
+    "description": "Distribution of content types across all URLs",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "HTTP Status Codes",
+    "description": "Distribution of HTTP status codes",
+    "table_name": "urls",
+    "is_custom": true
+   }
+  ]
+ },
+ {
+  "id": "api_health",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "status": "healthy",
+   "database": "connected",
+   "details": {
+    "tables_available": 13,
+    "connection_pool": "active",
+    "cache": {
+     "hits": 0,
+     "misses": 0
+    },
+    "redis_configured": false
+   }
+  }
+ },
+ {
+  "id": "api_health_post",
+  "status": 405,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "Method Not Allowed"
+  }
+ },
+ {
+  "id": "api_stats",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total_urls": 7,
+   "total_classifications": 3,
+   "total_patterns": 4,
+   "total_sessions": 3,
+   "domains_count": 3,
+   "available_tables": [
+    "categories",
+    "classifications",
+    "crawl_sessions",
+    "dashboards",
+    "dataset_registry",
+    "freshness_alerts",
+    "page_metadata",
+    "patterns",
+    "saved_queries",
+    "schema_migrations",
+    "sitemap_sources",
+    "url_analyses",
+    "urls"
+   ]
+  }
+ },
+ {
+  "id": "api_unknown",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "ds_list",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": [
+   {
+    "name": "Categories",
+    "description": "All data from categories table",
+    "table_name": "categories",
+    "is_custom": false
+   },
+   {
+    "name": "Classifications",
+    "description": "All data from classifications table",
+    "table_name": "classifications",
+    "is_custom": false
+   },
+   {
+    "name": "Crawl Sessions",
+    "description": "All data from crawl_sessions table",
+    "table_name": "crawl_sessions",
+    "is_custom": false
+   },
+   {
+    "name": "Dashboards",
+    "description": "All data from dashboards table",
+    "table_name": "dashboards",
+    "is_custom": false
+   },
+   {
+    "name": "Dataset Registry",
+    "description": "All data from dataset_registry table",
+    "table_name": "dataset_registry",
+    "is_custom": false
+   },
+   {
+    "name": "Freshness Alerts",
+    "description": "All data from freshness_alerts table",
+    "table_name": "freshness_alerts",
+    "is_custom": false
+   },
+   {
+    "name": "Page Metadata",
+    "description": "All data from page_metadata table",
+    "table_name": "page_metadata",
+    "is_custom": false
+   },
+   {
+    "name": "Patterns",
+    "description": "All data from patterns table",
+    "table_name": "patterns",
+    "is_custom": false
+   },
+   {
+    "name": "Saved Queries",
+    "description": "All data from saved_queries table",
+    "table_name": "saved_queries",
+    "is_custom": false
+   },
+   {
+    "name": "Schema Migrations",
+    "description": "All data from schema_migrations table",
+    "table_name": "schema_migrations",
+    "is_custom": false
+   },
+   {
+    "name": "Sitemap Sources",
+    "description": "All data from sitemap_sources table",
+    "table_name": "sitemap_sources",
+    "is_custom": false
+   },
+   {
+    "name": "Url Analyses",
+    "description": "All data from url_analyses table",
+    "table_name": "url_analyses",
+    "is_custom": false
+   },
+   {
+    "name": "Urls",
+    "description": "All data from urls table",
+    "table_name": "urls",
+    "is_custom": false
+   },
+   {
+    "name": "URLs by Domain",
+    "description": "URLs grouped by domain with counts",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "URL Classifications",
+    "description": "Classified URLs with categories and confidence scores",
+    "table_name": "classifications",
+    "is_custom": true
+   },
+   {
+    "name": "Page Metadata",
+    "description": "Detailed page metadata including content analysis",
+    "table_name": "page_metadata",
+    "is_custom": true
+   },
+   {
+    "name": "Domain Statistics",
+    "description": "Comprehensive domain-level statistics",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "Content Types Distribution",
+    "description": "Distribution of content types across all URLs",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "HTTP Status Codes",
+    "description": "Distribution of HTTP status codes",
+    "table_name": "urls",
+    "is_custom": true
+   }
+  ]
+ },
+ {
+  "id": "ds_list_refresh",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": [
+   {
+    "name": "Categories",
+    "description": "All data from categories table",
+    "table_name": "categories",
+    "is_custom": false
+   },
+   {
+    "name": "Classifications",
+    "description": "All data from classifications table",
+    "table_name": "classifications",
+    "is_custom": false
+   },
+   {
+    "name": "Crawl Sessions",
+    "description": "All data from crawl_sessions table",
+    "table_name": "crawl_sessions",
+    "is_custom": false
+   },
+   {
+    "name": "Dashboards",
+    "description": "All data from dashboards table",
+    "table_name": "dashboards",
+    "is_custom": false
+   },
+   {
+    "name": "Dataset Registry",
+    "description": "All data from dataset_registry table",
+    "table_name": "dataset_registry",
+    "is_custom": false
+   },
+   {
+    "name": "Freshness Alerts",
+    "description": "All data from freshness_alerts table",
+    "table_name": "freshness_alerts",
+    "is_custom": false
+   },
+   {
+    "name": "Page Metadata",
+    "description": "All data from page_metadata table",
+    "table_name": "page_metadata",
+    "is_custom": false
+   },
+   {
+    "name": "Patterns",
+    "description": "All data from patterns table",
+    "table_name": "patterns",
+    "is_custom": false
+   },
+   {
+    "name": "Saved Queries",
+    "description": "All data from saved_queries table",
+    "table_name": "saved_queries",
+    "is_custom": false
+   },
+   {
+    "name": "Schema Migrations",
+    "description": "All data from schema_migrations table",
+    "table_name": "schema_migrations",
+    "is_custom": false
+   },
+   {
+    "name": "Sitemap Sources",
+    "description": "All data from sitemap_sources table",
+    "table_name": "sitemap_sources",
+    "is_custom": false
+   },
+   {
+    "name": "Url Analyses",
+    "description": "All data from url_analyses table",
+    "table_name": "url_analyses",
+    "is_custom": false
+   },
+   {
+    "name": "Urls",
+    "description": "All data from urls table",
+    "table_name": "urls",
+    "is_custom": false
+   },
+   {
+    "name": "URLs by Domain",
+    "description": "URLs grouped by domain with counts",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "URL Classifications",
+    "description": "Classified URLs with categories and confidence scores",
+    "table_name": "classifications",
+    "is_custom": true
+   },
+   {
+    "name": "Page Metadata",
+    "description": "Detailed page metadata including content analysis",
+    "table_name": "page_metadata",
+    "is_custom": true
+   },
+   {
+    "name": "Domain Statistics",
+    "description": "Comprehensive domain-level statistics",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "Content Types Distribution",
+    "description": "Distribution of content types across all URLs",
+    "table_name": "urls",
+    "is_custom": true
+   },
+   {
+    "name": "HTTP Status Codes",
+    "description": "Distribution of HTTP status codes",
+    "table_name": "urls",
+    "is_custom": true
+   }
+  ]
+ },
+ {
+  "id": "ds_list_refresh_bad",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "bool_parsing",
+     "loc": [
+      "query",
+      "refresh"
+     ],
+     "msg": "Input should be a valid boolean, unable to interpret input",
+     "input": "maybe"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ds_urls",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "urls",
+   "total_count": 7,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "path": "/",
+     "last_crawled": "2024-01-01T10:00:00",
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 2,
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "path": "/x.pdf",
+     "last_crawled": "2024-01-02T11:30:15",
+     "status_code": 200,
+     "content_type": "application/pdf",
+     "file_extension": "pdf",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "path": "/missing",
+     "last_crawled": "2024-01-03T12:00:00",
+     "status_code": 404,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 4,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "path": "/",
+     "last_crawled": "2024-02-01T08:00:00",
+     "status_code": 200,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 5,
+     "url": "https://b.example/err",
+     "domain": "b.example",
+     "path": "/err",
+     "last_crawled": "2024-02-02T08:00:00",
+     "status_code": 500,
+     "content_type": "text/plain",
+     "file_extension": "txt",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 6,
+     "url": "https://c.example/",
+     "domain": "c.example",
+     "path": "/",
+     "last_crawled": "2024-03-01T00:00:00",
+     "status_code": 200,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 7,
+     "url": "https://nodomain.example/q",
+     "domain": null,
+     "path": "/q",
+     "last_crawled": null,
+     "status_code": null,
+     "content_type": null,
+     "file_extension": null,
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_urls_page",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "urls",
+   "total_count": 7,
+   "limit": 2,
+   "offset": 1,
+   "data": [
+    {
+     "id": 2,
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "path": "/x.pdf",
+     "last_crawled": "2024-01-02T11:30:15",
+     "status_code": 200,
+     "content_type": "application/pdf",
+     "file_extension": "pdf",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "path": "/missing",
+     "last_crawled": "2024-01-03T12:00:00",
+     "status_code": 404,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    }
+   ],
+   "has_more": true
+  }
+ },
+ {
+  "id": "ds_urls_last_page",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "urls",
+   "total_count": 7,
+   "limit": 3,
+   "offset": 4,
+   "data": [
+    {
+     "id": 5,
+     "url": "https://b.example/err",
+     "domain": "b.example",
+     "path": "/err",
+     "last_crawled": "2024-02-02T08:00:00",
+     "status_code": 500,
+     "content_type": "text/plain",
+     "file_extension": "txt",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 6,
+     "url": "https://c.example/",
+     "domain": "c.example",
+     "path": "/",
+     "last_crawled": "2024-03-01T00:00:00",
+     "status_code": 200,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 7,
+     "url": "https://nodomain.example/q",
+     "domain": null,
+     "path": "/q",
+     "last_crawled": null,
+     "status_code": null,
+     "content_type": null,
+     "file_extension": null,
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_limit_zero",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be greater than or equal to 1",
+     "input": "0",
+     "ctx": {
+      "ge": 1
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "ds_limit_big",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "less_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be less than or equal to 10000",
+     "input": "10001",
+     "ctx": {
+      "le": 10000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "ds_limit_max",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "urls",
+   "total_count": 7,
+   "limit": 10000,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "path": "/",
+     "last_crawled": "2024-01-01T10:00:00",
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 2,
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "path": "/x.pdf",
+     "last_crawled": "2024-01-02T11:30:15",
+     "status_code": 200,
+     "content_type": "application/pdf",
+     "file_extension": "pdf",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "path": "/missing",
+     "last_crawled": "2024-01-03T12:00:00",
+     "status_code": 404,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 4,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "path": "/",
+     "last_crawled": "2024-02-01T08:00:00",
+     "status_code": 200,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 5,
+     "url": "https://b.example/err",
+     "domain": "b.example",
+     "path": "/err",
+     "last_crawled": "2024-02-02T08:00:00",
+     "status_code": 500,
+     "content_type": "text/plain",
+     "file_extension": "txt",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 6,
+     "url": "https://c.example/",
+     "domain": "c.example",
+     "path": "/",
+     "last_crawled": "2024-03-01T00:00:00",
+     "status_code": 200,
+     "content_type": "text/html",
+     "file_extension": "html",
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    },
+    {
+     "id": 7,
+     "url": "https://nodomain.example/q",
+     "domain": null,
+     "path": "/q",
+     "last_crawled": null,
+     "status_code": null,
+     "content_type": null,
+     "file_extension": null,
+     "created_at": "2024-01-01T09:00:00",
+     "updated_at": "2024-01-01T09:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_limit_abc",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "abc"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ds_offset_neg",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "offset"
+     ],
+     "msg": "Input should be greater than or equal to 0",
+     "input": "-1",
+     "ctx": {
+      "ge": 0
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "ds_multi_err",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be greater than or equal to 1",
+     "input": "0",
+     "ctx": {
+      "ge": 1
+     }
+    },
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "offset"
+     ],
+     "msg": "Input should be greater than or equal to 0",
+     "input": "-5",
+     "ctx": {
+      "ge": 0
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "ds_unknown",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "ds_classifications",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "classifications",
+   "total_count": 3,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "url_id": 1,
+     "category": "landing",
+     "confidence": 0.95,
+     "model_version": "v1",
+     "created_at": "2024-01-05T10:00:00"
+    },
+    {
+     "id": 2,
+     "url_id": 1,
+     "category": "marketing",
+     "confidence": 0.5,
+     "model_version": "v1",
+     "created_at": "2024-01-06T10:00:00"
+    },
+    {
+     "id": 3,
+     "url_id": 2,
+     "category": "document",
+     "confidence": 0.8,
+     "model_version": "v2",
+     "created_at": "2024-01-07T10:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_page_metadata",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "page_metadata",
+   "total_count": 2,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "url_id": 1,
+     "title": "Home",
+     "description": "The home page",
+     "keywords": null,
+     "language": "en",
+     "word_count": 120,
+     "has_images": 1,
+     "has_videos": 0,
+     "has_forms": 1,
+     "extracted_at": "2024-01-08T10:00:00"
+    },
+    {
+     "id": 2,
+     "url_id": 4,
+     "title": "B Home",
+     "description": null,
+     "keywords": null,
+     "language": "fr",
+     "word_count": 42,
+     "has_images": 0,
+     "has_videos": 0,
+     "has_forms": 0,
+     "extracted_at": "2024-01-09T10:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_patterns",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "patterns",
+   "total_count": 4,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "pattern_type": "path",
+     "pattern_value": "/blog/*",
+     "frequency": 50,
+     "confidence": 0.9,
+     "discovered_at": "2024-01-10T10:00:00"
+    },
+    {
+     "id": 2,
+     "pattern_type": "path",
+     "pattern_value": "/docs/*",
+     "frequency": 30,
+     "confidence": 0.8,
+     "discovered_at": "2024-01-11T10:00:00"
+    },
+    {
+     "id": 3,
+     "pattern_type": "param",
+     "pattern_value": "utm_source",
+     "frequency": 90,
+     "confidence": 0.7,
+     "discovered_at": "2024-01-12T10:00:00"
+    },
+    {
+     "id": 4,
+     "pattern_type": "ext",
+     "pattern_value": "pdf",
+     "frequency": 10,
+     "confidence": 0.6,
+     "discovered_at": "2024-01-13T10:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_crawl_sessions",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "crawl_sessions",
+   "total_count": 3,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "session_id": "sess-1",
+     "total_urls": 100,
+     "processed_urls": 100,
+     "failed_urls": 2,
+     "started_at": "2024-02-01T00:00:00",
+     "completed_at": "2024-02-01T01:00:00",
+     "status": "completed"
+    },
+    {
+     "id": 2,
+     "session_id": "sess-2",
+     "total_urls": 50,
+     "processed_urls": 20,
+     "failed_urls": 1,
+     "started_at": "2024-02-02T00:00:00",
+     "completed_at": null,
+     "status": "processing"
+    },
+    {
+     "id": 3,
+     "session_id": "sess-3",
+     "total_urls": 10,
+     "processed_urls": 10,
+     "failed_urls": 0,
+     "started_at": "2024-02-03T00:00:00",
+     "completed_at": "2024-02-03T00:10:00",
+     "status": "completed"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_schema_migrations",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "schema_migrations",
+   "total_count": 2,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "version": "0001_initial.sql",
+     "applied_at": "<NOW>"
+    },
+    {
+     "version": "0002_registry_dashboards_queries_alerts.sql",
+     "applied_at": "<NOW>"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_categories_empty",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "categories",
+   "total_count": 0,
+   "limit": 100,
+   "offset": 0,
+   "data": [],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_urls_by_domain",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "urls_by_domain",
+   "total_count": 3,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "domain": "a.example",
+     "url_count": 3,
+     "file_types": 2,
+     "last_crawl": "2024-01-03T12:00:00",
+     "success_rate": 66.66666666666666
+    },
+    {
+     "domain": "b.example",
+     "url_count": 2,
+     "file_types": 2,
+     "last_crawl": "2024-02-02T08:00:00",
+     "success_rate": 50.0
+    },
+    {
+     "domain": "c.example",
+     "url_count": 1,
+     "file_types": 1,
+     "last_crawl": "2024-03-01T00:00:00",
+     "success_rate": 100.0
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_classifications_with_urls",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "classifications_with_urls",
+   "total_count": 3,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "category": "landing",
+     "confidence": 0.95,
+     "model_version": "v1",
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "created_at": "2024-01-05T10:00:00"
+    },
+    {
+     "id": 2,
+     "category": "marketing",
+     "confidence": 0.5,
+     "model_version": "v1",
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "created_at": "2024-01-06T10:00:00"
+    },
+    {
+     "id": 3,
+     "category": "document",
+     "confidence": 0.8,
+     "model_version": "v2",
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "created_at": "2024-01-07T10:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_page_metadata_with_urls",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "page_metadata_with_urls",
+   "total_count": 2,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "id": 1,
+     "title": "Home",
+     "description": "The home page",
+     "language": "en",
+     "word_count": 120,
+     "has_images": 1,
+     "has_videos": 0,
+     "has_forms": 1,
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "extracted_at": "2024-01-08T10:00:00"
+    },
+    {
+     "id": 2,
+     "title": "B Home",
+     "description": null,
+     "language": "fr",
+     "word_count": 42,
+     "has_images": 0,
+     "has_videos": 0,
+     "has_forms": 0,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "extracted_at": "2024-01-09T10:00:00"
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_domain_statistics",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "domain_statistics",
+   "total_count": 3,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "domain": "a.example",
+     "total_urls": 3,
+     "successful_urls": 2,
+     "error_urls": 1,
+     "unique_extensions": 2,
+     "first_crawl": "2024-01-01T10:00:00",
+     "last_crawl": "2024-01-03T12:00:00",
+     "html_percentage": 66.66666666666666
+    },
+    {
+     "domain": "b.example",
+     "total_urls": 2,
+     "successful_urls": 1,
+     "error_urls": 1,
+     "unique_extensions": 2,
+     "first_crawl": "2024-02-01T08:00:00",
+     "last_crawl": "2024-02-02T08:00:00",
+     "html_percentage": 50.0
+    },
+    {
+     "domain": "c.example",
+     "total_urls": 1,
+     "successful_urls": 1,
+     "error_urls": 0,
+     "unique_extensions": 1,
+     "first_crawl": "2024-03-01T00:00:00",
+     "last_crawl": "2024-03-01T00:00:00",
+     "html_percentage": 100.0
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_content_types",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "content_types_distribution",
+   "total_count": 4,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "content_type": "application/pdf",
+     "count": 1,
+     "percentage": 16.666666666666668
+    },
+    {
+     "content_type": "text/html",
+     "count": 3,
+     "percentage": 50.0
+    },
+    {
+     "content_type": "text/html; charset=utf-8",
+     "count": 1,
+     "percentage": 16.666666666666668
+    },
+    {
+     "content_type": "text/plain",
+     "count": 1,
+     "percentage": 16.666666666666668
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_status_codes",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dataset": "status_codes_distribution",
+   "total_count": 3,
+   "limit": 100,
+   "offset": 0,
+   "data": [
+    {
+     "status_code": 200,
+     "count": 4,
+     "percentage": 66.66666666666667
+    },
+    {
+     "status_code": 404,
+     "count": 1,
+     "percentage": 16.666666666666668
+    },
+    {
+     "status_code": 500,
+     "count": 1,
+     "percentage": 16.666666666666668
+    }
+   ],
+   "has_more": false
+  }
+ },
+ {
+  "id": "ds_upper_case_name",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "ds_sql_injection_name",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "csv_urls",
+  "status": 200,
+  "headers": {
+   "content-type": "text/csv;charset=utf-8",
+   "content-disposition": "attachment; filename=\"urls.csv\""
+  },
+  "body": "id,url,domain,path,last_crawled,status_code,content_type,file_extension,created_at,updated_at\n1,https://a.example/,a.example,/,2024-01-01 10:00:00,200,text/html; charset=utf-8,html,2024-01-01 09:00:00,2024-01-01 09:00:00\n2,https://a.example/x.pdf,a.example,/x.pdf,2024-01-02 11:30:15,200,application/pdf,pdf,2024-01-01 09:00:00,2024-01-01 09:00:00\n3,https://a.example/missing,a.example,/missing,2024-01-03 12:00:00,404,text/html,html,2024-01-01 09:00:00,2024-01-01 09:00:00\n4,https://b.example/,b.example,/,2024-02-01 08:00:00,200,text/html,html,2024-01-01 09:00:00,2024-01-01 09:00:00\n5,https://b.example/err,b.example,/err,2024-02-02 08:00:00,500,text/plain,txt,2024-01-01 09:00:00,2024-01-01 09:00:00\n6,https://c.example/,c.example,/,2024-03-01 00:00:00,200,text/html,html,2024-01-01 09:00:00,2024-01-01 09:00:00\n7,https://nodomain.example/q,,/q,,,,,2024-01-01 09:00:00,2024-01-01 09:00:00\n"
+ },
+ {
+  "id": "csv_urls_page",
+  "status": 200,
+  "headers": {
+   "content-type": "text/csv;charset=utf-8",
+   "content-disposition": "attachment; filename=\"urls.csv\""
+  },
+  "body": "id,url,domain,path,last_crawled,status_code,content_type,file_extension,created_at,updated_at\n2,https://a.example/x.pdf,a.example,/x.pdf,2024-01-02 11:30:15,200,application/pdf,pdf,2024-01-01 09:00:00,2024-01-01 09:00:00\n3,https://a.example/missing,a.example,/missing,2024-01-03 12:00:00,404,text/html,html,2024-01-01 09:00:00,2024-01-01 09:00:00\n"
+ },
+ {
+  "id": "csv_limit_zero",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be greater than or equal to 1",
+     "input": "0",
+     "ctx": {
+      "ge": 1
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "csv_limit_big",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "less_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be less than or equal to 50000",
+     "input": "50001",
+     "ctx": {
+      "le": 50000
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "csv_unknown",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "csv_empty",
+  "status": 200,
+  "headers": {
+   "content-type": "text/csv;charset=utf-8",
+   "content-disposition": "attachment; filename=\"categories.csv\""
+  },
+  "body": ""
+ },
+ {
+  "id": "csv_urls_by_domain",
+  "status": 200,
+  "headers": {
+   "content-type": "text/csv;charset=utf-8",
+   "content-disposition": "attachment; filename=\"urls_by_domain.csv\""
+  },
+  "body": "domain,url_count,file_types,last_crawl,success_rate\na.example,3,2,2024-01-03 12:00:00,66.66666666666666\nb.example,2,2,2024-02-02 08:00:00,50.0\nc.example,1,1,2024-03-01 00:00:00,100.0\n"
+ },
+ {
+  "id": "csv_page_metadata_with_urls",
+  "status": 200,
+  "headers": {
+   "content-type": "text/csv;charset=utf-8",
+   "content-disposition": "attachment; filename=\"page_metadata_with_urls.csv\""
+  },
+  "body": "id,title,description,language,word_count,has_images,has_videos,has_forms,url,domain,extracted_at\n1,Home,The home page,en,120,1,0,1,https://a.example/,a.example,2024-01-08 10:00:00\n2,B Home,,fr,42,0,0,0,https://b.example/,b.example,2024-01-09 10:00:00\n"
+ },
+ {
+  "id": "urls_list",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 7,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 1,
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "last_crawled": "2024-01-01T10:00:00"
+    },
+    {
+     "id": 2,
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "status_code": 200,
+     "content_type": "application/pdf",
+     "last_crawled": "2024-01-02T11:30:15"
+    },
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "status_code": 404,
+     "content_type": "text/html",
+     "last_crawled": "2024-01-03T12:00:00"
+    },
+    {
+     "id": 4,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "status_code": 200,
+     "content_type": "text/html",
+     "last_crawled": "2024-02-01T08:00:00"
+    },
+    {
+     "id": 5,
+     "url": "https://b.example/err",
+     "domain": "b.example",
+     "status_code": 500,
+     "content_type": "text/plain",
+     "last_crawled": "2024-02-02T08:00:00"
+    },
+    {
+     "id": 6,
+     "url": "https://c.example/",
+     "domain": "c.example",
+     "status_code": 200,
+     "content_type": "text/html",
+     "last_crawled": "2024-03-01T00:00:00"
+    },
+    {
+     "id": 7,
+     "url": "https://nodomain.example/q",
+     "domain": null,
+     "status_code": null,
+     "content_type": null,
+     "last_crawled": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_domain",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 3,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 1,
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "last_crawled": "2024-01-01T10:00:00"
+    },
+    {
+     "id": 2,
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "status_code": 200,
+     "content_type": "application/pdf",
+     "last_crawled": "2024-01-02T11:30:15"
+    },
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "status_code": 404,
+     "content_type": "text/html",
+     "last_crawled": "2024-01-03T12:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_status",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 1,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "status_code": 404,
+     "content_type": "text/html",
+     "last_crawled": "2024-01-03T12:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_domain_status",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 1,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 4,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "status_code": 200,
+     "content_type": "text/html",
+     "last_crawled": "2024-02-01T08:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_page",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 7,
+   "limit": 2,
+   "offset": 2,
+   "has_more": true,
+   "data": [
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "status_code": 404,
+     "content_type": "text/html",
+     "last_crawled": "2024-01-03T12:00:00"
+    },
+    {
+     "id": 4,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "status_code": 200,
+     "content_type": "text/html",
+     "last_crawled": "2024-02-01T08:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_no_match",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 0,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": []
+  }
+ },
+ {
+  "id": "urls_limit_500",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 7,
+   "limit": 500,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 1,
+     "url": "https://a.example/",
+     "domain": "a.example",
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "last_crawled": "2024-01-01T10:00:00"
+    },
+    {
+     "id": 2,
+     "url": "https://a.example/x.pdf",
+     "domain": "a.example",
+     "status_code": 200,
+     "content_type": "application/pdf",
+     "last_crawled": "2024-01-02T11:30:15"
+    },
+    {
+     "id": 3,
+     "url": "https://a.example/missing",
+     "domain": "a.example",
+     "status_code": 404,
+     "content_type": "text/html",
+     "last_crawled": "2024-01-03T12:00:00"
+    },
+    {
+     "id": 4,
+     "url": "https://b.example/",
+     "domain": "b.example",
+     "status_code": 200,
+     "content_type": "text/html",
+     "last_crawled": "2024-02-01T08:00:00"
+    },
+    {
+     "id": 5,
+     "url": "https://b.example/err",
+     "domain": "b.example",
+     "status_code": 500,
+     "content_type": "text/plain",
+     "last_crawled": "2024-02-02T08:00:00"
+    },
+    {
+     "id": 6,
+     "url": "https://c.example/",
+     "domain": "c.example",
+     "status_code": 200,
+     "content_type": "text/html",
+     "last_crawled": "2024-03-01T00:00:00"
+    },
+    {
+     "id": 7,
+     "url": "https://nodomain.example/q",
+     "domain": null,
+     "status_code": null,
+     "content_type": null,
+     "last_crawled": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_limit_501",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "less_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be less than or equal to 500",
+     "input": "501",
+     "ctx": {
+      "le": 500
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_status_99",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "status_code"
+     ],
+     "msg": "Input should be greater than or equal to 100",
+     "input": "99",
+     "ctx": {
+      "ge": 100
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_status_600",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "less_than_equal",
+     "loc": [
+      "query",
+      "status_code"
+     ],
+     "msg": "Input should be less than or equal to 599",
+     "input": "600",
+     "ctx": {
+      "le": 599
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_status_abc",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "query",
+      "status_code"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "abc"
+    }
+   ]
+  }
+ },
+ {
+  "id": "urls_domain_long",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "string_too_long",
+     "loc": [
+      "query",
+      "domain"
+     ],
+     "msg": "String should have at most 255 characters",
+     "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "ctx": {
+      "max_length": 255
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "url_1",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 1,
+   "url": "https://a.example/",
+   "domain": "a.example",
+   "path": "/",
+   "status_code": 200,
+   "content_type": "text/html; charset=utf-8",
+   "file_extension": "html",
+   "last_crawled": "2024-01-01T10:00:00",
+   "created_at": "2024-01-01T09:00:00",
+   "updated_at": "2024-01-01T09:00:00",
+   "classifications": [
+    {
+     "category": "landing",
+     "confidence": 0.95,
+     "model_version": "v1",
+     "created_at": "2024-01-05T10:00:00"
+    },
+    {
+     "category": "marketing",
+     "confidence": 0.5,
+     "model_version": "v1",
+     "created_at": "2024-01-06T10:00:00"
+    }
+   ],
+   "page_metadata": {
+    "title": "Home",
+    "description": "The home page",
+    "keywords": null,
+    "language": "en",
+    "word_count": 120,
+    "has_images": true,
+    "has_videos": false,
+    "has_forms": true,
+    "extracted_at": "2024-01-08T10:00:00"
+   }
+  }
+ },
+ {
+  "id": "url_4",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 4,
+   "url": "https://b.example/",
+   "domain": "b.example",
+   "path": "/",
+   "status_code": 200,
+   "content_type": "text/html",
+   "file_extension": "html",
+   "last_crawled": "2024-02-01T08:00:00",
+   "created_at": "2024-01-01T09:00:00",
+   "updated_at": "2024-01-01T09:00:00",
+   "classifications": [],
+   "page_metadata": {
+    "title": "B Home",
+    "description": null,
+    "keywords": null,
+    "language": "fr",
+    "word_count": 42,
+    "has_images": false,
+    "has_videos": false,
+    "has_forms": false,
+    "extracted_at": "2024-01-09T10:00:00"
+   }
+  }
+ },
+ {
+  "id": "url_7",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 7,
+   "url": "https://nodomain.example/q",
+   "domain": null,
+   "path": "/q",
+   "status_code": null,
+   "content_type": null,
+   "file_extension": null,
+   "last_crawled": null,
+   "created_at": "2024-01-01T09:00:00",
+   "updated_at": "2024-01-01T09:00:00",
+   "classifications": [],
+   "page_metadata": null
+  }
+ },
+ {
+  "id": "url_999",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "url_0",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than",
+     "loc": [
+      "path",
+      "url_id"
+     ],
+     "msg": "Input should be greater than 0",
+     "input": "0",
+     "ctx": {
+      "gt": 0
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "url_abc",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "path",
+      "url_id"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "abc"
+    }
+   ]
+  }
+ },
+ {
+  "id": "domains",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 3,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "domain": "a.example",
+     "url_count": 3
+    },
+    {
+     "domain": "b.example",
+     "url_count": 2
+    },
+    {
+     "domain": "c.example",
+     "url_count": 1
+    }
+   ]
+  }
+ },
+ {
+  "id": "domains_page",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 3,
+   "limit": 1,
+   "offset": 1,
+   "has_more": true,
+   "data": [
+    {
+     "domain": "b.example",
+     "url_count": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "domains_limit_0",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "greater_than_equal",
+     "loc": [
+      "query",
+      "limit"
+     ],
+     "msg": "Input should be greater than or equal to 1",
+     "input": "0",
+     "ctx": {
+      "ge": 1
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "pattern_types",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "types": [
+    "ext",
+    "param",
+    "path"
+   ]
+  }
+ },
+ {
+  "id": "patterns",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 4,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 3,
+     "pattern_type": "param",
+     "pattern_value": "utm_source",
+     "frequency": 90,
+     "confidence": 0.7,
+     "discovered_at": "2024-01-12T10:00:00"
+    },
+    {
+     "id": 1,
+     "pattern_type": "path",
+     "pattern_value": "/blog/*",
+     "frequency": 50,
+     "confidence": 0.9,
+     "discovered_at": "2024-01-10T10:00:00"
+    },
+    {
+     "id": 2,
+     "pattern_type": "path",
+     "pattern_value": "/docs/*",
+     "frequency": 30,
+     "confidence": 0.8,
+     "discovered_at": "2024-01-11T10:00:00"
+    },
+    {
+     "id": 4,
+     "pattern_type": "ext",
+     "pattern_value": "pdf",
+     "frequency": 10,
+     "confidence": 0.6,
+     "discovered_at": "2024-01-13T10:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "patterns_type",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 2,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 1,
+     "pattern_type": "path",
+     "pattern_value": "/blog/*",
+     "frequency": 50,
+     "confidence": 0.9,
+     "discovered_at": "2024-01-10T10:00:00"
+    },
+    {
+     "id": 2,
+     "pattern_type": "path",
+     "pattern_value": "/docs/*",
+     "frequency": 30,
+     "confidence": 0.8,
+     "discovered_at": "2024-01-11T10:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "patterns_page",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 4,
+   "limit": 2,
+   "offset": 1,
+   "has_more": true,
+   "data": [
+    {
+     "id": 1,
+     "pattern_type": "path",
+     "pattern_value": "/blog/*",
+     "frequency": 50,
+     "confidence": 0.9,
+     "discovered_at": "2024-01-10T10:00:00"
+    },
+    {
+     "id": 2,
+     "pattern_type": "path",
+     "pattern_value": "/docs/*",
+     "frequency": 30,
+     "confidence": 0.8,
+     "discovered_at": "2024-01-11T10:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "patterns_type_long",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "string_too_long",
+     "loc": [
+      "query",
+      "pattern_type"
+     ],
+     "msg": "String should have at most 50 characters",
+     "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+     "ctx": {
+      "max_length": 50
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "sessions",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 3,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 3,
+     "session_id": "sess-3",
+     "total_urls": 10,
+     "processed_urls": 10,
+     "failed_urls": 0,
+     "started_at": "2024-02-03T00:00:00",
+     "completed_at": "2024-02-03T00:10:00",
+     "status": "completed"
+    },
+    {
+     "id": 2,
+     "session_id": "sess-2",
+     "total_urls": 50,
+     "processed_urls": 20,
+     "failed_urls": 1,
+     "started_at": "2024-02-02T00:00:00",
+     "completed_at": null,
+     "status": "processing"
+    },
+    {
+     "id": 1,
+     "session_id": "sess-1",
+     "total_urls": 100,
+     "processed_urls": 100,
+     "failed_urls": 2,
+     "started_at": "2024-02-01T00:00:00",
+     "completed_at": "2024-02-01T01:00:00",
+     "status": "completed"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sessions_status",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 2,
+   "limit": 50,
+   "offset": 0,
+   "has_more": false,
+   "data": [
+    {
+     "id": 3,
+     "session_id": "sess-3",
+     "total_urls": 10,
+     "processed_urls": 10,
+     "failed_urls": 0,
+     "started_at": "2024-02-03T00:00:00",
+     "completed_at": "2024-02-03T00:10:00",
+     "status": "completed"
+    },
+    {
+     "id": 1,
+     "session_id": "sess-1",
+     "total_urls": 100,
+     "processed_urls": 100,
+     "failed_urls": 2,
+     "started_at": "2024-02-01T00:00:00",
+     "completed_at": "2024-02-01T01:00:00",
+     "status": "completed"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sessions_page",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "total": 3,
+   "limit": 1,
+   "offset": 1,
+   "has_more": true,
+   "data": [
+    {
+     "id": 2,
+     "session_id": "sess-2",
+     "total_urls": 50,
+     "processed_urls": 20,
+     "failed_urls": 1,
+     "started_at": "2024-02-02T00:00:00",
+     "completed_at": null,
+     "status": "processing"
+    }
+   ]
+  }
+ },
+ {
+  "id": "registry",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "datasets": [
+    {
+     "name": "new_ds",
+     "source_uri": "s3://x/new",
+     "ingested_at": "2999-01-01T00:00:00",
+     "row_count": 5,
+     "schema_hash": "def",
+     "sla_hours": 168,
+     "freshness": "fresh"
+    },
+    {
+     "name": "old_ds",
+     "source_uri": "s3://x/old",
+     "ingested_at": "2020-01-01T00:00:00",
+     "row_count": 10,
+     "schema_hash": "abc",
+     "sla_hours": 24,
+     "freshness": "stale"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fresh_1",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "fired": [
+    "old_ds"
+   ]
+  }
+ },
+ {
+  "id": "fresh_2",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "fired": []
+  }
+ },
+ {
+  "id": "registry_register",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "ok": true,
+   "name": "ds3"
+  }
+ },
+ {
+  "id": "registry_register_update",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "ok": true,
+   "name": "old_ds"
+  }
+ },
+ {
+  "id": "registry_register_noname",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "name required"
+  }
+ },
+ {
+  "id": "registry_register_list",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "dict_type",
+     "loc": [
+      "body"
+     ],
+     "msg": "Input should be a valid dictionary",
+     "input": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "registry_register_nobody",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body"
+     ],
+     "msg": "Field required",
+     "input": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "registry_register_badrows",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "registry_after",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "datasets": [
+    {
+     "name": "ds3",
+     "source_uri": "s3://x/3",
+     "ingested_at": "<NOW>",
+     "row_count": 7,
+     "schema_hash": "h",
+     "sla_hours": 1,
+     "freshness": "fresh"
+    },
+    {
+     "name": "new_ds",
+     "source_uri": "s3://x/new",
+     "ingested_at": "2999-01-01T00:00:00",
+     "row_count": 5,
+     "schema_hash": "def",
+     "sla_hours": 168,
+     "freshness": "fresh"
+    },
+    {
+     "name": "old_ds",
+     "source_uri": null,
+     "ingested_at": "<NOW>",
+     "row_count": 12,
+     "schema_hash": null,
+     "sla_hours": 168,
+     "freshness": "fresh"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fresh_3",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "fired": []
+  }
+ },
+ {
+  "id": "dashboards",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dashboards": [
+    {
+     "id": 2,
+     "name": "second",
+     "layout_json": {},
+     "owner": "local",
+     "updated_at": "2024-03-02T00:00:00"
+    },
+    {
+     "id": 1,
+     "name": "first",
+     "layout_json": {
+      "widgets": [
+       1,
+       2
+      ]
+     },
+     "owner": "alice",
+     "updated_at": "2024-03-01T00:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "dashboards_post",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 3,
+   "name": "d3"
+  }
+ },
+ {
+  "id": "dashboards_post_defaults",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 4,
+   "name": "d4"
+  }
+ },
+ {
+  "id": "dashboards_post_noname",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "name"
+     ],
+     "msg": "Field required",
+     "input": {
+      "layout_json": {}
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "dashboards_post_badlayout",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "dict_type",
+     "loc": [
+      "body",
+      "layout_json"
+     ],
+     "msg": "Input should be a valid dictionary",
+     "input": [
+      1
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "dashboards_post_badjson",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "json_invalid",
+     "loc": [
+      "body",
+      1
+     ],
+     "msg": "JSON decode error",
+     "input": {},
+     "ctx": {
+      "error": "Expecting property name enclosed in double quotes"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "dashboards_after",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "dashboards": [
+    {
+     "id": 4,
+     "name": "d4",
+     "layout_json": {},
+     "owner": "local",
+     "updated_at": "<NOW>"
+    },
+    {
+     "id": 3,
+     "name": "d3",
+     "layout_json": {
+      "a": [
+       1,
+       2
+      ]
+     },
+     "owner": "bob",
+     "updated_at": "<NOW>"
+    },
+    {
+     "id": 2,
+     "name": "second",
+     "layout_json": {},
+     "owner": "local",
+     "updated_at": "2024-03-02T00:00:00"
+    },
+    {
+     "id": 1,
+     "name": "first",
+     "layout_json": {
+      "widgets": [
+       1,
+       2
+      ]
+     },
+     "owner": "alice",
+     "updated_at": "2024-03-01T00:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sq_list",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "queries": [
+    {
+     "id": 2,
+     "name": "bad",
+     "sql": "DELETE FROM urls",
+     "owner": "local",
+     "created_at": "2024-03-02T00:00:00"
+    },
+    {
+     "id": 1,
+     "name": "count urls",
+     "sql": "SELECT COUNT(*) AS n FROM urls",
+     "owner": "local",
+     "created_at": "2024-03-01T00:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sq_create",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 3
+  }
+ },
+ {
+  "id": "sq_create_empty",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "sql required"
+  }
+ },
+ {
+  "id": "sq_create_drop",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "mutating SQL rejected"
+  }
+ },
+ {
+  "id": "sq_create_comment",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "mutating SQL rejected"
+  }
+ },
+ {
+  "id": "sq_create_multi",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "multiple statements rejected"
+  }
+ },
+ {
+  "id": "sq_create_delete_nospace",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "id": 4
+  }
+ },
+ {
+  "id": "sq_create_missing",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "missing",
+     "loc": [
+      "body",
+      "sql"
+     ],
+     "msg": "Field required",
+     "input": {
+      "name": "q"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": "sq_list_after",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "queries": [
+    {
+     "id": 4,
+     "name": "q",
+     "sql": "DELETE FROM urls",
+     "owner": "local",
+     "created_at": "<NOW>"
+    },
+    {
+     "id": 3,
+     "name": "q3",
+     "sql": "SELECT domain FROM urls ORDER BY id;",
+     "owner": "local",
+     "created_at": "<NOW>"
+    },
+    {
+     "id": 2,
+     "name": "bad",
+     "sql": "DELETE FROM urls",
+     "owner": "local",
+     "created_at": "2024-03-02T00:00:00"
+    },
+    {
+     "id": 1,
+     "name": "count urls",
+     "sql": "SELECT COUNT(*) AS n FROM urls",
+     "owner": "local",
+     "created_at": "2024-03-01T00:00:00"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sq_run_1",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "columns": [
+    "n"
+   ],
+   "rows": [
+    {
+     "n": 7
+    }
+   ]
+  }
+ },
+ {
+  "id": "sq_run_2_nonselect",
+  "status": 400,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "only SELECT runnable"
+  }
+ },
+ {
+  "id": "sq_run_3",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "columns": [
+    "domain"
+   ],
+   "rows": [
+    {
+     "domain": "a.example"
+    },
+    {
+     "domain": "a.example"
+    },
+    {
+     "domain": "a.example"
+    },
+    {
+     "domain": "b.example"
+    },
+    {
+     "domain": "b.example"
+    },
+    {
+     "domain": "c.example"
+    },
+    {
+     "domain": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "sq_run_404",
+  "status": 500,
+  "headers": {},
+  "body": ""
+ },
+ {
+  "id": "sq_run_abc",
+  "status": 422,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": [
+    {
+     "type": "int_parsing",
+     "loc": [
+      "path",
+      "query_id"
+     ],
+     "msg": "Input should be a valid integer, unable to parse string as an integer",
+     "input": "abc"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fresh_get",
+  "status": 405,
+  "headers": {
+   "content-type": "application/json"
+  },
+  "body": {
+   "detail": "Method Not Allowed"
+  }
+ },
+ {
+  "id": "cors_preflight",
+  "status": 200,
+  "headers": {
+   "content-type": "text/plain;charset=utf-8",
+   "access-control-allow-origin": "http://localhost:8000",
+   "access-control-allow-credentials": "true",
+   "access-control-max-age": "600",
+   "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS"
+  },
+  "body": "OK"
+ },
+ {
+  "id": "cors_simple",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "access-control-allow-origin": "http://localhost",
+   "access-control-allow-credentials": "true"
+  },
+  "body": {
+   "status": "healthy",
+   "database": "connected",
+   "details": {
+    "tables_available": 13,
+    "connection_pool": "active",
+    "cache": {
+     "hits": 0,
+     "misses": 21
+    },
+    "redis_configured": false
+   }
+  }
+ },
+ {
+  "id": "cors_bad_origin",
+  "status": 200,
+  "headers": {
+   "content-type": "application/json",
+   "access-control-allow-credentials": "true"
+  },
+  "body": {
+   "status": "healthy",
+   "database": "connected",
+   "details": {
+    "tables_available": 13,
+    "connection_pool": "active",
+    "cache": {
+     "hits": 0,
+     "misses": 21
+    },
+    "redis_configured": false
+   }
+  }
+ },
+ {
+  "id": "bad_host",
+  "status": 400,
+  "headers": {
+   "content-type": "text/plain;charset=utf-8"
+  },
+  "body": "Invalid host header"
+ }
+]

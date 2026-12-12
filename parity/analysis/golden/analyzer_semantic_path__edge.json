@@ -1,0 +1,464 @@
+{
+ "action_analysis": {
+  "auth": {
+   "count": 1,
+   "percentage": 25.0
+  },
+  "create": {
+   "count": 1,
+   "percentage": 25.0
+  },
+  "crud_distribution": {
+   "create": 1,
+   "delete": 0,
+   "read": 1,
+   "update": 0
+  },
+  "read": {
+   "count": 1,
+   "percentage": 25.0
+  },
+  "search": {
+   "count": 1,
+   "percentage": 25.0
+  }
+ },
+ "content_type_prediction": {
+  "API Endpoint": {
+   "count": 3,
+   "percentage": 9.090909090909
+  },
+  "Admin Page": {
+   "count": 2,
+   "percentage": 6.060606060606
+  },
+  "Blog/Article": {
+   "count": 2,
+   "percentage": 6.060606060606
+  },
+  "General Content": {
+   "count": 25,
+   "percentage": 75.757575757576
+  },
+  "Search Results": {
+   "count": 1,
+   "percentage": 3.030303030303
+  }
+ },
+ "ngram_analysis": {
+  "bigram_diversity": 36,
+  "top_bigrams": [
+   {
+    "api v": 3
+   },
+   {
+    "v users": 3
+   },
+   {
+    "very long": 3
+   },
+   {
+    "long slug": 3
+   },
+   {
+    "products shoes": 2
+   },
+   {
+    "slug repeats": 2
+   },
+   {
+    "repeats very": 2
+   },
+   {
+    "blog hello": 1
+   },
+   {
+    "hello world": 1
+   },
+   {
+    "blog second": 1
+   },
+   {
+    "second post": 1
+   },
+   {
+    "docs guide": 1
+   },
+   {
+    "guide intro": 1
+   },
+   {
+    "intro pdf": 1
+   },
+   {
+    "admin login": 1
+   },
+   {
+    "pfad seite": 1
+   },
+   {
+    "stra e": 1
+   },
+   {
+    "e caf": 1
+   },
+   {
+    "dashboard stats": 1
+   },
+   {
+    "products hats": 1
+   }
+  ],
+  "top_trigrams": [
+   {
+    "api v users": 3
+   },
+   {
+    "very long slug": 3
+   },
+   {
+    "long slug repeats": 2
+   },
+   {
+    "slug repeats very": 2
+   },
+   {
+    "repeats very long": 2
+   },
+   {
+    "blog hello world": 1
+   },
+   {
+    "blog second post": 1
+   },
+   {
+    "docs guide intro": 1
+   },
+   {
+    "guide intro pdf": 1
+   },
+   {
+    "stra e caf": 1
+   },
+   {
+    "pub data tar": 1
+   },
+   {
+    "data tar gz": 1
+   },
+   {
+    "very deep path": 1
+   },
+   {
+    "deep path many": 1
+   },
+   {
+    "path many segments": 1
+   }
+  ],
+  "trigram_diversity": 22
+ },
+ "parameter_analysis": {
+  "common_parameters": {
+   "a": {
+    "1": 1
+   },
+   "b": {
+    "2": 1
+   },
+   "page": {
+    "2": 1,
+    "3": 1
+   },
+   "q": {
+    "a b": 1,
+    "c": 1
+   },
+   "sort": {
+    "asc": 1,
+    "desc": 1
+   },
+   "utm_source": {
+    "x": 1
+   },
+   "x": {
+    "1": 1
+   }
+  },
+  "top_parameter_names": {
+   "a": 1,
+   "b": 1,
+   "page": 2,
+   "q": 1,
+   "sort": 2,
+   "utm_source": 1,
+   "x": 1
+  },
+  "total_parameterized_urls": 5
+ },
+ "semantic_categories": {
+  "administrative": {
+   "count": 2,
+   "percentage": 6.060606060606
+  },
+  "commerce": {
+   "count": 3,
+   "percentage": 9.090909090909
+  },
+  "content": {
+   "count": 2,
+   "percentage": 6.060606060606
+  },
+  "dominant_category": {
+   "count": 6,
+   "name": "user"
+  },
+  "information": {
+   "count": 1,
+   "percentage": 3.030303030303
+  },
+  "media": {
+   "count": 1,
+   "percentage": 3.030303030303
+  },
+  "search": {
+   "count": 1,
+   "percentage": 3.030303030303
+  },
+  "user": {
+   "count": 6,
+   "percentage": 18.181818181818
+  }
+ },
+ "seo_insights": {
+  "issues": [],
+  "recommendations": [],
+  "strengths": [
+   "Top keyword: 'very' appears 4 times",
+   "Good URL diversity"
+  ]
+ },
+ "template_extraction": {
+  "diversity_level": "high",
+  "template_diversity": 0.878787878788,
+  "top_templates": [
+   {
+    "count": 3,
+    "percentage": 9.090909090909,
+    "template": "/api/v{num}/users/{num}"
+   },
+   {
+    "count": 2,
+    "percentage": 6.060606060606,
+    "template": "/"
+   },
+   {
+    "count": 2,
+    "percentage": 6.060606060606,
+    "template": "/products/shoes/{num}/"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/a"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/a/b/"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/a/b/c.html"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/Path/Index.PHP"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/blog/{num}/{num}/hello-world"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/blog/{num}/{num}/second-post"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/docs/guide/intro.pdf"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/admin/login"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/index.html"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/pfad/seite"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/straße/café"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/search"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/a/b/~user/✓"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/./a/../b//c/"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/dashboard/stats"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/products/hats/{num}/"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/page"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/pub/data.tar.gz"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/very/deep/path/with/many/segments/that/go/on/and/on/file.json"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/a-very-long-slug-that-repeats-a-very-long-slug-that-repeats-a-very-long-slug"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/{num}/{num}/{num}/"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/uuid/{num}e{num}-e{num}b-{num}d{num}-a{num}-{num}/view"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/missing-everything"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/isolated"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/x"
+   },
+   {
+    "count": 1,
+    "percentage": 3.030303030303,
+    "template": "/y"
+   }
+  ],
+  "total_unique_templates": 29
+ },
+ "url_quality": {
+  "metrics": {
+   "has_numbers": 11,
+   "has_underscores": 0,
+   "has_uppercase": 2,
+   "keyword_rich": 19,
+   "optimal_depth": 20,
+   "optimal_length": 33,
+   "too_deep": 1,
+   "too_long": 0,
+   "too_short": 0
+  },
+  "quality_grade": "C",
+  "quality_score": 71.212121212121
+ },
+ "vocabulary": {
+  "top_tokens": {
+   "admin": 1,
+   "api": 3,
+   "b": 1,
+   "blog": 2,
+   "caf": 1,
+   "d": 1,
+   "dashboard": 1,
+   "data": 1,
+   "deep": 1,
+   "docs": 1,
+   "e": 3,
+   "everything": 1,
+   "file": 1,
+   "go": 1,
+   "guide": 1,
+   "gz": 1,
+   "hats": 1,
+   "hello": 1,
+   "intro": 1,
+   "isolated": 1,
+   "json": 1,
+   "login": 1,
+   "long": 3,
+   "many": 1,
+   "missing": 1,
+   "path": 2,
+   "pdf": 1,
+   "pfad": 1,
+   "post": 1,
+   "products": 3,
+   "pub": 1,
+   "repeats": 2,
+   "search": 1,
+   "second": 1,
+   "segments": 1,
+   "seite": 1,
+   "shoes": 2,
+   "slug": 3,
+   "stats": 1,
+   "stra": 1,
+   "tar": 1,
+   "user": 1,
+   "users": 3,
+   "uuid": 1,
+   "v": 3,
+   "very": 4,
+   "view": 1,
+   "world": 1
+  },
+  "total_tokens": 69,
+  "type_token_ratio": 0.695652173913,
+  "unique_tokens": 48,
+  "vocabulary_diversity": "high"
+ }
+}

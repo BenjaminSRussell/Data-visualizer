@@ -1,0 +1,65 @@
+{
+ "count_fragments": {
+  "fragment_distribution": {},
+  "fragment_percentage": 0.0,
+  "total_urls": 1,
+  "unique_fragments": 0,
+  "urls_with_fragments": 0
+ },
+ "depth_distribution": {
+  "average": 1.0,
+  "distribution": {
+   "1": 1
+  },
+  "max": 1,
+  "min": 1,
+  "total_urls": 1
+ },
+ "pairs": [
+  {
+   "a": "https://example.com/only",
+   "b": "https://example.com/only",
+   "internal": true,
+   "resolved": "https://example.com/only",
+   "resolved_abs": "https://example.com/root",
+   "resolved_base": "https://example.com/rel/p",
+   "resolved_frag": null,
+   "resolved_mail": "mailto:a@b.c",
+   "resolved_proto": "https://h.test/p",
+   "resolved_rel": "https://example.com/x/y?z=1#f",
+   "same_domain": true
+  }
+ ],
+ "per_url": {
+  "https://example.com/only": {
+   "base_url": "https://example.com",
+   "components": {
+    "fragment": "",
+    "has_auth": false,
+    "has_fragment": false,
+    "has_port": false,
+    "has_query": false,
+    "hostname": "example.com",
+    "netloc": "example.com",
+    "password": null,
+    "path": "/only",
+    "path_depth": 1,
+    "path_segments": [
+     "only"
+    ],
+    "port": null,
+    "query": "",
+    "scheme": "https",
+    "username": null
+   },
+   "file_extension": null,
+   "fragment": null,
+   "path_depth": 1,
+   "path_length": 5,
+   "path_segments": [
+    "only"
+   ],
+   "query_param_count": 0
+  }
+ }
+}

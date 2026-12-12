@@ -1,0 +1,161 @@
+{
+ "authentication": {
+  "security_concern": false,
+  "unique_usernames": 0,
+  "urls_with_auth": 0,
+  "usernames": {}
+ },
+ "data_extraction": {
+  "date_count": 0,
+  "numeric_id_count": 0,
+  "top_dates": {},
+  "top_ids": {},
+  "unique_dates": 0,
+  "unique_uuids": 0,
+  "uuid_count": 0
+ },
+ "encoding_analysis": {
+  "encoding_counts": {},
+  "encoding_types_found": [],
+  "examples": {}
+ },
+ "extension_analysis": {
+  "categorized_extensions": {},
+  "extension_distribution": {},
+  "most_common": null,
+  "total_with_extension": 0,
+  "unique_extensions": 0
+ },
+ "fragment_analysis": {
+  "anchor_links": 2,
+  "client_side_routes": 0,
+  "fragment_distribution": {
+   "a": 1,
+   "x": 1
+  },
+  "other_fragments": 0,
+  "top_fragments": [
+   "a",
+   "x"
+  ],
+  "total_urls_with_fragments": 2,
+  "unique_fragments": 2
+ },
+ "host_analysis": {
+  "domain_count": 1,
+  "host_distribution": {
+   "example.com": 9
+  },
+  "ip_addresses": [],
+  "localhost_count": 0,
+  "most_common_host": [
+   "example.com",
+   9
+  ],
+  "total_unique_hosts": 1
+ },
+ "parameter_analysis": {
+  "parameter_statistics": {
+   "a": {
+    "most_common_value": [
+     "1",
+     2
+    ],
+    "occurrences": 2,
+    "sample_values": [
+     "1"
+    ],
+    "unique_values": 1
+   },
+   "b": {
+    "most_common_value": [
+     "2",
+     2
+    ],
+    "occurrences": 2,
+    "sample_values": [
+     "2"
+    ],
+    "unique_values": 1
+   },
+   "utm_campaign": {
+    "most_common_value": [
+     "z",
+     1
+    ],
+    "occurrences": 1,
+    "sample_values": [
+     "z"
+    ],
+    "unique_values": 1
+   }
+  },
+  "parameters_by_frequency": [
+   "a",
+   "b",
+   "utm_campaign"
+  ],
+  "total_unique_parameters": 3
+ },
+ "path_analysis": {
+  "avg_depth": 1.0,
+  "avg_path_length": 2.111111111111,
+  "depth_distribution": {
+   "1": 9
+  },
+  "empty_paths": 0,
+  "max_depth": 1,
+  "top_path_segments": {
+   "p": 4,
+   "q": 4,
+   "r": 1
+  },
+  "total_paths": 9,
+  "trailing_slash_count": 1,
+  "trailing_slash_percent": 11.111111111111,
+  "unique_segments": 3
+ },
+ "port_analysis": {
+  "non_standard_ports": [],
+  "port_distribution": {},
+  "port_purposes": {},
+  "unique_ports": 0,
+  "urls_with_explicit_port": 0
+ },
+ "scheme_analysis": {
+  "insecure_count": 0,
+  "most_common": [
+   "https",
+   9
+  ],
+  "scheme_distribution": {
+   "https": 9
+  },
+  "secure_count": 9,
+  "security_ratio": 1.0,
+  "total_schemes": 1
+ },
+ "special_character_analysis": {
+  "character_distribution": {
+   "#": 2,
+   "&": 2,
+   ":": 9,
+   "?": 3
+  },
+  "total_special_chars": 16,
+  "unique_special_chars": 4,
+  "unusual_chars": []
+ },
+ "url_structure_patterns": {
+  "top_structures": {
+   "https://HOST/PATH[1]": 4,
+   "https://HOST/PATH[1]/FRAGMENT": 2,
+   "https://HOST/PATH[1]/QUERY": 3
+  },
+  "total_structure_patterns": 3,
+  "urls_with_auth": 0,
+  "urls_with_fragment": 2,
+  "urls_with_port": 0,
+  "urls_with_query": 3
+ }
+}

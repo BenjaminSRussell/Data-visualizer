@@ -1,0 +1,273 @@
+{
+ "anomalies": {
+  "depth_outliers": {
+   "count": 0,
+   "examples": [],
+   "lower_bound": -0.5,
+   "percentage": 0.0,
+   "upper_bound": 1.5
+  },
+  "link_count_outliers": {
+   "count": 0,
+   "examples": [],
+   "lower_bound": -0.5,
+   "percentage": 0.0,
+   "upper_bound": 1.5
+  },
+  "path_length_outliers": {
+   "count": 0,
+   "examples": [],
+   "lower_bound": 0.5,
+   "percentage": 0.0,
+   "upper_bound": 2.5
+  }
+ },
+ "content_analysis": {
+  "content_types": {
+   "text/html": 2
+  },
+  "status_codes": {
+   "200": 2
+  },
+  "success_rate": 100.0
+ },
+ "correlations": {
+  "depth_vs_link_count": {
+   "correlation": -1.0,
+   "interpretation": "very strong negative correlation",
+   "p_value": 1.0,
+   "significant": false
+  },
+  "depth_vs_path_length": {
+   "correlation": 1.0,
+   "interpretation": "very strong positive correlation",
+   "p_value": 1.0,
+   "significant": false
+  },
+  "path_length_vs_link_count": {
+   "correlation": -1.0,
+   "interpretation": "very strong negative correlation",
+   "p_value": 1.0,
+   "significant": false
+  }
+ },
+ "depth_analysis": {
+  "0": {
+   "avg_links": 1.0,
+   "avg_path_length": 1.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  },
+  "1": {
+   "avg_links": 0.0,
+   "avg_path_length": 2.0,
+   "count": 1,
+   "fragment_percentage": 0.0,
+   "has_fragment": 0,
+   "has_query": 0,
+   "query_percentage": 0.0
+  }
+ },
+ "distributions": {
+  "depth_distribution": {
+   "0": 1,
+   "1": 1
+  },
+  "depth_histogram": {
+   "bins": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+   ],
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "name": "Depth"
+  },
+  "link_count_histogram": {
+   "bins": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+   ],
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "name": "Link Count"
+  },
+  "path_length_histogram": {
+   "bins": [
+    1.0,
+    1.05,
+    1.1,
+    1.15,
+    1.2,
+    1.25,
+    1.3,
+    1.35,
+    1.4,
+    1.45,
+    1.5,
+    1.55,
+    1.6,
+    1.65,
+    1.7,
+    1.75,
+    1.8,
+    1.85,
+    1.9,
+    1.95,
+    2.0
+   ],
+   "counts": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "name": "Path Length"
+  }
+ },
+ "link_analysis": {
+  "dead_end_pages": {
+   "count": 1,
+   "percentage": 50.0
+  },
+  "hub_pages": {
+   "count": 1,
+   "examples": [
+    {
+     "link_count": 1,
+     "url": "https://example.com/"
+    }
+   ],
+   "threshold": 0.95
+  }
+ },
+ "summary_stats": {
+  "depth_count": 2,
+  "depth_max": 1.0,
+  "depth_mean": 0.5,
+  "depth_median": 0.5,
+  "depth_min": 0.0,
+  "depth_q25": 0.25,
+  "depth_q75": 0.75,
+  "depth_std": 0.5,
+  "outbound_links_count": 2,
+  "outbound_links_max": 1.0,
+  "outbound_links_mean": 0.5,
+  "outbound_links_median": 0.5,
+  "outbound_links_min": 0.0,
+  "outbound_links_q25": 0.25,
+  "outbound_links_q75": 0.75,
+  "outbound_links_std": 0.5,
+  "path_length_count": 2,
+  "path_length_max": 2.0,
+  "path_length_mean": 1.5,
+  "path_length_median": 1.5,
+  "path_length_min": 1.0,
+  "path_length_q25": 1.25,
+  "path_length_q75": 1.75,
+  "path_length_std": 0.5,
+  "query_params_count": 2,
+  "query_params_max": 0.0,
+  "query_params_mean": 0.0,
+  "query_params_median": 0.0,
+  "query_params_min": 0.0,
+  "query_params_q25": 0.0,
+  "query_params_q75": 0.0,
+  "query_params_std": 0.0,
+  "total_urls": 2
+ },
+ "temporal_patterns": {
+  "available": true,
+  "discovery_rate": 2.0,
+  "discovery_timeline": {
+   "0": 1,
+   "10": 1
+  },
+  "first_discovered": 1700000000,
+  "last_discovered": 1700000001,
+  "time_span_seconds": 1
+ },
+ "url_health": {
+  "depth_score": 0.0,
+  "fragment_score": 100.0,
+  "health_grade": "F",
+  "overall_health": 30.0,
+  "url_length_score": 0.0
+ }
+}

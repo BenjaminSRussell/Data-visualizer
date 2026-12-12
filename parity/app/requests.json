@@ -1,0 +1,859 @@
+[
+ {
+  "name": "open",
+  "env": {
+   "UI_AUTH_TOKEN": null,
+   "AUTH_DISABLED": false
+  },
+  "requests": [
+   {
+    "id": "ui_index",
+    "method": "GET",
+    "path": "/"
+   },
+   {
+    "id": "ui_datasets_explorer",
+    "method": "GET",
+    "path": "/datasets-explorer"
+   },
+   {
+    "id": "ui_url_explorer",
+    "method": "GET",
+    "path": "/url-explorer"
+   },
+   {
+    "id": "ui_patterns",
+    "method": "GET",
+    "path": "/patterns"
+   },
+   {
+    "id": "ui_domains",
+    "method": "GET",
+    "path": "/domains"
+   },
+   {
+    "id": "ui_sessions",
+    "method": "GET",
+    "path": "/sessions"
+   },
+   {
+    "id": "ui_404_page",
+    "method": "GET",
+    "path": "/no-such-page"
+   },
+   {
+    "id": "static_missing",
+    "method": "GET",
+    "path": "/static/missing.css"
+   },
+   {
+    "id": "docs",
+    "method": "GET",
+    "path": "/docs",
+    "skip_body": true
+   },
+   {
+    "id": "redoc",
+    "method": "GET",
+    "path": "/redoc",
+    "skip_body": true
+   },
+   {
+    "id": "openapi",
+    "method": "GET",
+    "path": "/openapi.json",
+    "skip_body": true
+   },
+   {
+    "id": "api_root",
+    "method": "GET",
+    "path": "/api/"
+   },
+   {
+    "id": "api_root_noslash",
+    "method": "GET",
+    "path": "/api"
+   },
+   {
+    "id": "ds_list_slash",
+    "method": "GET",
+    "path": "/api/datasets/"
+   },
+   {
+    "id": "api_health",
+    "method": "GET",
+    "path": "/api/health"
+   },
+   {
+    "id": "api_health_post",
+    "method": "POST",
+    "path": "/api/health"
+   },
+   {
+    "id": "api_stats",
+    "method": "GET",
+    "path": "/api/stats"
+   },
+   {
+    "id": "api_unknown",
+    "method": "GET",
+    "path": "/api/nope"
+   },
+   {
+    "id": "ds_list",
+    "method": "GET",
+    "path": "/api/datasets"
+   },
+   {
+    "id": "ds_list_refresh",
+    "method": "GET",
+    "path": "/api/datasets?refresh=true"
+   },
+   {
+    "id": "ds_list_refresh_bad",
+    "method": "GET",
+    "path": "/api/datasets?refresh=maybe"
+   },
+   {
+    "id": "ds_urls",
+    "method": "GET",
+    "path": "/api/datasets/urls"
+   },
+   {
+    "id": "ds_urls_page",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=2&offset=1"
+   },
+   {
+    "id": "ds_urls_last_page",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=3&offset=4"
+   },
+   {
+    "id": "ds_limit_zero",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=0"
+   },
+   {
+    "id": "ds_limit_big",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=10001"
+   },
+   {
+    "id": "ds_limit_max",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=10000"
+   },
+   {
+    "id": "ds_limit_abc",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=abc"
+   },
+   {
+    "id": "ds_offset_neg",
+    "method": "GET",
+    "path": "/api/datasets/urls?offset=-1"
+   },
+   {
+    "id": "ds_multi_err",
+    "method": "GET",
+    "path": "/api/datasets/urls?limit=0&offset=-5"
+   },
+   {
+    "id": "ds_unknown",
+    "method": "GET",
+    "path": "/api/datasets/nope"
+   },
+   {
+    "id": "ds_classifications",
+    "method": "GET",
+    "path": "/api/datasets/classifications"
+   },
+   {
+    "id": "ds_page_metadata",
+    "method": "GET",
+    "path": "/api/datasets/page_metadata"
+   },
+   {
+    "id": "ds_patterns",
+    "method": "GET",
+    "path": "/api/datasets/patterns"
+   },
+   {
+    "id": "ds_crawl_sessions",
+    "method": "GET",
+    "path": "/api/datasets/crawl_sessions"
+   },
+   {
+    "id": "ds_schema_migrations",
+    "method": "GET",
+    "path": "/api/datasets/schema_migrations"
+   },
+   {
+    "id": "ds_categories_empty",
+    "method": "GET",
+    "path": "/api/datasets/categories"
+   },
+   {
+    "id": "ds_urls_by_domain",
+    "method": "GET",
+    "path": "/api/datasets/urls_by_domain"
+   },
+   {
+    "id": "ds_classifications_with_urls",
+    "method": "GET",
+    "path": "/api/datasets/classifications_with_urls"
+   },
+   {
+    "id": "ds_page_metadata_with_urls",
+    "method": "GET",
+    "path": "/api/datasets/page_metadata_with_urls"
+   },
+   {
+    "id": "ds_domain_statistics",
+    "method": "GET",
+    "path": "/api/datasets/domain_statistics"
+   },
+   {
+    "id": "ds_content_types",
+    "method": "GET",
+    "path": "/api/datasets/content_types_distribution"
+   },
+   {
+    "id": "ds_status_codes",
+    "method": "GET",
+    "path": "/api/datasets/status_codes_distribution"
+   },
+   {
+    "id": "ds_upper_case_name",
+    "method": "GET",
+    "path": "/api/datasets/URLS"
+   },
+   {
+    "id": "ds_sql_injection_name",
+    "method": "GET",
+    "path": "/api/datasets/urls;drop"
+   },
+   {
+    "id": "csv_urls",
+    "method": "GET",
+    "path": "/api/datasets/urls.csv"
+   },
+   {
+    "id": "csv_urls_page",
+    "method": "GET",
+    "path": "/api/datasets/urls.csv?limit=2&offset=1"
+   },
+   {
+    "id": "csv_limit_zero",
+    "method": "GET",
+    "path": "/api/datasets/urls.csv?limit=0"
+   },
+   {
+    "id": "csv_limit_big",
+    "method": "GET",
+    "path": "/api/datasets/urls.csv?limit=50001"
+   },
+   {
+    "id": "csv_unknown",
+    "method": "GET",
+    "path": "/api/datasets/nope.csv"
+   },
+   {
+    "id": "csv_empty",
+    "method": "GET",
+    "path": "/api/datasets/categories.csv"
+   },
+   {
+    "id": "csv_urls_by_domain",
+    "method": "GET",
+    "path": "/api/datasets/urls_by_domain.csv"
+   },
+   {
+    "id": "csv_page_metadata_with_urls",
+    "method": "GET",
+    "path": "/api/datasets/page_metadata_with_urls.csv"
+   },
+   {
+    "id": "urls_list",
+    "method": "GET",
+    "path": "/api/urls"
+   },
+   {
+    "id": "urls_domain",
+    "method": "GET",
+    "path": "/api/urls?domain=a.example"
+   },
+   {
+    "id": "urls_status",
+    "method": "GET",
+    "path": "/api/urls?status_code=404"
+   },
+   {
+    "id": "urls_domain_status",
+    "method": "GET",
+    "path": "/api/urls?domain=b.example&status_code=200"
+   },
+   {
+    "id": "urls_page",
+    "method": "GET",
+    "path": "/api/urls?limit=2&offset=2"
+   },
+   {
+    "id": "urls_no_match",
+    "method": "GET",
+    "path": "/api/urls?domain=zzz"
+   },
+   {
+    "id": "urls_limit_500",
+    "method": "GET",
+    "path": "/api/urls?limit=500"
+   },
+   {
+    "id": "urls_limit_501",
+    "method": "GET",
+    "path": "/api/urls?limit=501"
+   },
+   {
+    "id": "urls_status_99",
+    "method": "GET",
+    "path": "/api/urls?status_code=99"
+   },
+   {
+    "id": "urls_status_600",
+    "method": "GET",
+    "path": "/api/urls?status_code=600"
+   },
+   {
+    "id": "urls_status_abc",
+    "method": "GET",
+    "path": "/api/urls?status_code=abc"
+   },
+   {
+    "id": "urls_domain_long",
+    "method": "GET",
+    "path": "/api/urls?domain=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   },
+   {
+    "id": "url_1",
+    "method": "GET",
+    "path": "/api/urls/1"
+   },
+   {
+    "id": "url_4",
+    "method": "GET",
+    "path": "/api/urls/4"
+   },
+   {
+    "id": "url_7",
+    "method": "GET",
+    "path": "/api/urls/7"
+   },
+   {
+    "id": "url_999",
+    "method": "GET",
+    "path": "/api/urls/999"
+   },
+   {
+    "id": "url_0",
+    "method": "GET",
+    "path": "/api/urls/0"
+   },
+   {
+    "id": "url_abc",
+    "method": "GET",
+    "path": "/api/urls/abc"
+   },
+   {
+    "id": "domains",
+    "method": "GET",
+    "path": "/api/domains"
+   },
+   {
+    "id": "domains_page",
+    "method": "GET",
+    "path": "/api/domains?limit=1&offset=1"
+   },
+   {
+    "id": "domains_limit_0",
+    "method": "GET",
+    "path": "/api/domains?limit=0"
+   },
+   {
+    "id": "pattern_types",
+    "method": "GET",
+    "path": "/api/pattern-types"
+   },
+   {
+    "id": "patterns",
+    "method": "GET",
+    "path": "/api/patterns"
+   },
+   {
+    "id": "patterns_type",
+    "method": "GET",
+    "path": "/api/patterns?pattern_type=path"
+   },
+   {
+    "id": "patterns_page",
+    "method": "GET",
+    "path": "/api/patterns?limit=2&offset=1"
+   },
+   {
+    "id": "patterns_type_long",
+    "method": "GET",
+    "path": "/api/patterns?pattern_type=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   {
+    "id": "sessions",
+    "method": "GET",
+    "path": "/api/sessions"
+   },
+   {
+    "id": "sessions_status",
+    "method": "GET",
+    "path": "/api/sessions?status=completed"
+   },
+   {
+    "id": "sessions_page",
+    "method": "GET",
+    "path": "/api/sessions?limit=1&offset=1"
+   },
+   {
+    "id": "registry",
+    "method": "GET",
+    "path": "/api/registry"
+   },
+   {
+    "id": "fresh_1",
+    "method": "POST",
+    "path": "/api/freshness/check"
+   },
+   {
+    "id": "fresh_2",
+    "method": "POST",
+    "path": "/api/freshness/check"
+   },
+   {
+    "id": "registry_register",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": {
+     "name": "ds3",
+     "source_uri": "s3://x/3",
+     "row_count": 7,
+     "schema_hash": "h",
+     "sla_hours": 1
+    }
+   },
+   {
+    "id": "registry_register_update",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": {
+     "name": "old_ds",
+     "row_count": "12"
+    }
+   },
+   {
+    "id": "registry_register_noname",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": {
+     "source_uri": "x"
+    }
+   },
+   {
+    "id": "registry_register_list",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "registry_register_nobody",
+    "method": "POST",
+    "path": "/api/registry/register"
+   },
+   {
+    "id": "registry_register_badrows",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": {
+     "name": "z",
+     "row_count": "abc"
+    }
+   },
+   {
+    "id": "registry_after",
+    "method": "GET",
+    "path": "/api/registry"
+   },
+   {
+    "id": "fresh_3",
+    "method": "POST",
+    "path": "/api/freshness/check"
+   },
+   {
+    "id": "dashboards",
+    "method": "GET",
+    "path": "/api/dashboards"
+   },
+   {
+    "id": "dashboards_post",
+    "method": "POST",
+    "path": "/api/dashboards",
+    "json": {
+     "name": "d3",
+     "layout_json": {
+      "a": [
+       1,
+       2
+      ]
+     },
+     "owner": "bob"
+    }
+   },
+   {
+    "id": "dashboards_post_defaults",
+    "method": "POST",
+    "path": "/api/dashboards",
+    "json": {
+     "name": "d4"
+    },
+    "sleep": 1.1
+   },
+   {
+    "id": "dashboards_post_noname",
+    "method": "POST",
+    "path": "/api/dashboards",
+    "json": {
+     "layout_json": {}
+    }
+   },
+   {
+    "id": "dashboards_post_badlayout",
+    "method": "POST",
+    "path": "/api/dashboards",
+    "json": {
+     "name": "x",
+     "layout_json": [
+      1
+     ]
+    }
+   },
+   {
+    "id": "dashboards_post_badjson",
+    "method": "POST",
+    "path": "/api/dashboards",
+    "body": "{not json",
+    "headers": {
+     "content-type": "application/json"
+    },
+    "status_only": true
+   },
+   {
+    "id": "dashboards_after",
+    "method": "GET",
+    "path": "/api/dashboards"
+   },
+   {
+    "id": "sq_list",
+    "method": "GET",
+    "path": "/api/saved-queries"
+   },
+   {
+    "id": "sq_create",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q3",
+     "sql": "  SELECT domain FROM urls ORDER BY id;  "
+    }
+   },
+   {
+    "id": "sq_create_empty",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q",
+     "sql": "   "
+    }
+   },
+   {
+    "id": "sq_create_drop",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q",
+     "sql": "select 1 where x = 1 drop table"
+    }
+   },
+   {
+    "id": "sq_create_comment",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q",
+     "sql": "select 1;-- x"
+    }
+   },
+   {
+    "id": "sq_create_multi",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q",
+     "sql": "select 1; select 2"
+    }
+   },
+   {
+    "id": "sq_create_delete_nospace",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q",
+     "sql": "DELETE FROM urls"
+    }
+   },
+   {
+    "id": "sq_create_missing",
+    "method": "POST",
+    "path": "/api/saved-queries",
+    "json": {
+     "name": "q"
+    }
+   },
+   {
+    "id": "sq_list_after",
+    "method": "GET",
+    "path": "/api/saved-queries"
+   },
+   {
+    "id": "sq_run_1",
+    "method": "POST",
+    "path": "/api/saved-queries/1/run"
+   },
+   {
+    "id": "sq_run_2_nonselect",
+    "method": "POST",
+    "path": "/api/saved-queries/2/run"
+   },
+   {
+    "id": "sq_run_3",
+    "method": "POST",
+    "path": "/api/saved-queries/3/run"
+   },
+   {
+    "id": "sq_run_404",
+    "method": "POST",
+    "path": "/api/saved-queries/999/run"
+   },
+   {
+    "id": "sq_run_abc",
+    "method": "POST",
+    "path": "/api/saved-queries/abc/run"
+   },
+   {
+    "id": "fresh_get",
+    "method": "GET",
+    "path": "/api/freshness/check"
+   },
+   {
+    "id": "cors_preflight",
+    "method": "OPTIONS",
+    "path": "/api/stats",
+    "headers": {
+     "origin": "http://localhost:8000",
+     "access-control-request-method": "GET"
+    }
+   },
+   {
+    "id": "cors_simple",
+    "method": "GET",
+    "path": "/api/health",
+    "headers": {
+     "origin": "http://localhost"
+    }
+   },
+   {
+    "id": "cors_bad_origin",
+    "method": "GET",
+    "path": "/api/health",
+    "headers": {
+     "origin": "http://evil.example"
+    }
+   },
+   {
+    "id": "bad_host",
+    "method": "GET",
+    "path": "/api/health",
+    "headers": {
+     "host": "evil.example"
+    }
+   }
+  ]
+ },
+ {
+  "name": "token",
+  "env": {
+   "UI_AUTH_TOKEN": "s3cret-token",
+   "AUTH_DISABLED": false
+  },
+  "requests": [
+   {
+    "id": "tok_none_stats",
+    "method": "GET",
+    "path": "/api/stats"
+   },
+   {
+    "id": "tok_none_ui",
+    "method": "GET",
+    "path": "/"
+   },
+   {
+    "id": "tok_none_static",
+    "method": "GET",
+    "path": "/static/x.css"
+   },
+   {
+    "id": "tok_none_unknown",
+    "method": "GET",
+    "path": "/api/nope"
+   },
+   {
+    "id": "tok_health_exempt",
+    "method": "GET",
+    "path": "/api/health"
+   },
+   {
+    "id": "tok_health_suffix",
+    "method": "GET",
+    "path": "/anything/health"
+   },
+   {
+    "id": "tok_api_health_slash",
+    "method": "GET",
+    "path": "/api/health/"
+   },
+   {
+    "id": "tok_bearer_ok",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "authorization": "Bearer s3cret-token"
+    }
+   },
+   {
+    "id": "tok_bearer_lower",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "authorization": "bearer s3cret-token"
+    }
+   },
+   {
+    "id": "tok_bearer_wrong",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "authorization": "Bearer nope"
+    }
+   },
+   {
+    "id": "tok_bearer_empty",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "authorization": "Bearer"
+    }
+   },
+   {
+    "id": "tok_basic",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "authorization": "Basic s3cret-token"
+    }
+   },
+   {
+    "id": "tok_header_ok",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "x-api-token": "s3cret-token"
+    }
+   },
+   {
+    "id": "tok_header_wrong",
+    "method": "GET",
+    "path": "/api/stats",
+    "headers": {
+     "x-api-token": "nope"
+    }
+   },
+   {
+    "id": "tok_ui_ok",
+    "method": "GET",
+    "path": "/domains",
+    "headers": {
+     "x-api-token": "s3cret-token"
+    }
+   },
+   {
+    "id": "tok_post_none",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": {
+     "name": "t"
+    }
+   },
+   {
+    "id": "tok_post_ok",
+    "method": "POST",
+    "path": "/api/registry/register",
+    "json": {
+     "name": "t"
+    },
+    "headers": {
+     "x-api-token": "s3cret-token"
+    }
+   },
+   {
+    "id": "tok_preflight",
+    "method": "OPTIONS",
+    "path": "/api/stats",
+    "headers": {
+     "origin": "http://localhost",
+     "access-control-request-method": "GET"
+    }
+   }
+  ]
+ },
+ {
+  "name": "disabled",
+  "env": {
+   "UI_AUTH_TOKEN": "s3cret-token",
+   "AUTH_DISABLED": true
+  },
+  "requests": [
+   {
+    "id": "dis_stats",
+    "method": "GET",
+    "path": "/api/stats"
+   },
+   {
+    "id": "dis_ui",
+    "method": "GET",
+    "path": "/"
+   },
+   {
+    "id": "dis_health",
+    "method": "GET",
+    "path": "/api/health"
+   }
+  ]
+ }
+]

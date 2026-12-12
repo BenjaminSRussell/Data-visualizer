@@ -1,0 +1,467 @@
+[
+ {
+  "file": "analyzer_statistical__sample.json",
+  "fixture": "sample",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__sample.json",
+  "fixture": "sample",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__sample.json",
+  "fixture": "sample",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__sample.json",
+  "fixture": "sample",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__sample.json",
+  "fixture": "sample",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__sample.json",
+  "fixture": "sample",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__sample.json",
+  "fixture": "sample",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__sample.json",
+  "fixture": "sample",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__sample.json",
+  "fixture": "sample",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__sample.json",
+  "fixture": "sample",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__sample.json",
+  "fixture": "sample",
+  "module": "url_components"
+ },
+ {
+  "file": "analyzer_statistical__edge.json",
+  "fixture": "edge",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__edge.json",
+  "fixture": "edge",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__edge.json",
+  "fixture": "edge",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__edge.json",
+  "fixture": "edge",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__edge.json",
+  "fixture": "edge",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__edge.json",
+  "fixture": "edge",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__edge.json",
+  "fixture": "edge",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__edge.json",
+  "fixture": "edge",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__edge.json",
+  "fixture": "edge",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__edge.json",
+  "fixture": "edge",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__edge.json",
+  "fixture": "edge",
+  "module": "url_components"
+ },
+ {
+  "file": "analyzer_statistical__dups.json",
+  "fixture": "dups",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__dups.json",
+  "fixture": "dups",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__dups.json",
+  "fixture": "dups",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__dups.json",
+  "fixture": "dups",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__dups.json",
+  "fixture": "dups",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__dups.json",
+  "fixture": "dups",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__dups.json",
+  "fixture": "dups",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__dups.json",
+  "fixture": "dups",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__dups.json",
+  "fixture": "dups",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__dups.json",
+  "fixture": "dups",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__dups.json",
+  "fixture": "dups",
+  "module": "url_components"
+ },
+ {
+  "file": "analyzer_statistical__one.json",
+  "fixture": "one",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__one.json",
+  "fixture": "one",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__one.json",
+  "fixture": "one",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__one.json",
+  "fixture": "one",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__one.json",
+  "fixture": "one",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__one.json",
+  "fixture": "one",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__one.json",
+  "fixture": "one",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__one.json",
+  "fixture": "one",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__one.json",
+  "fixture": "one",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__one.json",
+  "fixture": "one",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__one.json",
+  "fixture": "one",
+  "module": "url_components"
+ },
+ {
+  "file": "analyzer_statistical__two.json",
+  "fixture": "two",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__two.json",
+  "fixture": "two",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__two.json",
+  "fixture": "two",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__two.json",
+  "fixture": "two",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__two.json",
+  "fixture": "two",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__two.json",
+  "fixture": "two",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__two.json",
+  "fixture": "two",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__two.json",
+  "fixture": "two",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__two.json",
+  "fixture": "two",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__two.json",
+  "fixture": "two",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__two.json",
+  "fixture": "two",
+  "module": "url_components"
+ },
+ {
+  "file": "analyzer_statistical__empty.json",
+  "fixture": "empty",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__empty.json",
+  "fixture": "empty",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__empty.json",
+  "fixture": "empty",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__empty.json",
+  "fixture": "empty",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__empty.json",
+  "fixture": "empty",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__empty.json",
+  "fixture": "empty",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__empty.json",
+  "fixture": "empty",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__empty.json",
+  "fixture": "empty",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__empty.json",
+  "fixture": "empty",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__empty.json",
+  "fixture": "empty",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__empty.json",
+  "fixture": "empty",
+  "module": "url_components"
+ },
+ {
+  "file": "analyzer_statistical__hostile.json",
+  "fixture": "hostile",
+  "module": "analyzer_statistical"
+ },
+ {
+  "file": "analyzer_network__hostile.json",
+  "fixture": "hostile",
+  "module": "analyzer_network"
+ },
+ {
+  "file": "analyzer_semantic_path__hostile.json",
+  "fixture": "hostile",
+  "module": "analyzer_semantic_path"
+ },
+ {
+  "file": "analyzer_pathway__hostile.json",
+  "fixture": "hostile",
+  "module": "analyzer_pathway"
+ },
+ {
+  "file": "analyzer_subdomain__hostile.json",
+  "fixture": "hostile",
+  "module": "analyzer_subdomain"
+ },
+ {
+  "file": "analyzer_url_components__hostile.json",
+  "fixture": "hostile",
+  "module": "analyzer_url_components"
+ },
+ {
+  "file": "pattern_recognition__hostile.json",
+  "fixture": "hostile",
+  "module": "pattern_recognition"
+ },
+ {
+  "file": "general_metrics__hostile.json",
+  "fixture": "hostile",
+  "module": "general_metrics"
+ },
+ {
+  "file": "url_normalizer__hostile.json",
+  "fixture": "hostile",
+  "module": "url_normalizer"
+ },
+ {
+  "file": "url_utilities__hostile.json",
+  "fixture": "hostile",
+  "module": "url_utilities"
+ },
+ {
+  "file": "url_components__hostile.json",
+  "fixture": "hostile",
+  "module": "url_components"
+ },
+ {
+  "file": "load_urls__sample.json",
+  "fixture": "sample",
+  "module": "load_urls"
+ },
+ {
+  "file": "load_urls__edge.json",
+  "fixture": "edge",
+  "module": "load_urls"
+ },
+ {
+  "file": "load_urls__mixed_entries.json",
+  "fixture": "mixed_entries",
+  "module": "load_urls"
+ },
+ {
+  "file": "load_urls__empty.json",
+  "fixture": "empty",
+  "module": "load_urls"
+ },
+ {
+  "file": "load_urls__invalid_json.json",
+  "fixture": "invalid_json",
+  "module": "load_urls"
+ },
+ {
+  "file": "load_urls__hostile.json",
+  "fixture": "hostile",
+  "module": "load_urls"
+ },
+ {
+  "file": "load_urls__missing_file.json",
+  "fixture": "missing_file",
+  "module": "load_urls"
+ },
+ {
+  "file": "data_validator__sample.json",
+  "fixture": "sample",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__valid_small.json",
+  "fixture": "valid_small",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__valid_dups.json",
+  "fixture": "valid_dups",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__invalid_schema.json",
+  "fixture": "invalid_schema",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__invalid_json.json",
+  "fixture": "invalid_json",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__slow.json",
+  "fixture": "slow",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__no_valid.json",
+  "fixture": "no_valid",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__dup_heavy.json",
+  "fixture": "dup_heavy",
+  "module": "data_validator"
+ },
+ {
+  "file": "data_validator__empty.json",
+  "fixture": "empty",
+  "module": "data_validator"
+ }
+]
