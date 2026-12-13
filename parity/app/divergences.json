@@ -7,5 +7,6 @@
   "csv_unknown": {"status": 404, "body": {"detail": "Dataset 'nope' not found"}},
   "url_999": {"status": 404, "body": {"detail": "URL with ID 999 not found"}},
   "sq_run_404": {"status": 404, "body": {"detail": "query not found"}},
-  "registry_register_badrows": {"status": 500, "body": {"error": "Internal server error occurred"}}
+  "registry_register_badrows": {"status": 500, "body": {"error": "Internal server error occurred"}},
+  "tok_health_suffix": {"status": 401, "body": {"detail": "Unauthorized"}}
 }

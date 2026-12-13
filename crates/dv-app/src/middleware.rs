@@ -30,7 +30,9 @@ pub fn is_authorized(
     if auth_disabled {
         return true;
     }
-    if path.ends_with("/health") || path.trim_end_matches('/').ends_with("/api/health") {
+    // Only the health probes are open. A suffix match would also open any dataset table or static
+    // file named "health" (for example /api/datasets/health).
+    if matches!(path.trim_end_matches('/'), "/health" | "/api/health") {
         return true;
     }
     let bearer_ok = authorization.to_lowercase().starts_with("bearer ")
@@ -189,8 +191,18 @@ mod tests {
         assert!(is_authorized(true, Some("t"), "/api/stats", "", ""));
         assert!(!is_authorized(false, Some("t"), "/api/stats", "", ""));
         assert!(is_authorized(false, Some("t"), "/api/health", "", ""));
-        assert!(is_authorized(false, Some("t"), "/x/health", "", ""));
+        assert!(is_authorized(false, Some("t"), "/health", "", ""));
         assert!(is_authorized(false, Some("t"), "/api/health/", "", ""));
+        // A table or file that merely ends in "health" is not a health probe.
+        assert!(!is_authorized(
+            false,
+            Some("t"),
+            "/api/datasets/health",
+            "",
+            ""
+        ));
+        assert!(!is_authorized(false, Some("t"), "/static/x/health", "", ""));
+        assert!(!is_authorized(false, Some("t"), "/x/api/health", "", ""));
         assert!(is_authorized(
             false,
             Some("t"),
