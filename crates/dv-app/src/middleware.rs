@@ -30,7 +30,8 @@ pub fn is_authorized(
     if auth_disabled {
         return true;
     }
-    if path.ends_with("/health") || path.trim_end_matches('/').ends_with("/api/health") {
+    // exact paths only: a suffix match also opened `/api/datasets/health` and `/static/<dir>/health`
+    if matches!(path, "/health" | "/api/health" | "/api/health/") {
         return true;
     }
     let bearer_ok = authorization.to_lowercase().starts_with("bearer ")
@@ -189,7 +190,16 @@ mod tests {
         assert!(is_authorized(true, Some("t"), "/api/stats", "", ""));
         assert!(!is_authorized(false, Some("t"), "/api/stats", "", ""));
         assert!(is_authorized(false, Some("t"), "/api/health", "", ""));
-        assert!(is_authorized(false, Some("t"), "/x/health", "", ""));
+        assert!(is_authorized(false, Some("t"), "/health", "", ""));
+        // only the health endpoint itself is open: a dataset table or a static file named `health` is not
+        for p in [
+            "/x/health",
+            "/api/datasets/health",
+            "/static/a/health",
+            "/x/api/health",
+        ] {
+            assert!(!is_authorized(false, Some("t"), p, "", ""), "{p}");
+        }
         assert!(is_authorized(false, Some("t"), "/api/health/", "", ""));
         assert!(is_authorized(
             false,

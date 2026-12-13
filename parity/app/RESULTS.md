@@ -124,7 +124,7 @@
 | token | tok_none_static | GET /static/x.css | 401 | PASS |
 | token | tok_none_unknown | GET /api/nope | 401 | PASS |
 | token | tok_health_exempt | GET /api/health | 200 | PASS |
-| token | tok_health_suffix | GET /anything/health | 404 | PASS |
+| token | tok_health_suffix | GET /anything/health | 404 | DIVERGE (intended) |
 | token | tok_api_health_slash | GET /api/health/ | 200 | PASS |
 | token | tok_bearer_ok | GET /api/stats | 200 | PASS |
 | token | tok_bearer_lower | GET /api/stats | 200 | PASS |
@@ -141,4 +141,4 @@
 | disabled | dis_ui | GET / | 200 | PASS |
 | disabled | dis_health | GET /api/health | 200 | PASS |
 
-Total: 132 pass, 8 intended divergence, 0 fail
+Total: 131 pass, 9 intended divergence, 0 fail

@@ -1,5 +1,5 @@
 {
-  "_doc": "Requests where the ORIGINAL Python app misbehaves (recorded in golden/) and the Rust port deliberately returns the intended response instead. Cause: app/main.py registers exception_handler(404) and exception_handler(500) functions that return a plain dict, which Starlette cannot send ('dict' object is not callable), so every 404 raised by a route or by routing, and every unhandled error, ends up as an empty HTTP 500 in Python.",
+  "_doc": "Requests where the ORIGINAL Python app misbehaves (recorded in golden/) and the Rust port deliberately returns the intended response instead. Cause: app/main.py registers exception_handler(404) and exception_handler(500) functions that return a plain dict, which Starlette cannot send ('dict' object is not callable), so every 404 raised by a route or by routing, and every unhandled error, ends up as an empty HTTP 500 in Python. tok_health_suffix: app/auth.py let any path ending in /health skip the token (a table or static file named health was readable without one); the port exempts only /health, /api/health and /api/health/, so it answers 401.",
   "api_unknown": {"status": 404, "body": {"error": "Endpoint not found", "path": "/api/nope"}},
   "ds_unknown": {"status": 404, "body": {"detail": "Dataset 'nope' not found"}},
   "ds_upper_case_name": {"status": 404, "body": {"detail": "Dataset 'URLS' not found"}},
@@ -7,5 +7,6 @@
   "csv_unknown": {"status": 404, "body": {"detail": "Dataset 'nope' not found"}},
   "url_999": {"status": 404, "body": {"detail": "URL with ID 999 not found"}},
   "sq_run_404": {"status": 404, "body": {"detail": "query not found"}},
-  "registry_register_badrows": {"status": 500, "body": {"error": "Internal server error occurred"}}
+  "registry_register_badrows": {"status": 500, "body": {"error": "Internal server error occurred"}},
+  "tok_health_suffix": {"status": 401, "body": {"detail": "Unauthorized"}}
 }
