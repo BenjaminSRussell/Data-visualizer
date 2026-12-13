@@ -75,7 +75,7 @@ async fn main() -> anyhow::Result<()> {
                     "AUTH_DISABLED=true - UI/API auth middleware is bypassed (loopback only)"
                 );
             } else if settings.ui_auth_token.is_none() {
-                tracing::warn!("UI_AUTH_TOKEN unset - the auth gate is inactive; UI/API are open");
+                tracing::warn!("UI_AUTH_TOKEN unset - the auth gate is inactive; UI/API are open (loopback only)");
             }
             let state = AppState::connect(settings)
                 .await
