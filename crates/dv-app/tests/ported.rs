@@ -275,6 +275,63 @@ fn binary_refuses_public_bind_without_auth() {
     assert!(String::from_utf8_lossy(&out.stderr).contains("Refusing to bind"));
 }
 
+#[test]
+fn binary_refuses_public_bind_without_a_token() {
+    // Review M1: HOST=0.0.0.0 with UI_AUTH_TOKEN unset leaves the API open, so
+    // it must exit 2 too.
+    let out = std::process::Command::new(env!("CARGO_BIN_EXE_dv-app"))
+        .arg("serve")
+        .env("HOST", "0.0.0.0")
+        .env_remove("UI_AUTH_TOKEN")
+        .env_remove("AUTH_DISABLED")
+        .env("DATABASE_URL", "sqlite://")
+        .output()
+        .unwrap();
+    let stderr = String::from_utf8_lossy(&out.stderr);
+    assert_eq!(out.status.code(), Some(2), "stderr: {stderr}");
+    assert!(stderr.contains("UI_AUTH_TOKEN unset"), "stderr: {stderr}");
+}
+
+// ---------------------------------------------------------------------------- static files
+
+/// Review H1: `/static/<absolute path>` must not read outside STATIC_DIR. On
+/// Windows `/static/C:/...` used to pass the check and `join` returned the
+/// absolute path; on any OS a symlink or `..` must not escape either.
+#[tokio::test]
+async fn static_files_stay_inside_static_dir() {
+    let dir = tempfile::tempdir().unwrap();
+    let root = dir.path().join("static");
+    std::fs::create_dir_all(root.join("css")).unwrap();
+    std::fs::write(root.join("css/site.css"), "body{}").unwrap();
+    let secret = dir.path().join("secret.txt");
+    std::fs::write(&secret, "do not serve").unwrap();
+    let root_s = root.to_string_lossy().into_owned();
+    let app = app_with(false, &[("STATIC_DIR", root_s.as_str())]).await;
+
+    let ok = app.get("/static/css/site.css").await;
+    assert_eq!(ok.status, 200);
+    assert_eq!(ok.text(), "body{}");
+
+    let abs = secret.to_string_lossy().replace('\\', "/");
+    let mut attacks = vec![
+        format!("/static/{abs}"),
+        format!("/static//{}", abs.trim_start_matches('/')),
+        "/static/../secret.txt".to_string(),
+        "/static/./css/site.css".to_string(),
+        "/static/css%2F..%2F..%2Fsecret.txt".to_string(),
+    ];
+    if let Some((drive, rest)) = abs.split_once(':') {
+        // Windows: drive-absolute and drive-relative forms.
+        attacks.push(format!("/static/{drive}:{rest}"));
+        attacks.push(format!("/static/{drive}:{}", rest.trim_start_matches('/')));
+    }
+    for uri in &attacks {
+        let r = app.get(uri).await;
+        assert_eq!(r.status, 404, "{uri} must be refused");
+        assert!(!r.text().contains("do not serve"), "{uri} leaked the file");
+    }
+}
+
 // ---------------------------------------------------------------------------- freshness
 
 #[tokio::test]

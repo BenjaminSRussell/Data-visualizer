@@ -88,12 +88,25 @@ impl Settings {
         matches!(self.host.trim(), "127.0.0.1" | "localhost" | "::1")
     }
 
-    /// Secure bind check (#48): refuse a non-loopback bind while auth is disabled.
+    /// Secure bind check (#48): refuse a non-loopback bind while auth is
+    /// disabled, or while `UI_AUTH_TOKEN` is unset (the auth gate is then
+    /// inactive, so the UI and API, including the SQL runner, would be open
+    /// to the network).
     pub fn check_bind(&self) -> Result<(), String> {
-        if self.auth_disabled && !self.is_loopback() {
+        if self.is_loopback() {
+            return Ok(());
+        }
+        if self.auth_disabled {
             return Err(format!(
                 "Refusing to bind HOST={} with AUTH_DISABLED=true. Set UI_AUTH_TOKEN and \
                  AUTH_DISABLED=false, or use HOST=127.0.0.1.",
+                self.host.trim()
+            ));
+        }
+        if self.ui_auth_token.is_none() {
+            return Err(format!(
+                "Refusing to bind HOST={} with UI_AUTH_TOKEN unset: the UI and API would be \
+                 open to the network. Set UI_AUTH_TOKEN, or use HOST=127.0.0.1.",
                 self.host.trim()
             ));
         }
@@ -136,6 +149,29 @@ mod tests {
             _ => None,
         };
         assert!(Settings::from_lookup(&env3).unwrap().check_bind().is_ok());
+    }
+
+    #[test]
+    fn refuses_public_bind_without_a_token() {
+        for host in ["0.0.0.0", "192.168.1.5", "::"] {
+            let env = |k: &str| (k == "HOST").then(|| host.to_string());
+            let s = Settings::from_lookup(&env).unwrap();
+            assert!(s.ui_auth_token.is_none() && !s.auth_disabled);
+            let err = s.check_bind().unwrap_err();
+            assert!(err.contains("UI_AUTH_TOKEN unset"), "{err}");
+        }
+        // An empty token counts as unset.
+        let env = |k: &str| match k {
+            "HOST" => Some("0.0.0.0".to_string()),
+            "UI_AUTH_TOKEN" => Some(String::new()),
+            _ => None,
+        };
+        assert!(Settings::from_lookup(&env).unwrap().check_bind().is_err());
+        // Loopback without a token stays allowed.
+        for host in ["127.0.0.1", "localhost", "::1"] {
+            let env = |k: &str| (k == "HOST").then(|| host.to_string());
+            assert!(Settings::from_lookup(&env).unwrap().check_bind().is_ok());
+        }
     }
 
     #[test]

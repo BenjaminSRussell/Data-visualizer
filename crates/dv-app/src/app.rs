@@ -164,12 +164,36 @@ async fn method_not_allowed() -> Response {
     )
 }
 
+/// The file `rel` names under `root`, or `None` when `rel` could reach outside
+/// it. Only plain names are allowed: no `..`, `.`, root, or Windows drive or
+/// UNC prefix (on Windows `root.join("C:/x")` is `C:/x`, so `/static/C:/...`
+/// would read any file). The result is canonicalized and must stay under the
+/// canonical root, which also stops symlinks pointing out of it.
+pub(crate) async fn resolve_static(
+    root: &std::path::Path,
+    rel: &str,
+) -> Option<std::path::PathBuf> {
+    use std::path::{Component, PathBuf};
+    if rel.split('/').any(|s| s.is_empty() || s.contains('\\')) {
+        return None;
+    }
+    let mut clean = PathBuf::new();
+    for c in std::path::Path::new(rel).components() {
+        match c {
+            Component::Normal(part) => clean.push(part),
+            _ => return None,
+        }
+    }
+    if clean.as_os_str().is_empty() {
+        return None;
+    }
+    let root = tokio::fs::canonicalize(root).await.ok()?;
+    let full = tokio::fs::canonicalize(root.join(&clean)).await.ok()?;
+    full.starts_with(&root).then_some(full)
+}
+
 async fn static_file(State(st): State<Shared>, Path(rel): Path<String>) -> Response {
-    let bad = rel
-        .split('/')
-        .any(|s| s == ".." || s.is_empty() || s.contains('\\'));
-    if !bad {
-        let full = st.settings.static_dir.join(&rel);
+    if let Some(full) = resolve_static(&st.settings.static_dir, &rel).await {
         if let Ok(bytes) = tokio::fs::read(&full).await {
             let mime = mime_guess::from_path(&full).first_or_octet_stream();
             let mut r = Response::new(axum::body::Body::from(bytes));
