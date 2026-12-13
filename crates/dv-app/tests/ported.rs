@@ -258,10 +258,12 @@ async fn trusted_hosts_env_wildcard() {
 
 #[test]
 fn binary_refuses_public_bind_without_auth() {
-    // #48: HOST=0.0.0.0 + AUTH_DISABLED=true must exit 2 before touching the database
+    // #48: a non-loopback HOST + AUTH_DISABLED=true must exit 2 before touching the database.
+    // 192.0.2.1 is TEST-NET-1 (never local): if the guard broke, bind would fail instead of
+    // listening on every interface.
     let out = std::process::Command::new(env!("CARGO_BIN_EXE_dv-app"))
         .arg("serve")
-        .env("HOST", "0.0.0.0")
+        .env("HOST", "192.0.2.1")
         .env("AUTH_DISABLED", "true")
         .env("DATABASE_URL", "sqlite://")
         .output()
@@ -277,11 +279,11 @@ fn binary_refuses_public_bind_without_auth() {
 
 #[test]
 fn binary_refuses_public_bind_without_a_token() {
-    // Review M1: HOST=0.0.0.0 with UI_AUTH_TOKEN unset leaves the API open, so
+    // Review M1: a non-loopback HOST (TEST-NET-1 here) with UI_AUTH_TOKEN unset leaves the API open, so
     // it must exit 2 too.
     let out = std::process::Command::new(env!("CARGO_BIN_EXE_dv-app"))
         .arg("serve")
-        .env("HOST", "0.0.0.0")
+        .env("HOST", "192.0.2.1")
         .env_remove("UI_AUTH_TOKEN")
         .env_remove("AUTH_DISABLED")
         .env("DATABASE_URL", "sqlite://")
